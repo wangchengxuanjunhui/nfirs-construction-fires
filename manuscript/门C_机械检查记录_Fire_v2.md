@@ -1,7 +1,7 @@
 # 门 C 机械检查记录 · Fire 投稿排版 v2
 
 > 日期：2026-12-26 ｜ 对象：`Manuscript_fire_v2_Fire_submission.docx`（756,248 字节，SHA-256 `32376d06c2ef26e768875ea476a8b6d0cfa91463f9a91e2e5ede9ea1995a7d94`）
-> 命令：`python ~/.dsh/skills/submission-gate/scripts/gate_text.py <排版DOCX>`，输出存 `_src\nfirs_rev\fire_v2\typeset\gate_text_fire_v2_submission.txt`（1,816 字节，SHA-256 `216b74dd99d4aedbe54d7378093a86e9f1a506c2f45d184a79b94df5bd6cf3d4`）。
+> 命令：`python ~/.dsh/skills/submission-gate/scripts/gate_text.py <排版DOCX>`，输出存 `_src\nfirs_rev\fire_v2\typeset\gate_text_fire_v2_submission.txt`（1,002 字节，UTF-8，SHA-256 `666a21cf7ec83c7e41466b188ea4d01238a0304baac7c1c11ad1023a9c7d6650`）。
 
 ## 检查结果
 
