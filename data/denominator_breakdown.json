@@ -1,0 +1,424 @@
+{
+ "2019": {
+  "structure_total": 489562,
+  "structure_coded": 176732,
+  "confined_113_118": 185756,
+  "confined_113_118_coded": 10325,
+  "type_110": 467,
+  "type_110_coded": 83,
+  "type_112": 15533,
+  "type_112_coded": 6135,
+  "type_111_aid_given_3_4_5": 130822,
+  "type_111_aid_given_3_4_5_coded": 3205,
+  "type_111_reporting_dept": 156984,
+  "type_111_reporting_dept_coded": 156984,
+  "type111_aid_group": [
+   {
+    "n": 22526,
+    "AID": "1"
+   },
+   {
+    "n": 31916,
+    "AID": "2"
+   },
+   {
+    "n": 556,
+    "AID": "5"
+   },
+   {
+    "n": 102542,
+    "AID": "N"
+   },
+   {
+    "n": 67691,
+    "AID": "3"
+   },
+   {
+    "n": 62575,
+    "AID": "4"
+   }
+  ],
+  "type111_aid_given_by_type": [
+   {
+    "n": 67691,
+    "AID": "3"
+   },
+   {
+    "n": 62575,
+    "AID": "4"
+   },
+   {
+    "n": 556,
+    "AID": "5"
+   }
+  ],
+  "remainder_total": 146822,
+  "remainder_coded": 19748
+ },
+ "2020": {
+  "structure_total": 440739,
+  "structure_coded": 143657,
+  "confined_113_118": 172917,
+  "confined_113_118_coded": 9092,
+  "type_110": 309,
+  "type_110_coded": 50,
+  "type_112": 13387,
+  "type_112_coded": 5197,
+  "type_111_aid_given_3_4_5": 127310,
+  "type_111_aid_given_3_4_5_coded": 2564,
+  "type_111_reporting_dept": 126816,
+  "type_111_reporting_dept_coded": 126754,
+  "type111_aid_group": [
+   {
+    "n": 17634,
+    "AID": "1"
+   },
+   {
+    "n": 25334,
+    "AID": "2"
+   },
+   {
+    "n": 439,
+    "AID": "5"
+   },
+   {
+    "n": 83848,
+    "AID": "N"
+   },
+   {
+    "n": 64643,
+    "AID": "3"
+   },
+   {
+    "n": 62228,
+    "AID": "4"
+   }
+  ],
+  "type111_aid_given_by_type": [
+   {
+    "n": 64643,
+    "AID": "3"
+   },
+   {
+    "n": 62228,
+    "AID": "4"
+   },
+   {
+    "n": 439,
+    "AID": "5"
+   }
+  ],
+  "remainder_total": 141006,
+  "remainder_coded": 16903
+ },
+ "2021": {
+  "structure_total": 439275,
+  "structure_coded": 141888,
+  "confined_113_118": 160981,
+  "confined_113_118_coded": 8346,
+  "type_110": 173,
+  "type_110_coded": 5,
+  "type_112": 14197,
+  "type_112_coded": 5223,
+  "type_111_aid_given_3_4_5": 138692,
+  "type_111_aid_given_3_4_5_coded": 3096,
+  "type_111_reporting_dept": 125232,
+  "type_111_reporting_dept_coded": 125218,
+  "type111_aid_group": [
+   {
+    "n": 17650,
+    "AID": "1"
+   },
+   {
+    "n": 26822,
+    "AID": "2"
+   },
+   {
+    "n": 563,
+    "AID": "5"
+   },
+   {
+    "n": 80759,
+    "AID": "N"
+   },
+   {
+    "n": 1,
+    "AID": ""
+   },
+   {
+    "n": 68812,
+    "AID": "3"
+   },
+   {
+    "n": 69317,
+    "AID": "4"
+   }
+  ],
+  "type111_aid_given_by_type": [
+   {
+    "n": 68812,
+    "AID": "3"
+   },
+   {
+    "n": 69317,
+    "AID": "4"
+   },
+   {
+    "n": 563,
+    "AID": "5"
+   }
+  ],
+  "remainder_total": 153062,
+  "remainder_coded": 16670
+ },
+ "2022": {
+  "structure_total": 502571,
+  "structure_coded": 162636,
+  "confined_113_118": 182450,
+  "confined_113_118_coded": 8618,
+  "type_110": 185,
+  "type_110_coded": 3,
+  "type_112": 16664,
+  "type_112_coded": 6397,
+  "type_111_aid_given_3_4_5": 159513,
+  "type_111_aid_given_3_4_5_coded": 3870,
+  "type_111_reporting_dept": 143759,
+  "type_111_reporting_dept_coded": 143748,
+  "type111_aid_group": [
+   {
+    "n": 20266,
+    "AID": "1"
+   },
+   {
+    "n": 31146,
+    "AID": "2"
+   },
+   {
+    "n": 78992,
+    "AID": "3"
+   },
+   {
+    "n": 79960,
+    "AID": "4"
+   },
+   {
+    "n": 561,
+    "AID": "5"
+   },
+   {
+    "n": 92347,
+    "AID": "N"
+   }
+  ],
+  "type111_aid_given_by_type": [
+   {
+    "n": 78992,
+    "AID": "3"
+   },
+   {
+    "n": 79960,
+    "AID": "4"
+   },
+   {
+    "n": 561,
+    "AID": "5"
+   }
+  ],
+  "remainder_total": 176362,
+  "remainder_coded": 18888
+ },
+ "2023": {
+  "structure_total": 504035,
+  "structure_coded": 167501,
+  "confined_113_118": 188335,
+  "confined_113_118_coded": 8074,
+  "type_110": 315,
+  "type_110_coded": 21,
+  "type_112": 15936,
+  "type_112_coded": 6027,
+  "type_111_aid_given_3_4_5": 150275,
+  "type_111_aid_given_3_4_5_coded": 4207,
+  "type_111_reporting_dept": 149174,
+  "type_111_reporting_dept_coded": 149172,
+  "type111_aid_group": [
+   {
+    "n": 20746,
+    "AID": "1"
+   },
+   {
+    "n": 31558,
+    "AID": "2"
+   },
+   {
+    "n": 574,
+    "AID": "5"
+   },
+   {
+    "n": 96870,
+    "AID": "N"
+   },
+   {
+    "n": 74257,
+    "AID": "3"
+   },
+   {
+    "n": 75444,
+    "AID": "4"
+   }
+  ],
+  "type111_aid_given_by_type": [
+   {
+    "n": 74257,
+    "AID": "3"
+   },
+   {
+    "n": 75444,
+    "AID": "4"
+   },
+   {
+    "n": 574,
+    "AID": "5"
+   }
+  ],
+  "remainder_total": 166526,
+  "remainder_coded": 18329
+ },
+ "2024": {
+  "structure_total": 468594,
+  "structure_coded": 156600,
+  "confined_113_118": 169903,
+  "confined_113_118_coded": 6329,
+  "type_110": 281,
+  "type_110_coded": 14,
+  "type_112": 14755,
+  "type_112_coded": 4827,
+  "type_111_aid_given_3_4_5": 142551,
+  "type_111_aid_given_3_4_5_coded": 4333,
+  "type_111_reporting_dept": 141104,
+  "type_111_reporting_dept_coded": 141097,
+  "type111_aid_group": [
+   {
+    "n": 19649,
+    "AID": "1"
+   },
+   {
+    "n": 29971,
+    "AID": "2"
+   },
+   {
+    "n": 567,
+    "AID": "5"
+   },
+   {
+    "n": 91484,
+    "AID": "N"
+   },
+   {
+    "n": 70072,
+    "AID": "3"
+   },
+   {
+    "n": 71912,
+    "AID": "4"
+   }
+  ],
+  "type111_aid_given_by_type": [
+   {
+    "n": 70072,
+    "AID": "3"
+   },
+   {
+    "n": 71912,
+    "AID": "4"
+   },
+   {
+    "n": 567,
+    "AID": "5"
+   }
+  ],
+  "remainder_total": 157587,
+  "remainder_coded": 15503
+ },
+ "2025": {
+  "structure_total": 416132,
+  "structure_coded": 132464,
+  "confined_113_118": 161926,
+  "confined_113_118_coded": 4453,
+  "type_110": 272,
+  "type_110_coded": 11,
+  "type_112": 14055,
+  "type_112_coded": 3593,
+  "type_111_aid_given_3_4_5": 119619,
+  "type_111_aid_given_3_4_5_coded": 4148,
+  "type_111_reporting_dept": 120260,
+  "type_111_reporting_dept_coded": 120259,
+  "type111_aid_group": [
+   {
+    "n": 18116,
+    "AID": "1"
+   },
+   {
+    "n": 25816,
+    "AID": "2"
+   },
+   {
+    "n": 60740,
+    "AID": "3"
+   },
+   {
+    "n": 58211,
+    "AID": "4"
+   },
+   {
+    "n": 668,
+    "AID": "5"
+   },
+   {
+    "n": 76328,
+    "AID": "N"
+   }
+  ],
+  "type111_aid_given_by_type": [
+   {
+    "n": 60740,
+    "AID": "3"
+   },
+   {
+    "n": 58211,
+    "AID": "4"
+   },
+   {
+    "n": 668,
+    "AID": "5"
+   }
+  ],
+  "remainder_total": 133946,
+  "remainder_coded": 12205
+ },
+ "summary": {
+  "structure_total": 3260908,
+  "structure_coded": 1081478,
+  "confined_113_118": 1222268,
+  "confined_113_118_coded": 55237,
+  "type_110": 2002,
+  "type_110_coded": 187,
+  "type_112": 104527,
+  "type_112_coded": 37399,
+  "type_111_aid_given_3_4_5": 968782,
+  "type_111_aid_given_3_4_5_coded": 25423,
+  "type_111_reporting_dept": 963329,
+  "type_111_reporting_dept_coded": 963232,
+  "remainder_total": 1075311,
+  "remainder_coded": 118246,
+  "years": [
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025
+  ],
+  "check_parts_sum": 1075311
+ }
+}
