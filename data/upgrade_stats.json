@@ -1,0 +1,913 @@
+{
+ "totals": {
+  "applicable": 963329,
+  "coded": 963232,
+  "uc": 12758,
+  "inuse": 803863,
+  "uc_share": {
+   "k": 12758,
+   "n": 963329,
+   "p": 0.013244,
+   "lo": 0.013017,
+   "hi": 0.013474
+  },
+  "loss_uc_usd": 1805768902,
+  "loss_iu_usd": 52806765915,
+  "loss_all_usd": 61574894643,
+  "mean_loss_uc": 141540.12,
+  "mean_loss_iu": 65691.25,
+  "mean_loss_all": 63925.3,
+  "loss_share_uc": 0.029326
+ },
+ "shares": {
+  "spread_beyond_room": {
+   "label": "spread beyond room of origin",
+   "uc": {
+    "k": 6979,
+    "n": 12758,
+    "p": 0.547029,
+    "lo": 0.538379,
+    "hi": 0.555652
+   },
+   "inuse": {
+    "k": 372213,
+    "n": 803863,
+    "p": 0.46303,
+    "lo": 0.461941,
+    "hi": 0.464121
+   },
+   "diff": {
+    "diff": 0.083999,
+    "lo": 0.07528,
+    "hi": 0.09269
+   }
+  },
+  "spread_floor_or_beyond": {
+   "label": "spread beyond room",
+   "uc": {
+    "k": 6979,
+    "n": 12758,
+    "p": 0.547029,
+    "lo": 0.538379,
+    "hi": 0.555652
+   },
+   "inuse": {
+    "k": 372213,
+    "n": 803863,
+    "p": 0.46303,
+    "lo": 0.461941,
+    "hi": 0.464121
+   },
+   "diff": {
+    "diff": 0.083999,
+    "lo": 0.07528,
+    "hi": 0.09269
+   }
+  },
+  "spread_beyond_building": {
+   "label": "beyond building",
+   "uc": {
+    "k": 940,
+    "n": 12758,
+    "p": 0.073679,
+    "lo": 0.069273,
+    "hi": 0.078342
+   },
+   "inuse": {
+    "k": 54157,
+    "n": 803863,
+    "p": 0.067371,
+    "lo": 0.066825,
+    "hi": 0.067921
+   },
+   "diff": {
+    "diff": 0.006308,
+    "lo": 0.001868,
+    "hi": 0.011003
+   }
+  },
+  "detector_present": {
+   "label": "detector present",
+   "uc": {
+    "k": 3654,
+    "n": 12758,
+    "p": 0.286409,
+    "lo": 0.278629,
+    "hi": 0.294317
+   },
+   "inuse": {
+    "k": 375819,
+    "n": 803863,
+    "p": 0.467516,
+    "lo": 0.466426,
+    "hi": 0.468607
+   },
+   "diff": {
+    "diff": -0.181107,
+    "lo": -0.188963,
+    "hi": -0.173124
+   }
+  },
+  "detector_none": {
+   "label": "detector none",
+   "uc": {
+    "k": 6042,
+    "n": 12758,
+    "p": 0.473585,
+    "lo": 0.46493,
+    "hi": 0.482256
+   },
+   "inuse": {
+    "k": 218852,
+    "n": 803863,
+    "p": 0.27225,
+    "lo": 0.271278,
+    "hi": 0.273225
+   },
+   "diff": {
+    "diff": 0.201335,
+    "lo": 0.192625,
+    "hi": 0.21006
+   }
+  },
+  "detector_undetermined": {
+   "label": "detector undetermined",
+   "uc": {
+    "k": 3062,
+    "n": 12758,
+    "p": 0.240006,
+    "lo": 0.232674,
+    "hi": 0.247495
+   },
+   "inuse": {
+    "k": 209191,
+    "n": 803863,
+    "p": 0.260232,
+    "lo": 0.259274,
+    "hi": 0.261192
+   },
+   "diff": {
+    "diff": -0.020226,
+    "lo": -0.027621,
+    "hi": -0.012676
+   }
+  },
+  "aes_present": {
+   "label": "AES present",
+   "uc": {
+    "k": 990,
+    "n": 12758,
+    "p": 0.077598,
+    "lo": 0.073082,
+    "hi": 0.082369
+   },
+   "inuse": {
+    "k": 71161,
+    "n": 803863,
+    "p": 0.088524,
+    "lo": 0.087905,
+    "hi": 0.089147
+   },
+   "diff": {
+    "diff": -0.010926,
+    "lo": -0.015485,
+    "hi": -0.006115
+   }
+  },
+  "aes_partial": {
+   "label": "AES partial",
+   "uc": {
+    "k": 137,
+    "n": 12758,
+    "p": 0.010738,
+    "lo": 0.009091,
+    "hi": 0.01268
+   },
+   "inuse": {
+    "k": 2911,
+    "n": 803863,
+    "p": 0.003621,
+    "lo": 0.003492,
+    "hi": 0.003755
+   },
+   "diff": {
+    "diff": 0.007117,
+    "lo": 0.005465,
+    "hi": 0.009063
+   }
+  },
+  "aes_none": {
+   "label": "AES none",
+   "uc": {
+    "k": 10337,
+    "n": 12758,
+    "p": 0.810237,
+    "lo": 0.80334,
+    "hi": 0.816947
+   },
+   "inuse": {
+    "k": 656466,
+    "n": 803863,
+    "p": 0.816639,
+    "lo": 0.815792,
+    "hi": 0.817484
+   },
+   "diff": {
+    "diff": -0.006402,
+    "lo": -0.013351,
+    "hi": 0.000361
+   }
+  },
+  "aes_undetermined": {
+   "label": "AES undetermined",
+   "uc": {
+    "k": 1294,
+    "n": 12758,
+    "p": 0.101427,
+    "lo": 0.096307,
+    "hi": 0.106786
+   },
+   "inuse": {
+    "k": 73324,
+    "n": 803863,
+    "p": 0.091215,
+    "lo": 0.090587,
+    "hi": 0.091846
+   },
+   "diff": {
+    "diff": 0.010212,
+    "lo": 0.005053,
+    "hi": 0.015608
+   }
+  }
+ },
+ "bootstrap": {
+  "uc_status1": {
+   "n": 12758,
+   "mean": 141540.12,
+   "lo": 106771.96,
+   "hi": 187399.98,
+   "se": 20723.61
+  },
+  "union_any981": {
+   "n": 12912,
+   "mean": 140364.05,
+   "lo": 105877.95,
+   "hi": 184811.07,
+   "se": 20404.99
+  },
+  "note": "percentile bootstrap 10,000 resamples of individual NFIRS records; seed 20261226/20261227"
+ },
+ "annual": [
+  {
+   "year": 2019,
+   "applicable": 156984,
+   "uc": 2045,
+   "share": 0.013026805279518931,
+   "mean_loss_uc": 79682.03
+  },
+  {
+   "year": 2020,
+   "applicable": 126816,
+   "uc": 1700,
+   "share": 0.01340524854907898,
+   "mean_loss_uc": 134017.64
+  },
+  {
+   "year": 2021,
+   "applicable": 125232,
+   "uc": 1589,
+   "share": 0.012688450236361313,
+   "mean_loss_uc": 58350.29
+  },
+  {
+   "year": 2022,
+   "applicable": 143759,
+   "uc": 1886,
+   "share": 0.01311917862533824,
+   "mean_loss_uc": 149376.88
+  },
+  {
+   "year": 2023,
+   "applicable": 149174,
+   "uc": 2095,
+   "share": 0.014044002306031882,
+   "mean_loss_uc": 236911.95
+  },
+  {
+   "year": 2024,
+   "applicable": 141104,
+   "uc": 1887,
+   "share": 0.013373114865631024,
+   "mean_loss_uc": 127003.97
+  },
+  {
+   "year": 2025,
+   "applicable": 120260,
+   "uc": 1556,
+   "share": 0.01293863296191585,
+   "mean_loss_uc": 195731.84
+  }
+ ],
+ "trends": {
+  "count_poisson": {
+   "label": "annual count, Poisson",
+   "family": "poisson",
+   "slope": -0.011504,
+   "pct_per_year": -1.144,
+   "pct_lo": -1.998,
+   "pct_hi": -0.282,
+   "p": 0.00936807792197182,
+   "intercept": 7.5077389929759555,
+   "pearson_chi2": 143.161,
+   "pearson_df": 5,
+   "dispersion": 28.6323,
+   "deviance": 143.394
+  },
+  "rate_poisson_offset": {
+   "label": "annual count with offset log(applicable fires), Poisson",
+   "family": "poisson",
+   "slope": 0.003474,
+   "pct_per_year": 0.348,
+   "pct_lo": -0.521,
+   "pct_hi": 1.224,
+   "p": 0.43356714639089355,
+   "intercept": -4.324052600217055,
+   "pearson_chi2": 11.491,
+   "pearson_df": 5,
+   "dispersion": 2.2982,
+   "deviance": 11.425
+  },
+  "count_poisson_drop2020": {
+   "label": "annual count, Poisson, 2020 excluded",
+   "family": "poisson",
+   "slope": -0.02017,
+   "pct_per_year": -1.997,
+   "pct_lo": -2.913,
+   "pct_hi": -1.072,
+   "p": 2.5629500756789592e-05,
+   "intercept": 7.525078877761309,
+   "pearson_chi2": 121.282,
+   "pearson_df": 4,
+   "dispersion": 30.3205,
+   "deviance": 122.698
+  },
+  "rate_poisson_offset_drop2020": {
+   "label": "rate, Poisson, 2020 excluded",
+   "family": "poisson",
+   "slope": 0.005124,
+   "pct_per_year": 0.514,
+   "pct_lo": -0.428,
+   "pct_hi": 1.465,
+   "p": 0.2862326318679329,
+   "intercept": -4.327339872014851,
+   "pearson_chi2": 10.694,
+   "pearson_df": 4,
+   "dispersion": 2.6735,
+   "deviance": 10.613
+  },
+  "count_negbin": {
+   "label": "annual count, Negative Binomial",
+   "family": "negbin",
+   "slope": -0.011642,
+   "pct_per_year": -1.157,
+   "pct_lo": -4.996,
+   "pct_hi": 2.836,
+   "p": 0.5645714408110929,
+   "alpha": 0.010743638922135817
+  },
+  "count_ols_log": {
+   "label": "log annual count, OLS",
+   "slope": -0.011952,
+   "pct_per_year": -1.188,
+   "pct_lo": -7.058,
+   "pct_hi": 5.052,
+   "p": 0.6371752121697087,
+   "r2": 0.0479
+  }
+ },
+ "cross_981": {
+  "annual": {
+   "2019": {
+    "applicable": 156984,
+    "coded": 156984,
+    "status1": 2045,
+    "pu981": 64,
+    "both": 42,
+    "only_status1": 2003,
+    "only_pu981": 22,
+    "union": 2067,
+    "status1_pu_missing": 0,
+    "struct_total": 489562,
+    "struct_status1": 2225,
+    "struct_pu981": 206,
+    "struct_both": 53,
+    "struct_union": 2378,
+    "confined_pu981": 108
+   },
+   "2020": {
+    "applicable": 126816,
+    "coded": 126754,
+    "status1": 1700,
+    "pu981": 55,
+    "both": 42,
+    "only_status1": 1658,
+    "only_pu981": 13,
+    "union": 1713,
+    "status1_pu_missing": 0,
+    "struct_total": 440739,
+    "struct_status1": 1847,
+    "struct_pu981": 202,
+    "struct_both": 45,
+    "struct_union": 2004,
+    "confined_pu981": 112
+   },
+   "2021": {
+    "applicable": 125232,
+    "coded": 125218,
+    "status1": 1589,
+    "pu981": 46,
+    "both": 30,
+    "only_status1": 1559,
+    "only_pu981": 16,
+    "union": 1605,
+    "status1_pu_missing": 0,
+    "struct_total": 439275,
+    "struct_status1": 1745,
+    "struct_pu981": 211,
+    "struct_both": 42,
+    "struct_union": 1914,
+    "confined_pu981": 123
+   },
+   "2022": {
+    "applicable": 143759,
+    "coded": 143748,
+    "status1": 1886,
+    "pu981": 83,
+    "both": 62,
+    "only_status1": 1824,
+    "only_pu981": 21,
+    "union": 1907,
+    "status1_pu_missing": 0,
+    "struct_total": 502571,
+    "struct_status1": 2076,
+    "struct_pu981": 328,
+    "struct_both": 75,
+    "struct_union": 2329,
+    "confined_pu981": 186
+   },
+   "2023": {
+    "applicable": 149174,
+    "coded": 149172,
+    "status1": 2095,
+    "pu981": 82,
+    "both": 57,
+    "only_status1": 2038,
+    "only_pu981": 25,
+    "union": 2120,
+    "status1_pu_missing": 0,
+    "struct_total": 504035,
+    "struct_status1": 2268,
+    "struct_pu981": 301,
+    "struct_both": 65,
+    "struct_union": 2504,
+    "confined_pu981": 181
+   },
+   "2024": {
+    "applicable": 141104,
+    "coded": 141097,
+    "status1": 1887,
+    "pu981": 84,
+    "both": 53,
+    "only_status1": 1834,
+    "only_pu981": 31,
+    "union": 1918,
+    "status1_pu_missing": 0,
+    "struct_total": 468594,
+    "struct_status1": 2040,
+    "struct_pu981": 258,
+    "struct_both": 60,
+    "struct_union": 2238,
+    "confined_pu981": 134
+   },
+   "2025": {
+    "applicable": 120260,
+    "coded": 120259,
+    "status1": 1556,
+    "pu981": 68,
+    "both": 42,
+    "only_status1": 1514,
+    "only_pu981": 26,
+    "union": 1582,
+    "status1_pu_missing": 0,
+    "struct_total": 416132,
+    "struct_status1": 1676,
+    "struct_pu981": 234,
+    "struct_both": 50,
+    "struct_union": 1860,
+    "confined_pu981": 112
+   }
+  },
+  "total": {
+   "applicable": 963329,
+   "coded": 963232,
+   "status1": 12758,
+   "pu981": 482,
+   "both": 328,
+   "only_status1": 12430,
+   "only_pu981": 154,
+   "union": 12912,
+   "status1_pu_missing": 0,
+   "struct_total": 3260908,
+   "struct_status1": 13877,
+   "struct_pu981": 1740,
+   "struct_both": 390,
+   "struct_union": 15227,
+   "confined_pu981": 956
+  },
+  "share_of_applicable": {
+   "status1": {
+    "k": 12758,
+    "n": 963329,
+    "p": 0.013244,
+    "lo": 0.013017,
+    "hi": 0.013474
+   },
+   "pu981": {
+    "k": 482,
+    "n": 963329,
+    "p": 0.0005,
+    "lo": 0.000458,
+    "hi": 0.000547
+   },
+   "both": {
+    "k": 328,
+    "n": 963329,
+    "p": 0.00034,
+    "lo": 0.000306,
+    "hi": 0.000379
+   },
+   "only_status1": {
+    "k": 12430,
+    "n": 963329,
+    "p": 0.012903,
+    "lo": 0.01268,
+    "hi": 0.01313
+   },
+   "only_pu981": {
+    "k": 154,
+    "n": 963329,
+    "p": 0.00016,
+    "lo": 0.000137,
+    "hi": 0.000187
+   },
+   "union": {
+    "k": 12912,
+    "n": 963329,
+    "p": 0.013404,
+    "lo": 0.013176,
+    "hi": 0.013635
+   }
+  },
+  "loss": {
+   "status1": {
+    "n": 12758,
+    "loss_usd": 1805768902,
+    "mean": 141540.12
+   },
+   "pu981": {
+    "n": 482,
+    "loss_usd": 346097465,
+    "mean": 718044.53
+   },
+   "union": {
+    "n": 12912,
+    "loss_usd": 1812380655,
+    "mean": 140364.05
+   },
+   "only_status1": {
+    "n": 12430,
+    "loss_usd": 1466283190,
+    "mean": 117963.25
+   },
+   "only_pu981": {
+    "n": 154,
+    "loss_usd": 6611753,
+    "mean": 42933.46
+   }
+  },
+  "outcomes": {
+   "union": {
+    "n": 12912,
+    "spread_beyond_room": {
+     "k": 7067,
+     "n": 12912,
+     "p": 0.54732,
+     "lo": 0.538722,
+     "hi": 0.555891
+    },
+    "detector_present": {
+     "k": 3688,
+     "n": 12912,
+     "p": 0.285626,
+     "lo": 0.277899,
+     "hi": 0.29348
+    },
+    "detector_none": {
+     "k": 6143,
+     "n": 12912,
+     "p": 0.475759,
+     "lo": 0.467153,
+     "hi": 0.484379
+    },
+    "aes_none": {
+     "k": 10451,
+     "n": 12912,
+     "p": 0.809402,
+     "lo": 0.802536,
+     "hi": 0.816084
+    },
+    "spread_counts": {
+     "1": 1956,
+     "2": 3889,
+     "3": 1466,
+     "4": 4651,
+     "5": 950
+    },
+    "det_counts": {
+     "1": 3688,
+     "N": 6143,
+     "U": 3081
+    },
+    "aes_counts": {
+     "1": 1022,
+     "2": 137,
+     "N": 10451,
+     "U": 1302
+    }
+   },
+   "both": {
+    "n": 328,
+    "spread_beyond_room": {
+     "k": 192,
+     "n": 328,
+     "p": 0.585366,
+     "lo": 0.531362,
+     "hi": 0.637393
+    },
+    "detector_present": {
+     "k": 30,
+     "n": 328,
+     "p": 0.091463,
+     "lo": 0.064819,
+     "hi": 0.127567
+    },
+    "detector_none": {
+     "k": 269,
+     "n": 328,
+     "p": 0.820122,
+     "lo": 0.774926,
+     "hi": 0.857907
+    },
+    "aes_none": {
+     "k": 264,
+     "n": 328,
+     "p": 0.804878,
+     "lo": 0.758565,
+     "hi": 0.844133
+    },
+    "spread_counts": {
+     "1": 57,
+     "2": 79,
+     "3": 63,
+     "4": 106,
+     "5": 23
+    },
+    "det_counts": {
+     "1": 30,
+     "N": 269,
+     "U": 29
+    },
+    "aes_counts": {
+     "1": 33,
+     "2": 11,
+     "N": 264,
+     "U": 20
+    }
+   },
+   "only_status1": {
+    "n": 12430,
+    "spread_beyond_room": {
+     "k": 6787,
+     "n": 12430,
+     "p": 0.546018,
+     "lo": 0.537252,
+     "hi": 0.554755
+    },
+    "detector_present": {
+     "k": 3624,
+     "n": 12430,
+     "p": 0.291553,
+     "lo": 0.283628,
+     "hi": 0.299606
+    },
+    "detector_none": {
+     "k": 5773,
+     "n": 12430,
+     "p": 0.464441,
+     "lo": 0.455686,
+     "hi": 0.473218
+    },
+    "aes_none": {
+     "k": 10073,
+     "n": 12430,
+     "p": 0.810378,
+     "lo": 0.803391,
+     "hi": 0.817173
+    },
+    "spread_counts": {
+     "1": 1866,
+     "2": 3777,
+     "3": 1382,
+     "4": 4488,
+     "5": 917
+    },
+    "det_counts": {
+     "1": 3624,
+     "N": 5773,
+     "U": 3033
+    },
+    "aes_counts": {
+     "1": 957,
+     "2": 126,
+     "N": 10073,
+     "U": 1274
+    }
+   },
+   "only_pu981": {
+    "n": 154,
+    "spread_beyond_room": {
+     "k": 88,
+     "n": 154,
+     "p": 0.571429,
+     "lo": 0.492468,
+     "hi": 0.646912
+    },
+    "detector_present": {
+     "k": 34,
+     "n": 154,
+     "p": 0.220779,
+     "lo": 0.162513,
+     "hi": 0.292637
+    },
+    "detector_none": {
+     "k": 101,
+     "n": 154,
+     "p": 0.655844,
+     "lo": 0.577838,
+     "hi": 0.726265
+    },
+    "aes_none": {
+     "k": 114,
+     "n": 154,
+     "p": 0.74026,
+     "lo": 0.665756,
+     "hi": 0.803069
+    },
+    "spread_counts": {
+     "1": 33,
+     "2": 33,
+     "3": 21,
+     "4": 57,
+     "5": 10
+    },
+    "det_counts": {
+     "1": 34,
+     "N": 101,
+     "U": 19
+    },
+    "aes_counts": {
+     "N": 114,
+     "U": 8,
+     "1": 32
+    }
+   }
+  },
+  "status1_propuse_top": [
+   [
+    "419",
+    7274
+   ],
+   [
+    "429",
+    1349
+   ],
+   [
+    "400",
+    982
+   ],
+   [
+    "981",
+    328
+   ],
+   [
+    "500",
+    233
+   ],
+   [
+    "808",
+    198
+   ],
+   [
+    "161",
+    155
+   ],
+   [
+    "700",
+    145
+   ],
+   [
+    "599",
+    122
+   ],
+   [
+    "449",
+    121
+   ],
+   [
+    "891",
+    111
+   ],
+   [
+    "000",
+    92
+   ],
+   [
+    "215",
+    89
+   ],
+   [
+    "881",
+    86
+   ],
+   [
+    "NNN",
+    74
+   ]
+  ],
+  "pu981_strucstat": {
+   "1": 328,
+   "2": 55,
+   "4": 30,
+   "5": 11,
+   "6": 15,
+   "7": 38,
+   "U": 3,
+   "3": 2
+  },
+  "struct_pu981_by_inctype": {
+   "114": 4,
+   "116": 25,
+   "111": 637,
+   "112": 147,
+   "117": 14,
+   "118": 878,
+   "113": 34,
+   "115": 1
+  },
+  "struct_status1_by_inctype": {
+   "116": 25,
+   "113": 133,
+   "114": 25,
+   "118": 142,
+   "111": 13078,
+   "112": 468,
+   "117": 4,
+   "115": 2
+  }
+ },
+ "records_check": {
+  "records": 12912,
+  "union": 12912,
+  "both": 328,
+  "agg_both": 328,
+  "only_status1": 12430,
+  "agg_only_status1": 12430,
+  "only_pu981": 154,
+  "agg_only_pu981": 154
+ },
+ "risk_implications": {
+  "mean_loss_uc": 141540.12,
+  "mean_loss_iu": 65691.25,
+  "mean_loss_all": 63925.3,
+  "excess_total_vs_inuse_usd": 967679925.0,
+  "excess_total_vs_all_usd": 990209924.0,
+  "excess_per_year_vs_inuse_usd": 138239989.0,
+  "annual_uc_mean": 1822.6,
+  "detector_present_gap_pp": 18.11,
+  "detector_absent_excess_per_year": 366.9,
+  "spread_beyond_room_gap_pp": 8.4,
+  "spread_excess_per_year": 153.1,
+  "note": "associational conversions; absolute risk differences applied to mean annual construction-phase count; not causal"
+ }
+}
