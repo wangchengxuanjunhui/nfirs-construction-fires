@@ -4,7 +4,7 @@ SHA-256 of every file in this repository except this manifest itself (GitHub con
 
 | Path | Bytes | SHA-256 |
 |---|---:|---|
-| `README.md` | 7,270 | de722cda5177c07959b87a1e1844c4640ce03fbd2ffbdae1be670cd4a4ae4899 |
+| `README.md` | 8,253 | 5fcad075aa73ba18b04b32296105792f3b960f32d06fb5120b0ad257eb46a420 |
 | `data/Figure1_source.csv` | 873 | b644fe943b52d4af252a56470fb9b0c3b3fe1baa9263af56574110c1425499bb |
 | `data/Figure2_source.csv` | 356 | 68fc92c6551bb51a8df0f286ea080e6e12003808e9e32409874b0488e65c8681 |
 | `data/Figure3_source.csv` | 2,105 | 574feb089e2b67c2a95f67a2421e5f0a4d3a24b294909a9f475d8291f85ec13e |
@@ -26,24 +26,34 @@ SHA-256 of every file in this repository except this manifest itself (GitHub con
 | `figures/Figure3.png` | 283,314 | 96d564f45827a005e35531ec8afdd2efb06820b21111543918defbaee7980516 |
 | `figures/Figure3.tif` | 625,496 | 95c1528ab197cd50964c8a02d6c7df71c15a03312c84e8da887ef46533546792 |
 | `manuscript/Manuscript_fire_v2.md` | 52,021 | e07e7d3884b2c2f55cbab543a96129c6d3386a7e11641f439d8ffb5acd52c8db |
+| `manuscript/Manuscript_fire_v2_Fire_submission.docx` | 756,248 | 32376d06c2ef26e768875ea476a8b6d0cfa91463f9a91e2e5ede9ea1995a7d94 |
+| `manuscript/Manuscript_fire_v2_Fire_submission.pdf` | 544,992 | 50caddeae60a343f7b1a68482466f85361e260ff7c6a28fc0038d082a48ea166 |
 | `manuscript/Numbers_traceability_fire_v2.md` | 9,008 | ae1ed06f83995da17095cd7f1ab5f752132a1ee46b10c9e8cfed4374c9448da7 |
-| `manuscript/Quality_gate_report.md` | 278 | 92719249626a952b81fda471008cd26306d7f7b43fab6e69891dceb8967518ed |
+| `manuscript/Quality_gate_report.md` | 278 | e16299ad01b00d5a64554677696f9ff0fa86d1bc72ba9f7de3a964200b0d0381 |
 | `manuscript/Revision_notes_fire_v2.md` | 4,939 | a17d4de3281f743ee249a99aed911f3fb06437886a37ff5c2198d3778af31528 |
 | `manuscript/STROBE_checklist_fire_v2.md` | 25,350 | 39ba71fa72741f7d485ec94b174a00ecba4849e9d9d28908fd166848297608fd |
 | `manuscript/创新性评估.md` | 20,198 | b669a28d5b1ab8a469055aa6d901f70ccf37a3ab759183b093f0b6c9df8f2541 |
 | `manuscript/外部对账_USFA_NFPA.md` | 15,643 | c4256367bf2363eaecb599b83b7d54c52e1f62d58ee10091f388b350acd37594 |
 | `manuscript/对抗自审_fire_v1.md` | 15,758 | a6526f62d061b13409d5e0665c916b811fa93a3c423bd2aea3394f2971ff3316 |
+| `manuscript/对抗自审_fire_v2.md` | 15,279 | cc1359f817a08d26b1055cc29d353fcc7ddbe15693cb2ea2e9e545bbc89f0bf9 |
+| `manuscript/排版核验_Fire_v2.md` | 4,494 | 219a517f0ad44680835b03b835f4fd72f8460049cbcbb360ec065f970b1a60c4 |
 | `manuscript/本刊自引检索与核验_Fire.md` | 13,588 | d3dd683472793a54367681caeea24f5a59d15dd1f10c33e9db5bf5bd6d98c591 |
 | `manuscript/目标刊推荐_改投.md` | 15,206 | 6094226bb78f783a262e8b10e9a3ccad9cab45c96f405c231f96e1f50657b553 |
+| `manuscript/门A_逐页目检记录_Fire_v2.md` | 3,448 | 9b3bc25291b19f4b4092901efa1439b6de1cb6cbed6ff05e9db813b928bdf418 |
+| `manuscript/门C_机械检查记录_Fire_v2.md` | 1,750 | 194a4694d0ab9ace419da849fec2d9d5eb989e5ef148775b3fd06a9a89d83a9c |
 | `results/check_numbers_fire_v2.json` | 32,636 | 8bb452140a65dc6329bdd089c7776c4bf57825428d4523f56572d2e9e8e382af |
 | `results/check_numbers_fire_v2_out.txt` | 11,984 | 92ff703a9de5c5856da4d84aabad7378e23c70d6b0ed6bfc734e2aed002ac84d |
+| `results/gate_text_fire_v2_submission.txt` | 1,816 | 216b74dd99d4aedbe54d7378093a86e9f1a506c2f45d184a79b94df5bd6cf3d4 |
 | `results/manuscript_fire_v2_meta.json` | 1,517 | a562b735d782f8230aef6935ffa888c39f2647682a373731e7cc252ebfa8b81a |
+| `results/verify_fire_submission_submission.json` | 4,556 | c29c849be2ea75c5cd48ba69fe2e9afa0c1e8b132bcae4c5bf7fe8439bacb5d4 |
 | `results/verify_manuscript_fire_v2.json` | 15,551 | 0f0bbe71a3cf388fd264f059ae5aa9c3280827cbe1de8429b08814042759bf81 |
 | `results/verify_strobe_v2.json` | 50 | 8cd2d3f6af0ae2d463dfe32173c7fcacc02ca91f143d7a03462a1870e38a90da |
+| `scripts/build_fire_submission_docx.py` | 18,371 | 8cd8f071545d620571432c086403c07d98acb87f1f7b04457af14af10c9ab380 |
 | `scripts/build_manuscript_fire_v2.py` | 56,663 | 3c23ee949916ab3007711396222e9bbe0b8fb3fd68dcbcceddde82b5dba987ed |
 | `scripts/check_numbers_fire_v2.py` | 46,525 | c22be89d787ae904d0052e1b73f82df8eddddd48458e824be9c1f28304851654 |
 | `scripts/compute_upgrade_stats.py` | 14,444 | c100d85061df37c27a2c376cb5e6d5ac58fa3c7eddaf4efe5249636abd075f11 |
 | `scripts/compute_v2_sensitivity.py` | 4,168 | ea74922cd5f055f9bb92147b4b10e6add98d295f381067dba0f4064693fbb069 |
+| `scripts/convert_fire_submission_pdf.py` | 737 | 7e483b8917acb36b8c29fa80caf09b3cfdc88640e861b8ab1e18e9c491204780 |
 | `scripts/external_reconciliation.py` | 23,642 | b67aba8a36c48a838aba1406d0e96e4c41c9e6de91dd2a67905184c5d73a80ed |
 | `scripts/fetch_union_records.py` | 2,548 | 7a4d196c944963bbbf51df6c3ca93748aed395a82bae63f5800eead2955285b5 |
 | `scripts/make_figures_fire_v1.py` | 23,910 | 8f6ef102ef5a462515bbf7a359208f04381004cd666a8e943887c95f3fa8aad5 |
@@ -53,5 +63,6 @@ SHA-256 of every file in this repository except this manifest itself (GitHub con
 | `scripts/q_denominator_breakdown.py` | 5,200 | a68576df7407fac7731d932598f4e185445b695c003d9c1a47d7d7562c4c4de8 |
 | `scripts/q_reconcile_counts.py` | 3,738 | 78484df75bef17984b20dcdd328b845950f9cdab0e0497b2e9ab351b9addb961 |
 | `scripts/q_uc981.py` | 6,620 | 419f373cdfc109e6932003a3c880b34d16bdf14f0762c308159f5d33201ea92a |
+| `scripts/verify_fire_submission.py` | 7,623 | 2ba2731d2c6b6ab418ede1e24530754489c3058b9eed9629b6a9881b7adf2680 |
 | `scripts/verify_manuscript_fire_v2.py` | 13,650 | b05a9ba4bfa0844be4d6e0d9c250ed24a7728040bd2dd36e6faf03699aabac9b |
 | `scripts/verify_strobe_v2.py` | 4,456 | d3b76b102bea2b34ec1a5ad23ff9c2306998693789e8d31bce78c78671449142 |
