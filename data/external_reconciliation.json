@@ -1,0 +1,402 @@
+{
+ "created": "2026-12-26",
+ "project": "Construction-phase fires (FISJ-D-26-01296) - external reconciliation",
+ "sources": {
+  "nfpa_construction_report.pdf": {
+   "url": "https://content.nfpa.org/-/media/Project/Storefront/Catalog/Files/Research/NFPA-Research/Building-and-life-safety/osFiresInStructuresUnderConstruction.pdf",
+   "bytes": 4421310,
+   "sha256": "9d175ac06deef1b25d910fb1699f5e57b72919ac663db816d9843c8bc755c211",
+   "accessed": "2026-12-26"
+  },
+  "nfpa_construction_tables.pdf": {
+   "url": "https://content.nfpa.org/-/media/Project/Storefront/Catalog/Files/Research/NFPA-Research/Building-and-life-safety/osStructuresUnderConstructionTables.pdf",
+   "bytes": 1347286,
+   "sha256": "ab49ba4e7c32bf38868356ce57f05cff2a1e9d45e203800f2ef6331fe4df5dd3",
+   "accessed": "2026-12-26"
+  },
+  "nfpa_fireloss_2024.pdf": {
+   "url": "https://content.nfpa.org/-/media/Project/Storefront/Catalog/Files/Research/NFPA-Research/US-Fire-Problem/osFireLoss.pdf",
+   "bytes": 707368,
+   "sha256": "38254bcc499b5c77784d3aa1cf18be1c42e42c2db16fcf31ab7d6be9c455c84d",
+   "accessed": "2026-12-26"
+  },
+  "usfa_residential_fires.html": {
+   "url": "https://www.usfa.fema.gov/data-insights/nfirs/archive/residential-fires/",
+   "bytes": 79693,
+   "sha256": "10a4361970b6ecc505df34956b79f7f2cf767d5bad975fda526d000c0fb22cd1",
+   "accessed": "2026-12-26"
+  },
+  "usfa_nonresidential_fires.html": {
+   "url": "https://www.usfa.fema.gov/data-insights/nfirs/archive/non-residential-fires/",
+   "bytes": 79793,
+   "sha256": "302e9877e3ce29760c5621b88a2e1b62fbbb58528ed8598b1bbb2cd6d459388b",
+   "accessed": "2026-12-26"
+  },
+  "usfa_statistics.html": {
+   "url": "https://www.usfa.fema.gov/statistics/",
+   "bytes": 108162,
+   "sha256": "dbb6235ee7b853d7fc6ab46080a0cb3d850ad22c003915f79c96ae3269bd0be0",
+   "accessed": "2026-12-26"
+  },
+  "usfa_national_estimate_methodology.pdf": {
+   "url": "https://www.usfa.fema.gov/downloads/pdf/statistics/national_estimate_methodology.pdf",
+   "bytes": 271271,
+   "sha256": "8f075fc89795915186325def7705ab75a2c0ad58bad826a18efb1984fee62c65",
+   "accessed": "2026-12-26"
+  },
+  "nfpa_methodology_2024_survey.pdf": {
+   "url": "https://content.nfpa.org/-/media/Project/Storefront/Catalog/Files/Research/NFPA-Research/PDFs/MethodologyForFireLoss.pdf",
+   "bytes": 191238,
+   "sha256": "39180bdd2e2d4cf4e2d8db5f2ab09c9a7b5bcf3a442e84d225369b03f39f80b6",
+   "accessed": "2026-12-26"
+  },
+  "nfpa_how_estimates_home_structure.pdf": {
+   "url": "https://content.nfpa.org/-/media/Project/Storefront/Catalog/Files/Research/NFPA-Research/PDFs/HowNationalEstimatesAreCalculatedForHomeStructureFires.pdf",
+   "bytes": 407776,
+   "sha256": "5cce493d994489dc31c97e5ceb45f19d21a53dd84899d4f211d0cfd1e6b2990f",
+   "accessed": "2026-12-26"
+  },
+  "usfa_access_nfirs_data.html": {
+   "url": "https://www.usfa.fema.gov/data-insights/nfirs/data/",
+   "bytes": 60482,
+   "sha256": "a87f00c563884099ffd5aa5202f0d3dc5681329a9f82736f1d8cb836e3f0109f",
+   "accessed": "2026-12-26"
+  }
+ },
+ "nfpa_construction": {
+  "authors": "Richard Campbell",
+  "date": "October 2023",
+  "pages": 7,
+  "headline_sentence": "From 2017 to 2021, local fire departments responded to an estimated average of 4,440 fires in structures under construction per year. These fires caused an annual average of five civilian deaths, 59 civilian injuries, and $370 million in direct property damage.",
+  "share_sentence": "Only 1 percent of all the reported structure fires were in structures under construction, but these fires accounted for 3 percent of the direct property damage in structure fires.",
+  "residential_sentence": "Three of every four fires (76 percent) in structures under construction involved residential properties.",
+  "page_of_headline": 2,
+  "local_copy": "sources/nfpa_construction_report.pdf"
+ },
+ "nfpa_construction_tables": {
+  "page_of_total_split": 11,
+  "printed_page_of_total_split": 10,
+  "total_fires": 4440,
+  "non_confined": 3070,
+  "confined": 1370,
+  "non_confined_pct": 69,
+  "confined_pct": 31,
+  "table2_years": {
+   "2017": 4000,
+   "2018": 4300,
+   "2019": 4600,
+   "2020": 4800,
+   "2021": 4500
+  },
+  "table2_mean_2017_2021": 4440.0,
+  "table2_mean_2019_2021": 4633.333333333333,
+  "residential_2017_2021": 3370,
+  "residential_share_pct": 76,
+  "deaths": 5,
+  "injuries": 59,
+  "property_damage_million": 370,
+  "method_note": "Estimates were derived from the US Fire Administration's National Fire Incident Reporting System (NFIRS) and NFPA's annual fire department experience survey and include proportional shares of unknown or missing data.",
+  "intro_year_quirk": "The supporting-tables introduction says '2016 to 2020 annual averages' (a leftover from the previous edition), while the report text (October 2023), Table 1 and Table 2 headings and the 2017-2021 year rows are labelled '2017-2021 Annual Averages'. Treated as a typographical residue; the 2017-2021 period is used throughout.",
+  "local_copy": "sources/nfpa_construction_tables.pdf"
+ },
+ "nfpa_fireloss_2024": {
+  "authors": "Shelby Hall",
+  "date": "November 2025",
+  "total_fires_2024": 1388000,
+  "structure_fires_2024": 470500,
+  "residential_structure_fires_2024": 351000,
+  "nonresidential_structure_fires_2024": 119500,
+  "civilian_deaths_2024": 3920,
+  "civilian_injuries_2024": 11780,
+  "property_loss_million_2024": 19086,
+  "structure_deaths_2024": 3170,
+  "structure_injuries_2024": 10335,
+  "structure_loss_million_2024": 15305,
+  "residential_structure_deaths_2024": 3000,
+  "residential_structure_injuries_2024": 9330,
+  "residential_structure_loss_million_2024": 11690,
+  "nonresidential_structure_deaths_2024": 170,
+  "nonresidential_structure_injuries_2024": 1020,
+  "nonresidential_structure_loss_million_2024": 3615,
+  "local_copy": "sources/nfpa_fireloss_2024.pdf"
+ },
+ "usfa_2024": {
+  "residential_2024": {
+   "fires": 343000,
+   "deaths": 2975,
+   "injuries": 9225,
+   "dollar_loss": 11561100000
+  },
+  "nonresidential_2024": {
+   "fires": 111900,
+   "deaths": 150,
+   "injuries": 950,
+   "dollar_loss": 3473800000
+  },
+  "total_fires_2024": 1388000,
+  "total_deaths_2024": 3920,
+  "total_injuries_2024": 11780,
+  "total_dollar_loss_2024": 19086000000,
+  "statistics_page_series_table_2024": {
+   "fires": 1388000,
+   "deaths": 3920,
+   "injuries": 11780,
+   "dollar_loss": 19086000000,
+   "read_from": "rendered https://www.usfa.fema.gov/statistics/ (web_fetch, 2026-12-26); table loaded client-side, not present in raw HTML",
+   "agrees_with_nfpa_fireloss": true
+  },
+  "statistics_page_trend_widget_note": "The Statistics page also shows a trend widget with 2024 Fires = 1,414,191 (and $21.3 billion loss), which differs from the series table (1,388,000 fires; $19,086,000,000). The series table agrees with NFPA Fire Loss in the United States During 2024 (1,388,000 fires), so the series table is used and the widget figure is not.",
+  "sources": [
+   "usfa_residential_fires.html",
+   "usfa_nonresidential_fires.html",
+   "usfa_statistics.html"
+  ],
+  "residential_plus_nonresidential_fires": 454900,
+  "residential_plus_nonresidential_deaths": 3125,
+  "residential_plus_nonresidential_injuries": 10175,
+  "residential_plus_nonresidential_loss": 15034900000
+ },
+ "usfa_methodology": {
+  "title": "USFA National Estimates Methodology for Building Fires and Losses, August 2012",
+  "formula_1": "National Estimate of Building Fires = NFIRS raw count of building fires / NFIRS raw count of structure fires * NFPA estimate of structure fires",
+  "page_formula_1": 8,
+  "source": "usfa_national_estimate_methodology.pdf",
+  "note": "USFA scales the NFPA survey structure-fire estimate by the NFIRS building/structure ratio; national estimates are not raw NFIRS tallies."
+ },
+ "nfpa_survey_methodology": {
+  "title": "Methodology used for calculating national estimates from NFPA's 2024 fire experience survey (November 2025)",
+  "responses": 1968,
+  "sample_size": 22393,
+  "response_rate_pct": 8.7,
+  "population_protected_million": 88.5,
+  "population_share_pct": 26,
+  "estimate_fires_2024": 1388000,
+  "estimate_fires_range_2024": "1,357,000 to 1,419,000",
+  "estimate_deaths_2024": 3920,
+  "estimate_injuries_2024": 11780,
+  "estimate_property_loss_2024": "$19.1 billion",
+  "source": "nfpa_methodology_2024_survey.pdf"
+ },
+ "nfpa_estimates_how": {
+  "title": "How NFPA's National Estimates Are Calculated for Home Structure Fires",
+  "quote_participation": "Roughly two-thirds of U.S. fire departments participate, although not all of these departments provide data every year.",
+  "quote_scaling": "Scaling ratios are obtained by comparing NFPA's projected totals of residential structure fires, non-residential structure fires, vehicle fires, and outside and other fires, and associated civilian deaths, civilian injuries, and direct property damage with comparable totals in NFIRS.",
+  "quote_mutual_aid": "Estimates of specific fire problems and circumstances are obtained by multiplying the NFIRS data by the scaling ratios. Reports for incidents in which mutual aid was given are excluded from NFPA's analyses.",
+  "quote_unknowns": "For most fields other than Property Use and Incident Type, NFPA allocates unknown data proportionally among known data.",
+  "source": "nfpa_how_estimates_home_structure.pdf"
+ },
+ "usfa_access_nfirs": {
+  "quote_sunset": "Beginning in January 2026, NFIRS was decommissioned and all fire department reporting moved to the National Emergency Response Information System (NERIS). Therefore, 2025 was the last year for which the NFIRS PDR was produced.",
+  "quote_raw_data": "Using raw NFIRS data as a count of fires and associated deaths, injuries and dollar loss is not a proper use of the PDR.",
+  "source": "usfa_access_nfirs_data.html"
+ },
+ "our_nfirs_counts": {
+  "years": [
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025
+  ],
+  "annual": [
+   {
+    "year": 2019,
+    "applicable_building_fires_111_reporting": 156984,
+    "construction_111_reporting": 2045,
+    "construction_share_applicable": 0.013026805279518931,
+    "structure_all_aid": 489562,
+    "structure_no_aid": 337163,
+    "building_incl_confined_no_aid": 336915,
+    "building_111_112_no_aid": 167274,
+    "type111_all_aid": 287806,
+    "type112_all_aid": 15533,
+    "confined_all_aid": 185756,
+    "type110_all_aid": 467,
+    "fires_all_aid": 1110190,
+    "fires_no_aid": 882715
+   },
+   {
+    "year": 2020,
+    "applicable_building_fires_111_reporting": 126816,
+    "construction_111_reporting": 1700,
+    "construction_share_applicable": 0.01340524854907898,
+    "structure_all_aid": 440739,
+    "structure_no_aid": 292822,
+    "building_incl_confined_no_aid": 292674,
+    "building_111_112_no_aid": 135286,
+    "type111_all_aid": 254126,
+    "type112_all_aid": 13387,
+    "confined_all_aid": 172917,
+    "type110_all_aid": 309,
+    "fires_all_aid": 1063475,
+    "fires_no_aid": 831877
+   },
+   {
+    "year": 2021,
+    "applicable_building_fires_111_reporting": 125232,
+    "construction_111_reporting": 1589,
+    "construction_share_applicable": 0.012688450236361313,
+    "structure_all_aid": 439275,
+    "structure_no_aid": 278994,
+    "building_incl_confined_no_aid": 278885,
+    "building_111_112_no_aid": 134006,
+    "type111_all_aid": 263924,
+    "type112_all_aid": 14197,
+    "confined_all_aid": 160981,
+    "type110_all_aid": 173,
+    "fires_all_aid": 1068722,
+    "fires_no_aid": 820821
+   },
+   {
+    "year": 2022,
+    "applicable_building_fires_111_reporting": 143759,
+    "construction_111_reporting": 1886,
+    "construction_share_applicable": 0.01311917862533824,
+    "structure_all_aid": 502571,
+    "structure_no_aid": 319188,
+    "building_incl_confined_no_aid": 319089,
+    "building_111_112_no_aid": 154347,
+    "type111_all_aid": 303272,
+    "type112_all_aid": 16664,
+    "confined_all_aid": 182450,
+    "type110_all_aid": 185,
+    "fires_all_aid": 1263168,
+    "fires_no_aid": 968504
+   },
+   {
+    "year": 2023,
+    "applicable_building_fires_111_reporting": 149174,
+    "construction_111_reporting": 2095,
+    "construction_share_applicable": 0.014044002306031882,
+    "structure_all_aid": 504035,
+    "structure_no_aid": 331106,
+    "building_incl_confined_no_aid": 330913,
+    "building_111_112_no_aid": 159267,
+    "type111_all_aid": 299449,
+    "type112_all_aid": 15936,
+    "confined_all_aid": 188335,
+    "type110_all_aid": 315,
+    "fires_all_aid": 1269518,
+    "fires_no_aid": 996389
+   },
+   {
+    "year": 2024,
+    "applicable_building_fires_111_reporting": 141104,
+    "construction_111_reporting": 1887,
+    "construction_share_applicable": 0.013373114865631024,
+    "structure_all_aid": 468594,
+    "structure_no_aid": 304919,
+    "building_incl_confined_no_aid": 304791,
+    "building_111_112_no_aid": 150555,
+    "type111_all_aid": 283655,
+    "type112_all_aid": 14755,
+    "confined_all_aid": 169903,
+    "type110_all_aid": 281,
+    "fires_all_aid": 1210754,
+    "fires_no_aid": 950352
+   },
+   {
+    "year": 2025,
+    "applicable_building_fires_111_reporting": 120260,
+    "construction_111_reporting": 1556,
+    "construction_share_applicable": 0.01293863296191585,
+    "structure_all_aid": 416132,
+    "structure_no_aid": 279133,
+    "building_incl_confined_no_aid": 279029,
+    "building_111_112_no_aid": 129970,
+    "type111_all_aid": 239879,
+    "type112_all_aid": 14055,
+    "confined_all_aid": 161926,
+    "type110_all_aid": 272,
+    "fires_all_aid": 1076668,
+    "fires_no_aid": 853476
+   }
+  ],
+  "applicable_total_2019_2025": 963329,
+  "uc_total_2019_2025": 12758,
+  "uc_per_year_2019_2025": 1822.5714285714287,
+  "uc_per_year_2019_2021": 1778.0,
+  "uc_total_2019_2021": 5334,
+  "applicable_2019_2021": 409032,
+  "share_2019_2025_pct": 1.3243658189465903,
+  "share_2019_2021_pct": 1.3040544505075398,
+  "uc_share_wilson_2019_2025": {
+   "k": 12758,
+   "n": 963329,
+   "p": 0.013244,
+   "lo": 0.013017,
+   "hi": 0.013474
+  },
+  "uc_loss_usd_2019_2025": 1805768902,
+  "loss_share_uc_pct": 2.9326000000000003,
+  "struct_status1_by_inctype_2019_2025": {
+   "116": 25,
+   "113": 133,
+   "114": 25,
+   "118": 142,
+   "111": 13078,
+   "112": 468,
+   "117": 4,
+   "115": 2
+  },
+  "struct_status1_total_2019_2025": 13877,
+  "struct_status1_per_year_2019_2025": 1982.4285714285713
+ },
+ "scaling_comparison_2024": {
+  "usfa_building_total_2024": 454900,
+  "nfpa_structure_2024": 470500,
+  "our_structure_no_aid_2024": 304919,
+  "our_building_incl_confined_no_aid_2024": 304791,
+  "our_type111_reporting_2024": 141104,
+  "our_structure_all_aid_2024": 468594,
+  "scale_structure_2024": 1.5430327398423844,
+  "scale_usfa_building_2024": 1.4924981380683813,
+  "scale_total_fires_2024": 1.46051147364345,
+  "usfa_building_over_nfpa_structure_2024": 0.9668437832093517,
+  "usfa_res_over_nfpa_res_structure_2024": 0.9772079772079773,
+  "usfa_nonres_over_nfpa_nonres_structure_2024": 0.9364016736401674,
+  "nfpa_structure_over_our_structure_all_aid_2024": 1.0040674869930046
+ },
+ "construction_reconciliation": {
+  "nfpa_total_2017_2021": 4440,
+  "nfpa_nonconfined_2017_2021": 3070,
+  "nfpa_confined_2017_2021": 1370,
+  "nfpa_mean_2019_2021_from_table2": 4633.333333333333,
+  "our_uc_2019_2021_per_year": 1778.0,
+  "our_uc_2019_2025_per_year": 1822.5714285714287,
+  "ratio_nfpa_total_to_our_2019_2021": 2.4971878515185604,
+  "ratio_nfpa_nonconfined_to_our_2019_2021": 1.7266591676040495,
+  "ratio_nfpa_total_to_our_2019_2025": 2.4361185138736476,
+  "ratio_nfpa_nonconfined_to_our_2019_2025": 1.684433296754977,
+  "expected_uc_if_scaled_structure": 2743.5122114397595,
+  "expected_uc_if_scaled_usfa_building": 2653.661689485582,
+  "nfpa_nonconfined_over_scaled_structure": 1.1190035849663318,
+  "all_struct_status1_per_year_2019_2025": 1982.4285714285713,
+  "ratio_nfpa_nonconfined_to_all_struct_status1": 1.5486056063990776,
+  "ratio_nfpa_total_to_all_struct_status1": 2.2396771636520865,
+  "note": "Comparing like with like: the NFPA total 4,440/yr includes 1,370 confined fires (31%) which do not carry the Structure Fire Module building-status field in NFIRS; the non-confined component 3,070/yr is the comparator for the type-111 denominator. After scaling by the overall national-estimate factor (1.46-1.54 for all fires / structure fires in 2024), the raw construction-phase count is of the same order as the NFPA non-confined estimate; the remaining gap to 4,440 is the confined component."
+ },
+ "derived_for_text": {
+  "nfpa_uc_confined_share_pct": 30.855855855855857,
+  "nfpa_uc_nonconfined_share_pct": 69.14414414414415,
+  "nfpa_uc_table2_mean_2019_2021": 4633.3,
+  "ratio_nfpa_uc_2019_2021_mean_to_our_2019_2021": 2.61,
+  "usfa_building_total_deaths_2024": 3125,
+  "usfa_building_total_injuries_2024": 10175,
+  "usfa_building_total_loss_2024": 15034900000,
+  "our_aid_given_share_type111_2024_pct": 50.25506336923375,
+  "our_aid_given_share_structure_2024_pct": 34.92895769045272,
+  "our_type111_over_structure_no_aid_2024_pct": 46.27589622161951,
+  "our_building_incl_confined_no_aid_vs_usfa_pct": 67.00175862826995,
+  "nfpa_nonconfined_minus_scaled_structure_2019_2021": 326.5,
+  "nfpa_nonconfined_minus_scaled_usfa_building_2019_2021": 416.3,
+  "pu981_confined_2019_2025": 956,
+  "pu981_confined_per_year_2019_2025": 136.6,
+  "all_struct_status1_per_year_2019_2025": 1982.4,
+  "all_struct_status1_111": 13078,
+  "all_struct_status1_112": 468,
+  "all_struct_status1_confined": 331
+ }
+}
