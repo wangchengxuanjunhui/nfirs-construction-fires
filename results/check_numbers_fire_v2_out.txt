@@ -1,0 +1,181 @@
+check_numbers_fire_v2: checks=179 failed=0 sha256=e07e7d3884b2c2f55cbab543a96129c6d3386a7e11641f439d8ffb5acd52c8db
+groups: A_structure=20, B_table1=28, C_table2=13, D_trends=14, E_code981=19, F_table5=21, G_external=15, H_loss_distribution=11, I_risk_conversions=6, J_sensitivity=6, K_abstract_conclusions=7, L_v2_breakdown_sensitivity=19
+[PASS] A01 manuscript sha256 equals manuscript_fire_v2_meta.json sha256
+[PASS] A02 manuscript byte size equals meta bytes
+[PASS] A03 abstract word count is 200 (limit 200)
+[PASS] A04 5 highlights, each <=85 chars
+[PASS] A05 8 keywords (Fire limit 3-10)
+[PASS] A06 25 references numbered sequentially
+[PASS] A07 citations first appear in order 1..25 and all 25 are cited
+[PASS] A08 3 Fire journal self-citations (target 2-3)
+[PASS] A09 all abstract numbers (>=3 digits) also appear in the body
+[PASS] A10_1 Table 1 caption present
+[PASS] A10_2 Table 2 caption present
+[PASS] A10_3 Table 3 caption present
+[PASS] A10_4 Table 4 caption present
+[PASS] A10_5 Table 5 caption present
+[PASS] A10_6 Table 6 caption present
+[PASS] A11_1 Figure 1 caption present
+[PASS] A11_2 Figure 2 caption present
+[PASS] A11_3 Figure 3 caption present
+[PASS] A12 no TODO/TBD/XXX placeholders
+[PASS] A13 stale FSJ numbers absent (2,040 / 96.2% / 1,119); 13,877 only in 331 breakdown
+[PASS] B01_2019 Table 1 row 2019 equals revision_data + aux query
+[PASS] B02_2019 2019 aux structure_total equals revision_data total_struct
+[PASS] B01_2020 Table 1 row 2020 equals revision_data + aux query
+[PASS] B02_2020 2020 aux structure_total equals revision_data total_struct
+[PASS] B01_2021 Table 1 row 2021 equals revision_data + aux query
+[PASS] B02_2021 2021 aux structure_total equals revision_data total_struct
+[PASS] B01_2022 Table 1 row 2022 equals revision_data + aux query
+[PASS] B02_2022 2022 aux structure_total equals revision_data total_struct
+[PASS] B01_2023 Table 1 row 2023 equals revision_data + aux query
+[PASS] B02_2023 2023 aux structure_total equals revision_data total_struct
+[PASS] B01_2024 Table 1 row 2024 equals revision_data + aux query
+[PASS] B02_2024 2024 aux structure_total equals revision_data total_struct
+[PASS] B01_2025 Table 1 row 2025 equals revision_data + aux query
+[PASS] B02_2025 2025 aux structure_total equals revision_data total_struct
+[PASS] B10 Table 1 total structure fires 3,260,908
+[PASS] B11 Table 1 total confined 1,222,268
+[PASS] B12 Table 1 total applicable 963,329 and coded 963,232 and missing 97
+[PASS] B13 Table 1 total under construction 12,758 and in normal use 803,863
+[PASS] B14 Table 1 total share 1.32 equals Wilson point estimate
+[PASS] B15 Table 1 total row present
+[PASS] B16 raw coded 1,081,478 of 3,260,908 = 33.2%
+[PASS] B17 Section 3.1: confined 37.5%, coverage 99.99%, missing 0.01%
+[PASS] B18 Section 3.1: applicable range 120,260 (2025) to 156,984 (2019)
+[PASS] B19 Section 3.1: 0 to 62 missing records per year
+[PASS] B20 Section 3.1: corrected coverage sentence (>=99.95% every year)
+[PASS] B21 Section 3.1: confined shares 36.3% to 39.2%
+[PASS] B22 Section 3.1: raw coverage 31.8% to 36.1%
+[PASS] B23 Section 3.1: applicable coverage 99.95% to 100%
+[PASS] C01_2019 Table 2 row 2019 equals revision_data losses
+[PASS] C01_2020 Table 2 row 2020 equals revision_data losses
+[PASS] C01_2021 Table 2 row 2021 equals revision_data losses
+[PASS] C01_2022 Table 2 row 2022 equals revision_data losses
+[PASS] C01_2023 Table 2 row 2023 equals revision_data losses
+[PASS] C01_2024 Table 2 row 2024 equals revision_data losses
+[PASS] C01_2025 Table 2 row 2025 equals revision_data losses
+[PASS] C10 Table 2 total loss 1,805.8 million and 61,574.9 million
+[PASS] C11 Table 2 total share 2.93% and mean 141,540
+[PASS] C12 Section 3.5: annual share 1.39% (2021) to 5.32% (2023)
+[PASS] C13 Section 3.5: US$1.81 billion, 2.93% of US$61.57 billion
+[PASS] C14 Section 3.5: in-use loss US$52.81 billion (85.8%), mean US$65,691
+[PASS] C15 Section 3.5: mean 141,540 is 2.2 times overall 63,925
+[PASS] D01 Table 3 Poisson count -1.14 (-2.00 to -0.28), p=0.0094, dispersion 28.63
+[PASS] D02 Table 3 negative binomial -1.16 (-5.00 to 2.84), p=0.565, alpha 0.011
+[PASS] D03 Table 3 OLS -1.19 (-7.06 to 5.05), p=0.637, R2=0.048
+[PASS] D04 Table 3 Poisson offset +0.35 (-0.52 to 1.22), p=0.434, dispersion 2.30
+[PASS] D05 Table 3 Poisson 2020-excluded -2.00 (-2.91 to -1.07), p<0.001, dispersion 30.32
+[PASS] D06 Table 3 offset 2020-excluded +0.51 (-0.43 to 1.47), p=0.286, dispersion 2.67
+[PASS] D07 Section 3.2: Poisson text -1.14% (-2.00% to -0.28%), p=0.0094, 28.63
+[PASS] D08 Section 3.2: NB -1.16% (-5.00% to 2.84%, p = 0.565)
+[PASS] D09 Section 3.2: OLS -1.19% (-7.06% to 5.05%, p = 0.637, R² = 0.048)
+[PASS] D10 Section 3.2: offset +0.35% (-0.52% to 1.22%, p = 0.434, dispersion 2.30)
+[PASS] D11 Section 3.2: 2020-excluded count -2.00% (p<0.001, 30.32), share +0.51% (-0.43% to 1.47%, p=0.286, 2.67)
+[PASS] D12 Section 3.2: annual counts line equals upgrade_stats annual uc
+[PASS] D13 Section 3.2: mean annual count 1,822.6
+[PASS] D14 Section 3.2: annual share range 1.27% to 1.40%
+[PASS] E01_status1 Table 4 row status1 present
+[PASS] E01_pu981 Table 4 row pu981 present
+[PASS] E01_both Table 4 row both present
+[PASS] E01_only_status1 Table 4 row only_status1 present
+[PASS] E01_only_pu981 Table 4 row only_pu981 present
+[PASS] E01_union Table 4 row union present
+[PASS] E02 cross_981 counts equal 12,758/482/328/12,430/154/12,912
+[PASS] E03_status1 share of applicable status1 equals 1.32%
+[PASS] E03_pu981 share of applicable pu981 equals 0.05%
+[PASS] E03_both share of applicable both equals 0.03%
+[PASS] E03_only_status1 share of applicable only_status1 equals 1.29%
+[PASS] E03_only_pu981 share of applicable only_pu981 equals 0.02%
+[PASS] E03_union share of applicable union equals 1.34%
+[PASS] E04 482/12,758 = 3.8% and 12,430/12,758 = 97.4% and +1.21% union
+[PASS] E05 all structure fires: 1,740 code 981; 956 (54.9%) confined; 637 type 111; 147 type 112
+[PASS] E06 top property uses 419 (7,274, 57.0%), 429 (1,349, 10.6%), 400 (982, 7.7%), 981 (328, 2.6%)
+[PASS] E07 union outcomes 54.7% / 28.6% / 80.9%
+[PASS] E08 union mean loss US$140,364 (105,878-184,811), n=12,912
+[PASS] E09 union Wilson CI 1.32% to 1.36%
+[PASS] F01_1 Table 5 row spread_beyond_room equals shares/CIs
+[PASS] F01_2 Table 5 row spread_beyond_building equals shares/CIs
+[PASS] F01_3 Table 5 row detector_present equals shares/CIs
+[PASS] F01_4 Table 5 row detector_none equals shares/CIs
+[PASS] F01_5 Table 5 row detector_undetermined equals shares/CIs
+[PASS] F01_6 Table 5 row aes_present equals shares/CIs
+[PASS] F01_7 Table 5 row aes_partial equals shares/CIs
+[PASS] F01_8 Table 5 row aes_none equals shares/CIs
+[PASS] F01_9 Table 5 row aes_undetermined equals shares/CIs
+[PASS] F02_1 Table 5 spread category Confined to object of origin
+[PASS] F02_2 Table 5 spread category Confined to room of origin
+[PASS] F02_3 Table 5 spread category Confined to floor of origin
+[PASS] F02_4 Table 5 spread category Confined to building of origin
+[PASS] F02_5 Table 5 spread category Beyond building of origin
+[PASS] F03 Table 5 mean loss row 141,540 (bootstrap 106,772 to 187,400) | 65,691
+[PASS] F04 Table 5 total loss rows 1.81 / 52.81 billion
+[PASS] F05 Section 3.4: 54.7% (53.8-55.6) vs 46.3% (46.2-46.4), +8.40 (7.53-9.27)
+[PASS] F06 Section 3.4: beyond building 7.4% vs 6.7%, +0.63 (0.19 to 1.10)
+[PASS] F07 Section 3.4: detector present 28.6% vs 46.8%, -18.11 (-18.90 to -17.31)
+[PASS] F08 Section 3.4: detector none 47.4% vs 27.2%, +20.13 (19.26 to 21.01); undetermined 24.0% vs 26.0%, -2.02 (-2.76 to -1.27)
+[PASS] F09 Section 3.4: AES absent 81.0% vs 81.7% (-0.64, -1.34 to +0.04), present 7.8% vs 8.9%, partial 1.1% vs 0.4%, undet 10.1% vs 9.1%
+[PASS] G01 Table 6 all fires 2024: 1,388,000 / 950,352 / 1.461
+[PASS] G02 Table 6 structure fires 2024: 470,500 / 304,919 / 1.543
+[PASS] G03 Table 6 building fires 2024: 454,900 / 304,791 / 1.492
+[PASS] G04 Table 6 construction 2017-2021: 4,440; 3,070 (69%); 1,370 (31%)
+[PASS] G05 ratios 2.50 and 1.73 of 1,778
+[PASS] G06 scaled range 2,597 to 2,744
+[PASS] G07 residual 326 to 473 per year (11% to 15%)
+[PASS] G08 NFPA annual values 4,000/4,300/4,600/4,800/4,500
+[PASS] G09 Section 4.3: 1.73 times 1,778; 3,070 non-confined; 1,370 confined
+[PASS] G10 Section 4.3: response 8.7% (1,968 of 22,393), 88.5 million, 26%
+[PASS] G11 Section 4.3: 343,000 residential + 111,900 non-residential = 454,900; 470,500
+[PASS] G12 Section 4.3: 331 confined status=1 fires and 956 code 981 confined
+[PASS] G13 Section 4.3: sampling error stated as too small; estimate range stays in source JSON
+[PASS] G14 Section 4.3: 2.50 times total 4,440 vs 1,778 (table row)
+[PASS] G15 Section 4.3: NFIRS decommissioned Jan 2026 and 2019-2025 final window
+[PASS] H01 record-level union set: 12,758 status=1 records, loss sum 1,805,768,902
+[PASS] H02 median 2,000
+[PASS] H03 p95 325,750
+[PASS] H04 p99 1,507,020
+[PASS] H05 max 200,000,000
+[PASS] H06 largest 1% (k=127) = 63.5% of loss
+[PASS] H07 largest 0.1% (k=12) = 38.4% of loss
+[PASS] H08 99% winsorized mean 66,688
+[PASS] H09 2023 mean 236,912 and max 200,000,000
+[PASS] H10 2023 mean without the 200M fire is ~141,514 (supports 'driven mainly by')
+[PASS] H11 bootstrap mean CI 106,772-187,400 and n=12,758
+[PASS] I01 mean loss difference 75,849 (141,540 - 65,691)
+[PASS] I02 cumulative excess US$967.7 million
+[PASS] I03 annual excess US$138.2 million
+[PASS] I04 detector absence excess 366.9 fires/year
+[PASS] I05 spread excess 153.1 fires/year
+[PASS] I06 mean annual count 1,822.6 used in conversions
+[PASS] J01 union adds 154 fires (+1.21%) and share 1.34%
+[PASS] J02 2024 comparison spread 54.5% vs 45.7%
+[PASS] J03 2024 comparison detector present 28.5% vs 46.8%
+[PASS] J04 2024 comparison AES none 79.1% vs 79.8%
+[PASS] J05 all-department type 111 status=1 total 13,078 (+320, +2.5%)
+[PASS] J06 all-department type 111 status=1 2024 = 1,941 vs 1,887 (+2.9%)
+[PASS] K01 abstract: 3,260,908 records; 963,329; 99.99%; 12,758 (1.32%, CI 1.30-1.35)
+[PASS] K02 abstract: 482, 3.8%; 803,863; 54.7 vs 46.3 (+8.40, 7.53-9.27)
+[PASS] K03 abstract: detector 28.6 vs 46.8 (-18.11, -18.90 to -17.31); AES 81.0 vs 81.7
+[PASS] K04 abstract: mean loss 141,540 (106,772-187,400), median 2,000
+[PASS] K05 highlights: 99.99%, 12,758, 482, 3.8%
+[PASS] K06 conclusions restate main counts and CIs
+[PASS] K07 conclusions: spread/detector/AES and loss restated
+[PASS] L01 denominator breakdown totals recomputed from denominator_breakdown.json
+[PASS] L02 breakdown sums: parts 1,075,311 and coded 118,246 and total 1,081,478
+[PASS] L03 breakdown percentages 2.6 / 35.8 / 9.3 / 4.5 printed
+[PASS] L04 breakdown sentence in 3.1 and Table 1 note
+[PASS] L05 2025-excluded Poisson +1.07 (-0.03 to 2.17), p=0.056, dispersion 24.63
+[PASS] L06 2025-excluded negative binomial +1.03 and OLS +1.14 printed
+[PASS] L07 2025-excluded share model +0.90 (-0.17 to 1.98), p=0.098, dispersion 2.09
+[PASS] L08 2020+2025 excluded +0.16 (p=0.787) and share +1.14 (p=0.053)
+[PASS] L09 2019-2024 mean annual count 1,867.0 and share range 1.27-1.40
+[PASS] L10 P1-3 wording: no statistically significant monotone trend; old wording gone
+[PASS] L11 P1-4 illustrative arithmetic wording; old excess wording gone
+[PASS] L12 P1-2 residual wording: sampling error order of magnitude too small
+[PASS] L13 P1-5 public repository URL in Data Availability; no upon acceptance
+[PASS] L14 P1-7 2.2 times clarified as mean for all applicable building fires; in-use mean 65,691
+[PASS] L15 P2 notes: Table 5 unrounded differences, Table 3 equidispersion note
+[PASS] L16 2.2x / median / 99% winsorized mean also in abstract
+[PASS] L17 2025-excluded models described in 3.2 and 3.6
+[PASS] L18 Table 3 has four 2025-excluded rows and two 2020+2025-excluded rows
+[PASS] L19 old absolute-wording artefacts absent: denominator artefact / excess of
