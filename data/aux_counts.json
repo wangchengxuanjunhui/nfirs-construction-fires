@@ -1,0 +1,59 @@
+{
+ "source": "ArcGIS NFIRS PDR Lite feature services",
+ "queried": "2026-12-26",
+ "years": {
+  "2019": {
+   "structure_total": 489562,
+   "structure_status_coded": 176732,
+   "raw_coverage_pct": 36.1,
+   "type111_total_any_aid": 287806,
+   "type111_status1_any_aid": 2083
+  },
+  "2020": {
+   "structure_total": 440739,
+   "structure_status_coded": 143657,
+   "raw_coverage_pct": 32.59,
+   "type111_total_any_aid": 254126,
+   "type111_status1_any_aid": 1729
+  },
+  "2021": {
+   "structure_total": 439275,
+   "structure_status_coded": 141888,
+   "raw_coverage_pct": 32.3,
+   "type111_total_any_aid": 263924,
+   "type111_status1_any_aid": 1627
+  },
+  "2022": {
+   "structure_total": 502571,
+   "structure_status_coded": 162636,
+   "raw_coverage_pct": 32.36,
+   "type111_total_any_aid": 303272,
+   "type111_status1_any_aid": 1934
+  },
+  "2023": {
+   "structure_total": 504035,
+   "structure_status_coded": 167501,
+   "raw_coverage_pct": 33.23,
+   "type111_total_any_aid": 299449,
+   "type111_status1_any_aid": 2148
+  },
+  "2024": {
+   "structure_total": 468594,
+   "structure_status_coded": 156600,
+   "raw_coverage_pct": 33.42,
+   "type111_total_any_aid": 283655,
+   "type111_status1_any_aid": 1941
+  },
+  "2025": {
+   "structure_total": 416132,
+   "structure_status_coded": 132464,
+   "raw_coverage_pct": 31.83,
+   "type111_total_any_aid": 239879,
+   "type111_status1_any_aid": 1616
+  }
+ },
+ "sum_structure_status_coded": 1081478,
+ "sum_structure_total": 3260908,
+ "raw_coverage_total_pct": 33.16,
+ "sum_type111_status1_any_aid": 13078
+}
