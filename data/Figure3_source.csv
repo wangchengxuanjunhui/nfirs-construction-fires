@@ -1,0 +1,25 @@
+﻿panel,outcome,category,group,k,n,pct,ci_low_pct,ci_high_pct
+a,fire_spread,Confined to object of origin,under_construction,1923,12758,15.07,14.46,15.7
+a,fire_spread,Confined to object of origin,in_normal_use,139086,803863,17.3,17.22,17.39
+a,fire_spread,Confined to room of origin,under_construction,3856,12758,30.22,29.43,31.03
+a,fire_spread,Confined to room of origin,in_normal_use,292563,803863,36.39,36.29,36.5
+a,fire_spread,Confined to floor of origin,under_construction,1445,12758,11.33,10.79,11.89
+a,fire_spread,Confined to floor of origin,in_normal_use,72788,803863,9.05,8.99,9.12
+a,fire_spread,Confined to building of origin,under_construction,4594,12758,36.01,35.18,36.85
+a,fire_spread,Confined to building of origin,in_normal_use,245268,803863,30.51,30.41,30.61
+a,fire_spread,Beyond building of origin,under_construction,940,12758,7.37,6.93,7.83
+a,fire_spread,Beyond building of origin,in_normal_use,54157,803863,6.74,6.68,6.79
+b,detector_presence,Present,under_construction,3654,12758,28.64,27.86,29.43
+b,detector_presence,Present,in_normal_use,375819,803863,46.75,46.64,46.86
+b,detector_presence,None,under_construction,6042,12758,47.36,46.49,48.23
+b,detector_presence,None,in_normal_use,218852,803863,27.23,27.13,27.32
+b,detector_presence,Undetermined,under_construction,3062,12758,24.0,23.27,24.75
+b,detector_presence,Undetermined,in_normal_use,209191,803863,26.02,25.93,26.12
+c,automatic_extinguishing_system,Present,under_construction,990,12758,7.76,7.31,8.24
+c,automatic_extinguishing_system,Present,in_normal_use,71161,803863,8.85,8.79,8.91
+c,automatic_extinguishing_system,Partial,under_construction,137,12758,1.07,0.91,1.27
+c,automatic_extinguishing_system,Partial,in_normal_use,2911,803863,0.36,0.35,0.38
+c,automatic_extinguishing_system,None,under_construction,10337,12758,81.02,80.33,81.69
+c,automatic_extinguishing_system,None,in_normal_use,656466,803863,81.66,81.58,81.75
+c,automatic_extinguishing_system,Undetermined,under_construction,1294,12758,10.14,9.63,10.68
+c,automatic_extinguishing_system,Undetermined,in_normal_use,73324,803863,9.12,9.06,9.18
