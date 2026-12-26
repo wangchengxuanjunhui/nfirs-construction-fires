@@ -1,0 +1,10 @@
+﻿panel,group_or_year,n,denominator,value_pct,label
+a,all_structure_fires_types_110_118,1081478,3260908,33.16,"Raw building-status coverage, all structure fires"
+a,applicable_building_fires_type_111_reporting_dept,963232,963329,99.99,"Building-status coverage, applicable building fires"
+b,2019,2045,156984,1.3027,Construction-phase building fires (building status = 1)
+b,2020,1700,126816,1.3405,Construction-phase building fires (building status = 1)
+b,2021,1589,125232,1.2688,Construction-phase building fires (building status = 1)
+b,2022,1886,143759,1.3119,Construction-phase building fires (building status = 1)
+b,2023,2095,149174,1.4044,Construction-phase building fires (building status = 1)
+b,2024,1887,141104,1.3373,Construction-phase building fires (building status = 1)
+b,2025,1556,120260,1.2939,Construction-phase building fires (building status = 1)
