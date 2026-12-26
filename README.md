@@ -2,20 +2,20 @@
 
 Construction-phase building fires in the United States, 2019-2025: applicable-denominator counts, a measurement-validity audit of NFIRS building status, and comparison with buildings in normal use.
 
-- Manuscript version: v2 for MDPI *Fire* (Article), 314 lines, 52,021 bytes, SHA-256 e07e7d3884b2c2f55cbab543a96129c6d3386a7e11641f439d8ffb5acd52c8db.
+- Manuscript version: v2 for MDPI *Fire* (Article), 314 lines, 52,021 bytes, SHA-256 e07e7d3884b2c2f55cbab543a96129c6d3386a7e11641f439d8ffb5acd52c8db. Fire submission typesetting: `Manuscript_fire_v2_Fire_submission.docx` (756,248 bytes, SHA-256 32376d06c2ef26e768875ea476a8b6d0cfa91463f9a91e2e5ede9ea1995a7d94) and `.pdf` (14 pages, 544,992 bytes, SHA-256 50caddeae60a343f7b1a68482466f85361e260ff7c6a28fc0038d082a48ea166).
 - Author: Chengxuan Wang, School of Safety Engineering, China University of Mining and Technology, Xuzhou 221116, Jiangsu, China. Email: 16263597@cumt.edu.cn. ORCID: 0009-0002-9609-2968.
 
 ## What this repository contains
 
-This is a reproducibility archive for a descriptive secondary analysis of the US Fire Administration NFIRS Public Data Release Lite for calendar years 2019-2025, accessed through the published ArcGIS feature services. It contains the v2 manuscript, the STROBE checklist, numeric traceability documents, revision notes, the innovation assessment, target-journal and scope material, journal self-citation verification, the external NFPA/USFA reconciliation, the Gate B adversarial review record v1, aggregate derived tables, analysis scripts, results, and the 600 dpi figures with their source CSVs. The raw NFIRS incident-level records (about 3.26 million structure-fire records; the 12,912-record union extract is 2.5 MB) are not redistributed here; they are publicly available from the USFA NFIRS Public Data Release Lite and can be re-queried with the scripts in `scripts/`.
+This is a reproducibility archive for a descriptive secondary analysis of the US Fire Administration NFIRS Public Data Release Lite for calendar years 2019-2025, accessed through the published ArcGIS feature services. It contains the v2 manuscript, the STROBE checklist, numeric traceability documents, revision notes, the innovation assessment, target-journal and scope material, journal self-citation verification, the external NFPA/USFA reconciliation, the Gate B adversarial review records v1 and v2, the Fire submission typesetting files and Gate A and Gate C records, aggregate derived tables, analysis scripts, results, and the 600 dpi figures with their source CSVs. The raw NFIRS incident-level records (about 3.26 million structure-fire records; the 12,912-record union extract is 2.5 MB) are not redistributed here; they are publicly available from the USFA NFIRS Public Data Release Lite and can be re-queried with the scripts in `scripts/`.
 
 | Path | Contents |
 |---|---|
-| `manuscript/` | Manuscript v2, STROBE checklist v2 (Reported 29, Partial 1, N/A 4; 29/30 = 96.67%), numeric traceability v2, revision notes v2, innovation assessment, target-journal recommendation and scope alignment, Fire journal self-citation verification, external NFPA/USFA reconciliation, Gate B adversarial review record v1 (four vendors), quality gate report |
+| `manuscript/` | Manuscript v2, STROBE checklist v2 (Reported 29, Partial 1, N/A 4; 29/30 = 96.67%), numeric traceability v2, revision notes v2, innovation assessment, target-journal recommendation and scope alignment, Fire journal self-citation verification, external NFPA/USFA reconciliation, Gate B adversarial review records v1 and v2 (four vendors each, v2 P0 cleared), Fire submission typesetting DOCX and PDF (14 pages), typesetting verification record, Gate A page-by-page record, Gate C text-gate record, quality gate report |
 | `data/` | Aggregate derived tables: `upgrade_stats.json`, `denominator_breakdown.json`, `v2_sensitivity.json`, `external_reconciliation.json`, `reconcile_counts.json`, `aux_counts.json`, `revision_data.json`, `uc981_aggregate.json`, figure source CSVs, figure captions and source manifest |
-| `results/` | `check_numbers_fire_v2.json` (179 assertions passed, 0 failed) with `check_numbers_fire_v2_out.txt`, `verify_manuscript_fire_v2.json` (173 checks passed), `verify_strobe_v2.json` (66 anchors passed), `manuscript_fire_v2_meta.json` |
+| `results/` | `check_numbers_fire_v2.json` (179 assertions passed, 0 failed) with `check_numbers_fire_v2_out.txt`, `verify_manuscript_fire_v2.json` (173 checks passed), `verify_strobe_v2.json` (66 anchors passed), `manuscript_fire_v2_meta.json`, `verify_fire_submission_submission.json` (typeset DOCX/PDF consistency, 14 pages, 0 overflow), `gate_text_fire_v2_submission.txt` (FAIL 0 / WARN 0) |
 | `figures/` | Figure 1-3 at 600 dpi PNG and RGB LZW TIFF |
-| `scripts/` | Denominator breakdown query, 2025-exclusion sensitivity models, manuscript builder, numeric and structural verification, STROBE generator and anchor verifier, figure generation, upgrade statistics and external reconciliation scripts |
+| `scripts/` | Denominator breakdown query, 2025-exclusion sensitivity models, manuscript builder, numeric and structural verification, STROBE generator and anchor verifier, figure generation, upgrade statistics and external reconciliation scripts, Fire submission DOCX builder, PDF conversion and layout verification scripts |
 | `docs/` | `data_manifest.md` with bytes and SHA-256 of every file in this repository |
 
 ## Key results (NFIRS 2019-2025)
@@ -35,6 +35,7 @@ This is a reproducibility archive for a descriptive secondary analysis of the US
 2. Run `scripts/compute_upgrade_stats.py` for the main statistics, `scripts/q_denominator_breakdown.py` for the denominator decomposition and `scripts/compute_v2_sensitivity.py` for the 2025-exclusion models.
 3. Run `scripts/make_figures_fire_v1.py` for Figure 1-3, then `scripts/build_manuscript_fire_v2.py` for the v2 manuscript.
 4. Run `scripts/check_numbers_fire_v2.py` (179 assertions), `scripts/verify_manuscript_fire_v2.py` (173 checks) and `scripts/verify_strobe_v2.py` (66 anchors).
+5. Run `scripts/build_fire_submission_docx.py` for the Fire submission DOCX, export the PDF with Microsoft Word via `scripts/convert_fire_submission_pdf.py`, and run `scripts/verify_fire_submission.py` for the 14-page layout verification.
 
 Scripts use the local Windows absolute paths of the author's working copy; adjust the `ROOT` and `_src` paths at the top of each script when running elsewhere. Analysis was performed in Python 3.14 with NumPy, SciPy, statsmodels, matplotlib and Pillow.
 
