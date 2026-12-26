@@ -1,0 +1,874 @@
+{
+ "file": "C:\\Users\\ThinkBook\\Desktop\\Fire Safety Journal-施工期火灾大修\\Manuscript_fire_v2.md",
+ "sha256": "e07e7d3884b2c2f55cbab543a96129c6d3386a7e11641f439d8ffb5acd52c8db",
+ "n_checks": 173,
+ "n_failed": 0,
+ "failed": [],
+ "checks": [
+  {
+   "check": "abstract_words<=200",
+   "pass": true,
+   "detail": "words=200"
+  },
+  {
+   "check": "highlights_3_to_5",
+   "pass": true,
+   "detail": "n=5"
+  },
+  {
+   "check": "highlights<=85_chars",
+   "pass": true,
+   "detail": "lens=[67, 66, 65, 62, 68]"
+  },
+  {
+   "check": "keywords_3_to_10",
+   "pass": true,
+   "detail": "n=8"
+  },
+  {
+   "check": "references_sequential",
+   "pass": true,
+   "detail": "n=25"
+  },
+  {
+   "check": "citation_first_appearance_sorted",
+   "pass": true,
+   "detail": "first_order_ok=True n=25"
+  },
+  {
+   "check": "all_refs_cited",
+   "pass": true,
+   "detail": "uncited=[]"
+  },
+  {
+   "check": "journal_self_citations_2_to_3",
+   "pass": true,
+   "detail": "n=3"
+  },
+  {
+   "check": "abstract_numbers_in_body",
+   "pass": true,
+   "detail": "absent=[]"
+  },
+  {
+   "check": "present_total_applicable_963329",
+   "pass": true,
+   "detail": "963,329"
+  },
+  {
+   "check": "present_total_uc_12758",
+   "pass": true,
+   "detail": "12,758"
+  },
+  {
+   "check": "present_in_use_803863",
+   "pass": true,
+   "detail": "803,863"
+  },
+  {
+   "check": "present_uc_share_1.32",
+   "pass": true,
+   "detail": "1.32%"
+  },
+  {
+   "check": "present_spread_uc_54.7",
+   "pass": true,
+   "detail": "54.7%"
+  },
+  {
+   "check": "present_spread_iu_46.3",
+   "pass": true,
+   "detail": "46.3%"
+  },
+  {
+   "check": "present_diff_8.40",
+   "pass": true,
+   "detail": "8.40"
+  },
+  {
+   "check": "present_ci_7.53_9.27",
+   "pass": true,
+   "detail": "7.53 to 9.27"
+  },
+  {
+   "check": "present_det_uc_28.6",
+   "pass": true,
+   "detail": "28.6%"
+  },
+  {
+   "check": "present_det_iu_46.8",
+   "pass": true,
+   "detail": "46.8%"
+  },
+  {
+   "check": "present_diff_-18.11",
+   "pass": true,
+   "detail": "−18.11"
+  },
+  {
+   "check": "present_ci_-18.90_-17.31",
+   "pass": true,
+   "detail": "−18.90 to −17.31"
+  },
+  {
+   "check": "present_aes_uc_81.0",
+   "pass": true,
+   "detail": "81.0%"
+  },
+  {
+   "check": "present_aes_iu_81.7",
+   "pass": true,
+   "detail": "81.7%"
+  },
+  {
+   "check": "present_mean_loss_141540",
+   "pass": true,
+   "detail": "141,540"
+  },
+  {
+   "check": "present_bootstrap_ci",
+   "pass": true,
+   "detail": "106,772–187,400"
+  },
+  {
+   "check": "present_median_2000",
+   "pass": true,
+   "detail": "2,000"
+  },
+  {
+   "check": "present_loss_share_2.93",
+   "pass": true,
+   "detail": "2.93%"
+  },
+  {
+   "check": "present_total_loss_61.57",
+   "pass": true,
+   "detail": "61.57"
+  },
+  {
+   "check": "present_uc_loss_1.81",
+   "pass": true,
+   "detail": "1.81"
+  },
+  {
+   "check": "present_inuse_loss_52.81",
+   "pass": true,
+   "detail": "52.81"
+  },
+  {
+   "check": "present_code981_482",
+   "pass": true,
+   "detail": "482"
+  },
+  {
+   "check": "present_code981_328",
+   "pass": true,
+   "detail": "328"
+  },
+  {
+   "check": "present_code981_154",
+   "pass": true,
+   "detail": "154"
+  },
+  {
+   "check": "present_union_12912",
+   "pass": true,
+   "detail": "12,912"
+  },
+  {
+   "check": "present_status_only_12430",
+   "pass": true,
+   "detail": "12,430"
+  },
+  {
+   "check": "present_code981_1740",
+   "pass": true,
+   "detail": "1,740"
+  },
+  {
+   "check": "present_confined_981_956",
+   "pass": true,
+   "detail": "956"
+  },
+  {
+   "check": "present_pct_97.4",
+   "pass": true,
+   "detail": "97.4%"
+  },
+  {
+   "check": "present_pct_3.8",
+   "pass": true,
+   "detail": "3.8%"
+  },
+  {
+   "check": "present_pct_1.21",
+   "pass": true,
+   "detail": "1.21%"
+  },
+  {
+   "check": "present_trend_count_-1.14",
+   "pass": true,
+   "detail": "1.14% per year"
+  },
+  {
+   "check": "present_dispersion_28.63",
+   "pass": true,
+   "detail": "28.63"
+  },
+  {
+   "check": "present_trend_rate_+0.35",
+   "pass": true,
+   "detail": "+0.35%"
+  },
+  {
+   "check": "present_trend_negbin_p_0.565",
+   "pass": true,
+   "detail": "0.565"
+  },
+  {
+   "check": "present_nfpa_4440",
+   "pass": true,
+   "detail": "4,440"
+  },
+  {
+   "check": "present_nfpa_nonconfined_3070",
+   "pass": true,
+   "detail": "3,070"
+  },
+  {
+   "check": "present_nfpa_confined_1370",
+   "pass": true,
+   "detail": "1,370"
+  },
+  {
+   "check": "present_our_2019_2021_1778",
+   "pass": true,
+   "detail": "1,778"
+  },
+  {
+   "check": "present_scaled_2597_2744",
+   "pass": true,
+   "detail": "2,597 to 2,744"
+  },
+  {
+   "check": "present_residual_326_473",
+   "pass": true,
+   "detail": "326 to 473"
+  },
+  {
+   "check": "present_scale_1.461",
+   "pass": true,
+   "detail": "1.461"
+  },
+  {
+   "check": "present_scale_1.543",
+   "pass": true,
+   "detail": "1.543"
+  },
+  {
+   "check": "present_scale_1.492",
+   "pass": true,
+   "detail": "1.492"
+  },
+  {
+   "check": "present_usfa_454900",
+   "pass": true,
+   "detail": "454,900"
+  },
+  {
+   "check": "present_nfpa_470500",
+   "pass": true,
+   "detail": "470,500"
+  },
+  {
+   "check": "present_response_8.7",
+   "pass": true,
+   "detail": "8.7%"
+  },
+  {
+   "check": "present_all_aid_type111_13078",
+   "pass": true,
+   "detail": "13,078"
+  },
+  {
+   "check": "present_year2024_1941",
+   "pass": true,
+   "detail": "1,941"
+  },
+  {
+   "check": "present_winsorized_66688",
+   "pass": true,
+   "detail": "66,688"
+  },
+  {
+   "check": "present_excess_967.7",
+   "pass": true,
+   "detail": "967.7"
+  },
+  {
+   "check": "present_excess_year_138.2",
+   "pass": true,
+   "detail": "138.2"
+  },
+  {
+   "check": "present_det_absent_year_366.9",
+   "pass": true,
+   "detail": "366.9"
+  },
+  {
+   "check": "present_spread_year_153.1",
+   "pass": true,
+   "detail": "153.1"
+  },
+  {
+   "check": "present_fire_selfcite_mcnamara",
+   "pass": true,
+   "detail": "10.3390/fire7030074"
+  },
+  {
+   "check": "present_fire_selfcite_tan",
+   "pass": true,
+   "detail": "10.3390/fire6010035"
+  },
+  {
+   "check": "present_fire_selfcite_rahman",
+   "pass": true,
+   "detail": "10.3390/fire6100399"
+  },
+  {
+   "check": "absent_stale_2,040",
+   "pass": true,
+   "detail": "2,040"
+  },
+  {
+   "check": "absent_stale_96.2%",
+   "pass": true,
+   "detail": "96.2%"
+  },
+  {
+   "check": "absent_stale_missed_96",
+   "pass": true,
+   "detail": "missed 96"
+  },
+  {
+   "check": "absent_stale_1,119",
+   "pass": true,
+   "detail": "1,119"
+  },
+  {
+   "check": "13,877_only_in_331_breakdown",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "table1_2019_structure",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "table1_total_structure",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "table2_2023_mean",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "table2_total_mean",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "table3_rate_2020_drop",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "table4_union",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "table5_diff_spread",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "table6_scaled",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "json_totals_match",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "json_loss_match",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "json_spread",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "json_detector",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "json_aes_none",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "json_981_sets",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "json_981_struct",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "ratio_482_over_12758",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "ratio_not_flagged",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "ratio_union_added",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "ext_scale",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "ext_4440_split",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "ext_scaled_range",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "ext_residual_range",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "ext_status1_111",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "sha_matches_meta",
+   "pass": true,
+   "detail": "e07e7d3884b2c2f55cbab543a96129c6d3386a7e11641f439d8ffb5acd52c8db"
+  },
+  {
+   "check": "figure_1_referenced",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "figure_1_legend",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "figure_2_referenced",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "figure_2_legend",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "figure_3_referenced",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "figure_3_legend",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "table_1_referenced",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "table_1_caption",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "table_2_referenced",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "table_2_caption",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "table_3_referenced",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "table_3_caption",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "table_4_referenced",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "table_4_caption",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "table_5_referenced",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "table_5_caption",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "table_6_referenced",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "table_6_caption",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "den_structure_total",
+   "pass": true,
+   "detail": 3260908
+  },
+  {
+   "check": "den_structure_coded",
+   "pass": true,
+   "detail": 1081478
+  },
+  {
+   "check": "den_confined",
+   "pass": true,
+   "detail": 1222268
+  },
+  {
+   "check": "den_confined_coded",
+   "pass": true,
+   "detail": 55237
+  },
+  {
+   "check": "den_type110",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "den_type112",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "den_aid_given",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "den_applicable",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "den_remainder",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "den_parts_sum",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "den_coded_sum",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "den_pct_2.6",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "den_pct_35.8",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "den_pct_9.3",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "den_pct_4.5",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "v2_breakdown_present_1,075,311",
+   "pass": true,
+   "detail": "1,075,311"
+  },
+  {
+   "check": "v2_breakdown_present_968,782",
+   "pass": true,
+   "detail": "968,782"
+  },
+  {
+   "check": "v2_breakdown_present_104,527",
+   "pass": true,
+   "detail": "104,527"
+  },
+  {
+   "check": "v2_breakdown_present_2,002",
+   "pass": true,
+   "detail": "2,002"
+  },
+  {
+   "check": "v2_breakdown_present_25,423",
+   "pass": true,
+   "detail": "25,423"
+  },
+  {
+   "check": "v2_breakdown_present_37,399",
+   "pass": true,
+   "detail": "37,399"
+  },
+  {
+   "check": "v2_breakdown_present_187",
+   "pass": true,
+   "detail": "187"
+  },
+  {
+   "check": "v2_breakdown_present_55,237",
+   "pass": true,
+   "detail": "55,237"
+  },
+  {
+   "check": "v2_breakdown_present_118,246",
+   "pass": true,
+   "detail": "118,246"
+  },
+  {
+   "check": "v2_breakdown_present_2.6%",
+   "pass": true,
+   "detail": "2.6%"
+  },
+  {
+   "check": "v2_breakdown_present_35.8%",
+   "pass": true,
+   "detail": "35.8%"
+  },
+  {
+   "check": "v2_breakdown_present_9.3%",
+   "pass": true,
+   "detail": "9.3%"
+  },
+  {
+   "check": "v2_breakdown_present_4.5%",
+   "pass": true,
+   "detail": "4.5%"
+  },
+  {
+   "check": "sens_drop2025_poisson",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "sens_drop2025_rate",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "sens_drop2025_nb_ols",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "sens_drop2020_2025",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "sens_mean_2019_2024",
+   "pass": true,
+   "detail": 1867.0
+  },
+  {
+   "check": "v2_sens_present_+1.07%",
+   "pass": true,
+   "detail": "+1.07%"
+  },
+  {
+   "check": "v2_sens_present_−0.03% to 2.17%",
+   "pass": true,
+   "detail": "−0.03% to 2.17%"
+  },
+  {
+   "check": "v2_sens_present_0.056",
+   "pass": true,
+   "detail": "0.056"
+  },
+  {
+   "check": "v2_sens_present_24.63",
+   "pass": true,
+   "detail": "24.63"
+  },
+  {
+   "check": "v2_sens_present_+1.03%",
+   "pass": true,
+   "detail": "+1.03%"
+  },
+  {
+   "check": "v2_sens_present_0.646",
+   "pass": true,
+   "detail": "0.646"
+  },
+  {
+   "check": "v2_sens_present_+1.14%",
+   "pass": true,
+   "detail": "+1.14%"
+  },
+  {
+   "check": "v2_sens_present_0.705",
+   "pass": true,
+   "detail": "0.705"
+  },
+  {
+   "check": "v2_sens_present_+0.90%",
+   "pass": true,
+   "detail": "+0.90%"
+  },
+  {
+   "check": "v2_sens_present_0.098",
+   "pass": true,
+   "detail": "0.098"
+  },
+  {
+   "check": "v2_sens_present_2.09",
+   "pass": true,
+   "detail": "2.09"
+  },
+  {
+   "check": "v2_sens_present_+0.16%",
+   "pass": true,
+   "detail": "+0.16%"
+  },
+  {
+   "check": "v2_sens_present_0.787",
+   "pass": true,
+   "detail": "0.787"
+  },
+  {
+   "check": "v2_sens_present_1,867.0",
+   "pass": true,
+   "detail": "1,867.0"
+  },
+  {
+   "check": "v2_sens_present_27.39",
+   "pass": true,
+   "detail": "27.39"
+  },
+  {
+   "check": "v2_sens_present_2.40",
+   "pass": true,
+   "detail": "2.40"
+  },
+  {
+   "check": "v2_repo_url",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "v2_no_upon_acceptance",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "v2_no_artefact",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "v2_absent_old_no_consistent_trend",
+   "pass": true,
+   "detail": "no consistent trend"
+  },
+  {
+   "check": "v2_absent_old_would_not_be_expected_if",
+   "pass": true,
+   "detail": "would not be expected if"
+  },
+  {
+   "check": "v2_absent_old_plausibly_explained",
+   "pass": true,
+   "detail": "plausibly explained"
+  },
+  {
+   "check": "v2_absent_old_upper-bound_associational",
+   "pass": true,
+   "detail": "upper-bound associational"
+  },
+  {
+   "check": "v2_absent_old_excess_of_US$967.7",
+   "pass": true,
+   "detail": "excess of US$967.7"
+  },
+  {
+   "check": "v2_illustrative_arithmetic",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "v2_no_significant_trend_wording",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "check": "v2_331_breakdown",
+   "pass": true,
+   "detail": ""
+  }
+ ]
+}
