@@ -1,0 +1,256 @@
+{
+ "source": "fire_upgrade/upgrade_stats.json annual series",
+ "series": [
+  {
+   "year": 2019,
+   "uc": 2045,
+   "applicable": 156984,
+   "share": 0.013027
+  },
+  {
+   "year": 2020,
+   "uc": 1700,
+   "applicable": 126816,
+   "share": 0.013405
+  },
+  {
+   "year": 2021,
+   "uc": 1589,
+   "applicable": 125232,
+   "share": 0.012688
+  },
+  {
+   "year": 2022,
+   "uc": 1886,
+   "applicable": 143759,
+   "share": 0.013119
+  },
+  {
+   "year": 2023,
+   "uc": 2095,
+   "applicable": 149174,
+   "share": 0.014044
+  },
+  {
+   "year": 2024,
+   "uc": 1887,
+   "applicable": 141104,
+   "share": 0.013373
+  },
+  {
+   "year": 2025,
+   "uc": 1556,
+   "applicable": 120260,
+   "share": 0.012939
+  }
+ ],
+ "drop2025": {
+  "tag": "2025 excluded",
+  "years": [
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024
+  ],
+  "count_poisson": {
+   "label": "annual count, Poisson, 2025 excluded",
+   "family": "poisson",
+   "n": 6,
+   "slope": 0.010591,
+   "pct_per_year": 1.065,
+   "pct_lo": -0.025,
+   "pct_hi": 2.167,
+   "p": 0.055604410369580054,
+   "intercept": 7.531924578939375,
+   "pearson_chi2": 98.522,
+   "pearson_df": 4,
+   "dispersion": 24.6306,
+   "deviance": 98.994
+  },
+  "rate_poisson_offset": {
+   "label": "share, Poisson offset, 2025 excluded",
+   "family": "poisson",
+   "n": 6,
+   "slope": 0.008995,
+   "pct_per_year": 0.904,
+   "pct_lo": -0.165,
+   "pct_hi": 1.984,
+   "p": 0.09783484670062176,
+   "intercept": -4.321111946931269,
+   "pearson_chi2": 8.34,
+   "pearson_df": 4,
+   "dispersion": 2.085,
+   "deviance": 8.325
+  },
+  "count_negbin": {
+   "label": "annual count, Negative Binomial, 2025 excluded",
+   "family": "negbin",
+   "n": 6,
+   "slope": 0.010203,
+   "pct_per_year": 1.026,
+   "pct_lo": -3.274,
+   "pct_hi": 5.516,
+   "p": 0.6456358493470475,
+   "alpha": 0.008410780562786158
+  },
+  "count_ols_log": {
+   "label": "log annual count, OLS, 2025 excluded",
+   "family": "ols_log",
+   "n": 6,
+   "slope": 0.011317,
+   "pct_per_year": 1.138,
+   "pct_lo": -6.381,
+   "pct_hi": 9.261,
+   "p": 0.7050265034969523,
+   "r2": 0.0397
+  },
+  "annual_share_pct": [
+   1.3027,
+   1.3405,
+   1.2688,
+   1.3119,
+   1.4044,
+   1.3373
+  ]
+ },
+ "drop2020_2025": {
+  "tag": "2020 and 2025 excluded",
+  "years": [
+   2019,
+   2021,
+   2022,
+   2023,
+   2024
+  ],
+  "count_poisson": {
+   "label": "annual count, Poisson, 2020 and 2025 excluded",
+   "family": "poisson",
+   "n": 5,
+   "slope": 0.001615,
+   "pct_per_year": 0.162,
+   "pct_lo": -1.003,
+   "pct_hi": 1.34,
+   "p": 0.7866150289508792,
+   "intercept": 7.5498158102723325,
+   "pearson_chi2": 82.166,
+   "pearson_df": 3,
+   "dispersion": 27.3887,
+   "deviance": 84.211
+  },
+  "rate_poisson_offset": {
+   "label": "share, Poisson offset, 2020 and 2025 excluded",
+   "family": "poisson",
+   "n": 5,
+   "slope": 0.011327,
+   "pct_per_year": 1.139,
+   "pct_lo": -0.016,
+   "pct_hi": 2.307,
+   "p": 0.053214348627246326,
+   "intercept": -4.32238807576387,
+   "pearson_chi2": 7.192,
+   "pearson_df": 3,
+   "dispersion": 2.3973,
+   "deviance": 7.162
+  },
+  "count_negbin": {
+   "label": "annual count, Negative Binomial, 2020 and 2025 excluded",
+   "family": "negbin",
+   "n": 5,
+   "slope": 0.001554,
+   "pct_per_year": 0.155,
+   "pct_lo": -4.501,
+   "pct_hi": 5.039,
+   "p": 0.9490028713035172,
+   "alpha": 0.008551260532859862
+  },
+  "count_ols_log": {
+   "label": "log annual count, OLS, 2020 and 2025 excluded",
+   "family": "ols_log",
+   "n": 5,
+   "slope": 0.002549,
+   "pct_per_year": 0.255,
+   "pct_lo": -9.588,
+   "pct_hi": 11.17,
+   "p": 0.9423629349343775,
+   "r2": 0.0021
+  },
+  "annual_share_pct": [
+   1.3027,
+   1.2688,
+   1.3119,
+   1.4044,
+   1.3373
+  ]
+ },
+ "drop2024_2025": {
+  "tag": "2024 and 2025 excluded",
+  "years": [
+   2019,
+   2020,
+   2021,
+   2022,
+   2023
+  ],
+  "count_poisson": {
+   "label": "annual count, Poisson, 2024 and 2025 excluded",
+   "family": "poisson",
+   "n": 5,
+   "slope": 0.015353,
+   "pct_per_year": 1.547,
+   "pct_lo": 0.099,
+   "pct_hi": 3.016,
+   "p": 0.03614809856269704,
+   "intercept": 7.529707663378401,
+   "pearson_chi2": 97.401,
+   "pearson_df": 3,
+   "dispersion": 32.4669,
+   "deviance": 98.011
+  },
+  "rate_poisson_offset": {
+   "label": "share, Poisson offset, 2024 and 2025 excluded",
+   "family": "poisson",
+   "n": 5,
+   "slope": 0.013534,
+   "pct_per_year": 1.363,
+   "pct_lo": -0.039,
+   "pct_hi": 2.783,
+   "p": 0.056691576628030926,
+   "intercept": -4.322478090197395,
+   "pearson_chi2": 7.31,
+   "pearson_df": 3,
+   "dispersion": 2.4366,
+   "deviance": 7.339
+  },
+  "count_negbin": {
+   "label": "annual count, Negative Binomial, 2024 and 2025 excluded",
+   "family": "negbin",
+   "n": 5,
+   "slope": 0.014252,
+   "pct_per_year": 1.435,
+   "pct_lo": -4.627,
+   "pct_hi": 7.883,
+   "p": 0.650352631514151,
+   "alpha": 0.010114286067953204
+  },
+  "count_ols_log": {
+   "label": "log annual count, OLS, 2024 and 2025 excluded",
+   "family": "ols_log",
+   "n": 5,
+   "slope": 0.015214,
+   "pct_per_year": 1.533,
+   "pct_lo": -11.272,
+   "pct_hi": 16.187,
+   "p": 0.7432726347269722,
+   "r2": 0.0412
+  },
+  "annual_share_pct": [
+   1.3027,
+   1.3405,
+   1.2688,
+   1.3119,
+   1.4044
+  ]
+ }
+}
