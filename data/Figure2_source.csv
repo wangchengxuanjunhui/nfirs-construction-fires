@@ -1,0 +1,9 @@
+﻿panel,group,n,denominator,pct_of_denominator
+a,Status = 1 only,12430,963329,1.2903
+a,Both,328,963329,0.034
+a,Property use 981 only,154,963329,0.016
+a,Union (status = 1 or 981),12912,963329,1.3404
+b,property_use_419,7274,12758,57.0152
+b,property_use_429,1349,12758,10.5738
+b,property_use_400,982,12758,7.6971
+b,property_use_981,328,12758,2.5709
