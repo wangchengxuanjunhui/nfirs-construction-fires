@@ -40,10 +40,10 @@ SHA-256 of every file in this repository except this manifest itself (GitHub con
 | `manuscript/本刊自引检索与核验_Fire.md` | 13,588 | d3dd683472793a54367681caeea24f5a59d15dd1f10c33e9db5bf5bd6d98c591 |
 | `manuscript/目标刊推荐_改投.md` | 15,206 | 6094226bb78f783a262e8b10e9a3ccad9cab45c96f405c231f96e1f50657b553 |
 | `manuscript/门A_逐页目检记录_Fire_v2.md` | 3,448 | 9b3bc25291b19f4b4092901efa1439b6de1cb6cbed6ff05e9db813b928bdf418 |
-| `manuscript/门C_机械检查记录_Fire_v2.md` | 1,750 | 194a4694d0ab9ace419da849fec2d9d5eb989e5ef148775b3fd06a9a89d83a9c |
+| `manuscript/门C_机械检查记录_Fire_v2.md` | 1,758 | b16e12485be2fba8f48e21eed90f51bf38a51c732bec1e065351c8680067acfd |
 | `results/check_numbers_fire_v2.json` | 32,636 | 8bb452140a65dc6329bdd089c7776c4bf57825428d4523f56572d2e9e8e382af |
 | `results/check_numbers_fire_v2_out.txt` | 11,984 | 92ff703a9de5c5856da4d84aabad7378e23c70d6b0ed6bfc734e2aed002ac84d |
-| `results/gate_text_fire_v2_submission.txt` | 1,816 | 216b74dd99d4aedbe54d7378093a86e9f1a506c2f45d184a79b94df5bd6cf3d4 |
+| `results/gate_text_fire_v2_submission.txt` | 1,002 | 666a21cf7ec83c7e41466b188ea4d01238a0304baac7c1c11ad1023a9c7d6650 |
 | `results/manuscript_fire_v2_meta.json` | 1,517 | a562b735d782f8230aef6935ffa888c39f2647682a373731e7cc252ebfa8b81a |
 | `results/verify_fire_submission_submission.json` | 4,556 | c29c849be2ea75c5cd48ba69fe2e9afa0c1e8b132bcae4c5bf7fe8439bacb5d4 |
 | `results/verify_manuscript_fire_v2.json` | 15,551 | 0f0bbe71a3cf388fd264f059ae5aa9c3280827cbe1de8429b08814042759bf81 |
