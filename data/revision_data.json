@@ -1,0 +1,938 @@
+{
+ "2019": {
+  "total_struct": 489562,
+  "confined": 185756,
+  "applicable": 156984,
+  "coded": 156984,
+  "missing": 0,
+  "uc": 2045,
+  "inuse": 130330,
+  "loss_uc": {
+   "n": 2045,
+   "prop_loss": 145043743,
+   "cont_loss": 17906002
+  },
+  "loss_inuse": {
+   "n": 130330,
+   "prop_loss": 3930521062,
+   "cont_loss": 2018310693
+  },
+  "loss_all": {
+   "n": 156984,
+   "prop_loss": 4711006435,
+   "cont_loss": 2181744715
+  },
+  "uc_spread": [
+   {
+    "n": 296,
+    "FIRE_SPRD": 1
+   },
+   {
+    "n": 652,
+    "FIRE_SPRD": 2
+   },
+   {
+    "n": 219,
+    "FIRE_SPRD": 3
+   },
+   {
+    "n": 756,
+    "FIRE_SPRD": 4
+   },
+   {
+    "n": 122,
+    "FIRE_SPRD": 5
+   }
+  ],
+  "inuse_spread": [
+   {
+    "n": 21104,
+    "FIRE_SPRD": 1
+   },
+   {
+    "n": 49265,
+    "FIRE_SPRD": 2
+   },
+   {
+    "n": 11632,
+    "FIRE_SPRD": 3
+   },
+   {
+    "n": 40710,
+    "FIRE_SPRD": 4
+   },
+   {
+    "n": 7619,
+    "FIRE_SPRD": 5
+   }
+  ],
+  "uc_aes": [
+   {
+    "n": 168,
+    "AES_PRES": "1"
+   },
+   {
+    "n": 19,
+    "AES_PRES": "2"
+   },
+   {
+    "n": 1640,
+    "AES_PRES": "N"
+   },
+   {
+    "n": 218,
+    "AES_PRES": "U"
+   }
+  ],
+  "inuse_aes": [
+   {
+    "n": 11367,
+    "AES_PRES": "1"
+   },
+   {
+    "n": 540,
+    "AES_PRES": "2"
+   },
+   {
+    "n": 107215,
+    "AES_PRES": "N"
+   },
+   {
+    "n": 11208,
+    "AES_PRES": "U"
+   }
+  ],
+  "uc_det": [
+   {
+    "n": 607,
+    "DETECTOR": "1"
+   },
+   {
+    "n": 914,
+    "DETECTOR": "N"
+   },
+   {
+    "n": 524,
+    "DETECTOR": "U"
+   }
+  ],
+  "inuse_det": [
+   {
+    "n": 61011,
+    "DETECTOR": "1"
+   },
+   {
+    "n": 35093,
+    "DETECTOR": "N"
+   },
+   {
+    "n": 34226,
+    "DETECTOR": "U"
+   }
+  ]
+ },
+ "2020": {
+  "total_struct": 440739,
+  "confined": 172917,
+  "applicable": 126816,
+  "coded": 126754,
+  "missing": 62,
+  "uc": 1700,
+  "inuse": 104982,
+  "loss_uc": {
+   "n": 1700,
+   "prop_loss": 206103260,
+   "cont_loss": 21726725
+  },
+  "loss_inuse": {
+   "n": 104982,
+   "prop_loss": 3423318148,
+   "cont_loss": 1791472208
+  },
+  "loss_all": {
+   "n": 126754,
+   "prop_loss": 4212786904,
+   "cont_loss": 1947971930
+  },
+  "uc_spread": [
+   {
+    "n": 250,
+    "FIRE_SPRD": 1
+   },
+   {
+    "n": 522,
+    "FIRE_SPRD": 2
+   },
+   {
+    "n": 189,
+    "FIRE_SPRD": 3
+   },
+   {
+    "n": 634,
+    "FIRE_SPRD": 4
+   },
+   {
+    "n": 105,
+    "FIRE_SPRD": 5
+   }
+  ],
+  "inuse_spread": [
+   {
+    "n": 18039,
+    "FIRE_SPRD": 1
+   },
+   {
+    "n": 38644,
+    "FIRE_SPRD": 2
+   },
+   {
+    "n": 9470,
+    "FIRE_SPRD": 3
+   },
+   {
+    "n": 32230,
+    "FIRE_SPRD": 4
+   },
+   {
+    "n": 6599,
+    "FIRE_SPRD": 5
+   }
+  ],
+  "uc_aes": [
+   {
+    "n": 146,
+    "AES_PRES": "1"
+   },
+   {
+    "n": 30,
+    "AES_PRES": "2"
+   },
+   {
+    "n": 1369,
+    "AES_PRES": "N"
+   },
+   {
+    "n": 155,
+    "AES_PRES": "U"
+   }
+  ],
+  "inuse_aes": [
+   {
+    "n": 1,
+    "AES_PRES": ""
+   },
+   {
+    "n": 8911,
+    "AES_PRES": "1"
+   },
+   {
+    "n": 424,
+    "AES_PRES": "2"
+   },
+   {
+    "n": 86672,
+    "AES_PRES": "N"
+   },
+   {
+    "n": 8974,
+    "AES_PRES": "U"
+   }
+  ],
+  "uc_det": [
+   {
+    "n": 481,
+    "DETECTOR": "1"
+   },
+   {
+    "n": 809,
+    "DETECTOR": "N"
+   },
+   {
+    "n": 410,
+    "DETECTOR": "U"
+   }
+  ],
+  "inuse_det": [
+   {
+    "n": 1,
+    "DETECTOR": ""
+   },
+   {
+    "n": 49494,
+    "DETECTOR": "1"
+   },
+   {
+    "n": 28570,
+    "DETECTOR": "N"
+   },
+   {
+    "n": 26917,
+    "DETECTOR": "U"
+   }
+  ]
+ },
+ "2021": {
+  "total_struct": 439275,
+  "confined": 160981,
+  "applicable": 125232,
+  "coded": 125218,
+  "missing": 14,
+  "uc": 1589,
+  "inuse": 105654,
+  "loss_uc": {
+   "n": 1589,
+   "prop_loss": 80187260,
+   "cont_loss": 12531343
+  },
+  "loss_inuse": {
+   "n": 105654,
+   "prop_loss": 3920953365,
+   "cont_loss": 1913356646
+  },
+  "loss_all": {
+   "n": 125218,
+   "prop_loss": 4593350806,
+   "cont_loss": 2070479999
+  },
+  "uc_spread": [
+   {
+    "n": 270,
+    "FIRE_SPRD": 1
+   },
+   {
+    "n": 469,
+    "FIRE_SPRD": 2
+   },
+   {
+    "n": 171,
+    "FIRE_SPRD": 3
+   },
+   {
+    "n": 558,
+    "FIRE_SPRD": 4
+   },
+   {
+    "n": 121,
+    "FIRE_SPRD": 5
+   }
+  ],
+  "inuse_spread": [
+   {
+    "n": 1,
+    "FIRE_SPRD": null
+   },
+   {
+    "n": 20036,
+    "FIRE_SPRD": 1
+   },
+   {
+    "n": 36961,
+    "FIRE_SPRD": 2
+   },
+   {
+    "n": 9349,
+    "FIRE_SPRD": 3
+   },
+   {
+    "n": 32277,
+    "FIRE_SPRD": 4
+   },
+   {
+    "n": 7030,
+    "FIRE_SPRD": 5
+   }
+  ],
+  "uc_aes": [
+   {
+    "n": 117,
+    "AES_PRES": "1"
+   },
+   {
+    "n": 13,
+    "AES_PRES": "2"
+   },
+   {
+    "n": 1326,
+    "AES_PRES": "N"
+   },
+   {
+    "n": 133,
+    "AES_PRES": "U"
+   }
+  ],
+  "inuse_aes": [
+   {
+    "n": 8978,
+    "AES_PRES": "1"
+   },
+   {
+    "n": 360,
+    "AES_PRES": "2"
+   },
+   {
+    "n": 88017,
+    "AES_PRES": "N"
+   },
+   {
+    "n": 8299,
+    "AES_PRES": "U"
+   }
+  ],
+  "uc_det": [
+   {
+    "n": 456,
+    "DETECTOR": "1"
+   },
+   {
+    "n": 755,
+    "DETECTOR": "N"
+   },
+   {
+    "n": 378,
+    "DETECTOR": "U"
+   }
+  ],
+  "inuse_det": [
+   {
+    "n": 49812,
+    "DETECTOR": "1"
+   },
+   {
+    "n": 28936,
+    "DETECTOR": "N"
+   },
+   {
+    "n": 26906,
+    "DETECTOR": "U"
+   }
+  ]
+ },
+ "2022": {
+  "total_struct": 502571,
+  "confined": 182450,
+  "applicable": 143759,
+  "coded": 143748,
+  "missing": 11,
+  "uc": 1886,
+  "inuse": 120134,
+  "loss_uc": {
+   "n": 1886,
+   "prop_loss": 254565144,
+   "cont_loss": 27159651
+  },
+  "loss_inuse": {
+   "n": 120134,
+   "prop_loss": 5292246818,
+   "cont_loss": 2219366215
+  },
+  "loss_all": {
+   "n": 143748,
+   "prop_loss": 6306093854,
+   "cont_loss": 2404795573
+  },
+  "uc_spread": [
+   {
+    "n": 315,
+    "FIRE_SPRD": 1
+   },
+   {
+    "n": 499,
+    "FIRE_SPRD": 2
+   },
+   {
+    "n": 217,
+    "FIRE_SPRD": 3
+   },
+   {
+    "n": 692,
+    "FIRE_SPRD": 4
+   },
+   {
+    "n": 163,
+    "FIRE_SPRD": 5
+   }
+  ],
+  "inuse_spread": [
+   {
+    "n": 22190,
+    "FIRE_SPRD": 1
+   },
+   {
+    "n": 41052,
+    "FIRE_SPRD": 2
+   },
+   {
+    "n": 10874,
+    "FIRE_SPRD": 3
+   },
+   {
+    "n": 37455,
+    "FIRE_SPRD": 4
+   },
+   {
+    "n": 8563,
+    "FIRE_SPRD": 5
+   }
+  ],
+  "uc_aes": [
+   {
+    "n": 132,
+    "AES_PRES": "1"
+   },
+   {
+    "n": 12,
+    "AES_PRES": "2"
+   },
+   {
+    "n": 1576,
+    "AES_PRES": "N"
+   },
+   {
+    "n": 166,
+    "AES_PRES": "U"
+   }
+  ],
+  "inuse_aes": [
+   {
+    "n": 10442,
+    "AES_PRES": "1"
+   },
+   {
+    "n": 434,
+    "AES_PRES": "2"
+   },
+   {
+    "n": 99143,
+    "AES_PRES": "N"
+   },
+   {
+    "n": 10115,
+    "AES_PRES": "U"
+   }
+  ],
+  "uc_det": [
+   {
+    "n": 542,
+    "DETECTOR": "1"
+   },
+   {
+    "n": 916,
+    "DETECTOR": "N"
+   },
+   {
+    "n": 428,
+    "DETECTOR": "U"
+   }
+  ],
+  "inuse_det": [
+   {
+    "n": 55489,
+    "DETECTOR": "1"
+   },
+   {
+    "n": 33490,
+    "DETECTOR": "N"
+   },
+   {
+    "n": 31155,
+    "DETECTOR": "U"
+   }
+  ]
+ },
+ "2023": {
+  "total_struct": 504035,
+  "confined": 188335,
+  "applicable": 149174,
+  "coded": 149172,
+  "missing": 2,
+  "uc": 2095,
+  "inuse": 123602,
+  "loss_uc": {
+   "n": 2095,
+   "prop_loss": 449873638,
+   "cont_loss": 46456896
+  },
+  "loss_inuse": {
+   "n": 123602,
+   "prop_loss": 5295026830,
+   "cont_loss": 2422988477
+  },
+  "loss_all": {
+   "n": 149172,
+   "prop_loss": 6673893359,
+   "cont_loss": 2658067897
+  },
+  "uc_spread": [
+   {
+    "n": 322,
+    "FIRE_SPRD": 1
+   },
+   {
+    "n": 631,
+    "FIRE_SPRD": 2
+   },
+   {
+    "n": 243,
+    "FIRE_SPRD": 3
+   },
+   {
+    "n": 748,
+    "FIRE_SPRD": 4
+   },
+   {
+    "n": 151,
+    "FIRE_SPRD": 5
+   }
+  ],
+  "inuse_spread": [
+   {
+    "n": 22072,
+    "FIRE_SPRD": 1
+   },
+   {
+    "n": 44178,
+    "FIRE_SPRD": 2
+   },
+   {
+    "n": 11324,
+    "FIRE_SPRD": 3
+   },
+   {
+    "n": 37358,
+    "FIRE_SPRD": 4
+   },
+   {
+    "n": 8670,
+    "FIRE_SPRD": 5
+   }
+  ],
+  "uc_aes": [
+   {
+    "n": 163,
+    "AES_PRES": "1"
+   },
+   {
+    "n": 19,
+    "AES_PRES": "2"
+   },
+   {
+    "n": 1704,
+    "AES_PRES": "N"
+   },
+   {
+    "n": 209,
+    "AES_PRES": "U"
+   }
+  ],
+  "inuse_aes": [
+   {
+    "n": 11425,
+    "AES_PRES": "1"
+   },
+   {
+    "n": 392,
+    "AES_PRES": "2"
+   },
+   {
+    "n": 100067,
+    "AES_PRES": "N"
+   },
+   {
+    "n": 11718,
+    "AES_PRES": "U"
+   }
+  ],
+  "uc_det": [
+   {
+    "n": 570,
+    "DETECTOR": "1"
+   },
+   {
+    "n": 1029,
+    "DETECTOR": "N"
+   },
+   {
+    "n": 496,
+    "DETECTOR": "U"
+   }
+  ],
+  "inuse_det": [
+   {
+    "n": 57632,
+    "DETECTOR": "1"
+   },
+   {
+    "n": 33802,
+    "DETECTOR": "N"
+   },
+   {
+    "n": 32168,
+    "DETECTOR": "U"
+   }
+  ]
+ },
+ "2024": {
+  "total_struct": 468594,
+  "confined": 169903,
+  "applicable": 141104,
+  "coded": 141097,
+  "missing": 7,
+  "uc": 1887,
+  "inuse": 117542,
+  "loss_uc": {
+   "n": 1887,
+   "prop_loss": 193114654,
+   "cont_loss": 46541838
+  },
+  "loss_inuse": {
+   "n": 117542,
+   "prop_loss": 6182435249,
+   "cont_loss": 3108504726
+  },
+  "loss_all": {
+   "n": 141097,
+   "prop_loss": 7421064270,
+   "cont_loss": 3348868374
+  },
+  "uc_spread": [
+   {
+    "n": 278,
+    "FIRE_SPRD": 1
+   },
+   {
+    "n": 580,
+    "FIRE_SPRD": 2
+   },
+   {
+    "n": 218,
+    "FIRE_SPRD": 3
+   },
+   {
+    "n": 660,
+    "FIRE_SPRD": 4
+   },
+   {
+    "n": 151,
+    "FIRE_SPRD": 5
+   }
+  ],
+  "inuse_spread": [
+   {
+    "n": 20238,
+    "FIRE_SPRD": 1
+   },
+   {
+    "n": 43532,
+    "FIRE_SPRD": 2
+   },
+   {
+    "n": 10682,
+    "FIRE_SPRD": 3
+   },
+   {
+    "n": 34870,
+    "FIRE_SPRD": 4
+   },
+   {
+    "n": 8220,
+    "FIRE_SPRD": 5
+   }
+  ],
+  "uc_aes": [
+   {
+    "n": 139,
+    "AES_PRES": "1"
+   },
+   {
+    "n": 17,
+    "AES_PRES": "2"
+   },
+   {
+    "n": 1493,
+    "AES_PRES": "N"
+   },
+   {
+    "n": 238,
+    "AES_PRES": "U"
+   }
+  ],
+  "inuse_aes": [
+   {
+    "n": 11053,
+    "AES_PRES": "1"
+   },
+   {
+    "n": 422,
+    "AES_PRES": "2"
+   },
+   {
+    "n": 93833,
+    "AES_PRES": "N"
+   },
+   {
+    "n": 12234,
+    "AES_PRES": "U"
+   }
+  ],
+  "uc_det": [
+   {
+    "n": 538,
+    "DETECTOR": "1"
+   },
+   {
+    "n": 882,
+    "DETECTOR": "N"
+   },
+   {
+    "n": 467,
+    "DETECTOR": "U"
+   }
+  ],
+  "inuse_det": [
+   {
+    "n": 55026,
+    "DETECTOR": "1"
+   },
+   {
+    "n": 31346,
+    "DETECTOR": "N"
+   },
+   {
+    "n": 31170,
+    "DETECTOR": "U"
+   }
+  ]
+ },
+ "2025": {
+  "total_struct": 416132,
+  "confined": 161926,
+  "applicable": 120260,
+  "coded": 120259,
+  "missing": 1,
+  "uc": 1556,
+  "inuse": 101619,
+  "loss_uc": {
+   "n": 1556,
+   "prop_loss": 268254313,
+   "cont_loss": 36304435
+  },
+  "loss_inuse": {
+   "n": 101619,
+   "prop_loss": 7714095300,
+   "cont_loss": 3574170178
+  },
+  "loss_all": {
+   "n": 120259,
+   "prop_loss": 9263717308,
+   "cont_loss": 3781053219
+  },
+  "uc_spread": [
+   {
+    "n": 192,
+    "FIRE_SPRD": 1
+   },
+   {
+    "n": 503,
+    "FIRE_SPRD": 2
+   },
+   {
+    "n": 188,
+    "FIRE_SPRD": 3
+   },
+   {
+    "n": 546,
+    "FIRE_SPRD": 4
+   },
+   {
+    "n": 127,
+    "FIRE_SPRD": 5
+   }
+  ],
+  "inuse_spread": [
+   {
+    "n": 15407,
+    "FIRE_SPRD": 1
+   },
+   {
+    "n": 38931,
+    "FIRE_SPRD": 2
+   },
+   {
+    "n": 9457,
+    "FIRE_SPRD": 3
+   },
+   {
+    "n": 30368,
+    "FIRE_SPRD": 4
+   },
+   {
+    "n": 7456,
+    "FIRE_SPRD": 5
+   }
+  ],
+  "uc_aes": [
+   {
+    "n": 125,
+    "AES_PRES": "1"
+   },
+   {
+    "n": 27,
+    "AES_PRES": "2"
+   },
+   {
+    "n": 1229,
+    "AES_PRES": "N"
+   },
+   {
+    "n": 175,
+    "AES_PRES": "U"
+   }
+  ],
+  "inuse_aes": [
+   {
+    "n": 8985,
+    "AES_PRES": "1"
+   },
+   {
+    "n": 339,
+    "AES_PRES": "2"
+   },
+   {
+    "n": 81519,
+    "AES_PRES": "N"
+   },
+   {
+    "n": 10776,
+    "AES_PRES": "U"
+   }
+  ],
+  "uc_det": [
+   {
+    "n": 460,
+    "DETECTOR": "1"
+   },
+   {
+    "n": 737,
+    "DETECTOR": "N"
+   },
+   {
+    "n": 359,
+    "DETECTOR": "U"
+   }
+  ],
+  "inuse_det": [
+   {
+    "n": 47355,
+    "DETECTOR": "1"
+   },
+   {
+    "n": 27615,
+    "DETECTOR": "N"
+   },
+   {
+    "n": 26649,
+    "DETECTOR": "U"
+   }
+  ]
+ }
+}
