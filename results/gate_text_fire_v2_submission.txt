@@ -1,9 +1,0 @@
-== 机械检查：C:\Users\ThinkBook\Desktop\Fire Safety Journal-施工期火灾大修\Manuscript_fire_v2_Fire_submission.docx（45445 字）==
-
-== 需要人眼核对的口径清单（种子/重复/样本量）==
-  - Table 3. Annual trend models for construction-phase building fires, 2019–2025 (n = 7 years).
-  - Table 4. Cross-tabulation of building status = 1 and property-use code 981 in applicable building fires (type 111, reporting department, n = 963,329), NFIRS 2019–2025.
-  - Across all 3,260,908 structure-fire records, 1,740 carried code 981. Of these, 956 (54.9%) were confined fires, 637 were type 111 and 147 were type 112. In the union sensitivity, the outcome profile was close to the main
-  - Table 5 compares construction-phase building fires (n = 12,758) with building fires in structures in normal use (n = 803,863) over 2019–2025, and Figure 3 displays the main comparisons. Fires in structures under construc
-
-结论：可交付（WARN 需人工判）（FAIL 0 / WARN 0）

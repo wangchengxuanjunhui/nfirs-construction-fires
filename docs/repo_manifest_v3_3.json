@@ -1,0 +1,357 @@
+{
+  "version": "v3.3",
+  "generated_by": "prep_repo_buildings_v3_3.py",
+  "note": "v3.3 reproducibility archive staging",
+  "files": [
+    {
+      "path": "data/aux_counts.json",
+      "bytes": 1593,
+      "sha256": "c6ac6508265fdab84a3033f4ddb029b6d956fed4cdd5514ef3c23147f4060c90"
+    },
+    {
+      "path": "data/denominator_breakdown.json",
+      "bytes": 7210,
+      "sha256": "6f61eed7e3f90945cc12aafa4863690ca0a90e3562eb299981d85042eb1c88f4"
+    },
+    {
+      "path": "data/external_reconciliation.json",
+      "bytes": 17677,
+      "sha256": "2b3a719fb703d202a28ff8a3215bc4712c5b980e28c91f7c9d4c1f273cf298e5"
+    },
+    {
+      "path": "data/Figure1_source.csv",
+      "bytes": 873,
+      "sha256": "b644fe943b52d4af252a56470fb9b0c3b3fe1baa9263af56574110c1425499bb"
+    },
+    {
+      "path": "data/Figure2_source.csv",
+      "bytes": 356,
+      "sha256": "68fc92c6551bb51a8df0f286ea080e6e12003808e9e32409874b0488e65c8681"
+    },
+    {
+      "path": "data/Figure3_source.csv",
+      "bytes": 2105,
+      "sha256": "574feb089e2b67c2a95f67a2421e5f0a4d3a24b294909a9f475d8291f85ec13e"
+    },
+    {
+      "path": "data/Figure4_source.csv",
+      "bytes": 752,
+      "sha256": "d39c40dec90558c630debdc031050d95f8a7e6ff377b11ccedbd4b69cc009003"
+    },
+    {
+      "path": "data/figure_captions.md",
+      "bytes": 2052,
+      "sha256": "0064cdac9e9b321318786fed1fc5d93d90f0ce73608d4281b76817586910e464"
+    },
+    {
+      "path": "data/figure_sources.json",
+      "bytes": 1053,
+      "sha256": "11d1c84bdd71b13658c98d8033c5952d27a7cafecf4fe54da4e177702ee0131d"
+    },
+    {
+      "path": "data/reconcile_counts.json",
+      "bytes": 3194,
+      "sha256": "aed58edef90c1ca425cb8412997b4baf669d3d70aaac07df571017cb308c084e"
+    },
+    {
+      "path": "data/revision_data.json",
+      "bytes": 12545,
+      "sha256": "f0b54e217eb4a641c4616578606327b48d2343f3796c271298339fd6f28150b8"
+    },
+    {
+      "path": "data/uc981_aggregate.json",
+      "bytes": 59814,
+      "sha256": "9f6b458ce7b359daca050212bf206db8a54d20aafc3bc56b05b5c40f290683f0"
+    },
+    {
+      "path": "data/upgrade_stats.json",
+      "bytes": 17045,
+      "sha256": "1ee9299f39528811089cb335d01daf96dadcbacf04caf7004b63d970ce287ece"
+    },
+    {
+      "path": "data/upgrade_v3_decision_data.json",
+      "bytes": 5509,
+      "sha256": "f185d54db90d81f9703dc857c9d351af06f982dea2847255cc39692936ada6e6"
+    },
+    {
+      "path": "data/v2_sensitivity.json",
+      "bytes": 5356,
+      "sha256": "2f00aee13919aa31dc1db6c1606a883bd4962ca8c30f0325d2573448f41c7d14"
+    },
+    {
+      "path": "data/verify_figures_buildings_v3_3.json",
+      "bytes": 2820,
+      "sha256": "b80417eede17f64e2c9de794471f0f1a1534d3c5a4a651f480b0cabe769cbec2"
+    },
+    {
+      "path": "docs/data_manifest.md",
+      "bytes": 8435,
+      "sha256": "696b72e813ab398e0010cdcff191e48d86d6eb1decc2cdf1fd12bdf063c34e78"
+    },
+    {
+      "path": "figures/Figure1.png",
+      "bytes": 317543,
+      "sha256": "f7c18c49e76be310a88da74c02d1ad6576718cd532e51f8067795c0635ce9be0"
+    },
+    {
+      "path": "figures/Figure1.tif",
+      "bytes": 600414,
+      "sha256": "79fbe7d39f20184c93fa3aabe3950b9caffdd3792ce45ee43e42aa29e2f08c3a"
+    },
+    {
+      "path": "figures/Figure2.png",
+      "bytes": 209086,
+      "sha256": "763a873491be33c6d809734ba58c0aaaa19ced0c88427e2c815c917fbf6de558"
+    },
+    {
+      "path": "figures/Figure2.tif",
+      "bytes": 397688,
+      "sha256": "e0b7231dc85d837bd51b6142ef6caf11ca8ab84b343ff0191c66869f02bee4de"
+    },
+    {
+      "path": "figures/Figure3.png",
+      "bytes": 283314,
+      "sha256": "96d564f45827a005e35531ec8afdd2efb06820b21111543918defbaee7980516"
+    },
+    {
+      "path": "figures/Figure3.tif",
+      "bytes": 625496,
+      "sha256": "95c1528ab197cd50964c8a02d6c7df71c15a03312c84e8da887ef46533546792"
+    },
+    {
+      "path": "figures/Figure4.png",
+      "bytes": 433126,
+      "sha256": "5e3e415aabc66d69b17074c63e939b53f7fb0ab7f7fe5f1f0886a71296fe18dd"
+    },
+    {
+      "path": "figures/Figure4.tif",
+      "bytes": 869120,
+      "sha256": "a2c89ca9edce201a1971ec3ab0f829bf2640e4534609c90a3094d3b10ae24bcc"
+    },
+    {
+      "path": "manuscript/AI使用记录.md",
+      "bytes": 5219,
+      "sha256": "311d5bfd82031a40876c79a87575472847b34fb227defc8852e7ce730e75daf0"
+    },
+    {
+      "path": "manuscript/Buildings_v3.3_模板重排记录_2027-01-01.md",
+      "bytes": 2278,
+      "sha256": "4554a9f787226fc1356b0747642082501ff4ec62e1f36c97ab67b57e28affa99"
+    },
+    {
+      "path": "manuscript/Manuscript_en_v3.3_Buildings.md",
+      "bytes": 67641,
+      "sha256": "17e9a60ed143ac2ed0c99bfa71fd6351e1370c8445acdde248a468b74a334ca8"
+    },
+    {
+      "path": "manuscript/Manuscript_en_v3.3_Buildings_submission.docx",
+      "bytes": 1126547,
+      "sha256": "77bfcef51e7aa61ac9731edd467f77f329ff3507ffdee8e48c7665b1ebe825da"
+    },
+    {
+      "path": "manuscript/Manuscript_en_v3.3_Buildings_submission.pdf",
+      "bytes": 692970,
+      "sha256": "3a4073ac1ece92b6f22b026591e60377859a9be1bfa20c4395839c5662b2be0a"
+    },
+    {
+      "path": "manuscript/Quality_gate_report.md",
+      "bytes": 278,
+      "sha256": "fec5932c072eb7bb06164024f637250afdab8614d83e92f1ebb7b16b792756cc"
+    },
+    {
+      "path": "manuscript/STROBE_checklist_en_v3.3_Buildings.md",
+      "bytes": 28562,
+      "sha256": "3686b72244ca9fcc2d63fb21e2592c26baca55cc042c9a31835468c5480f45cd"
+    },
+    {
+      "path": "manuscript/修订记录_en_v3.3_Buildings_2027-01-01.md",
+      "bytes": 4105,
+      "sha256": "e460ca5e352182ab7733ed33dfa2ae7881317da7f2a7824a4bfb13e43fdab780"
+    },
+    {
+      "path": "manuscript/创新性评估.md",
+      "bytes": 24729,
+      "sha256": "14059af843cf76a1357fd70797d594b0379dd5f492020ecfcd11635d00bcccbe"
+    },
+    {
+      "path": "manuscript/升级方案_R-08_Buildings_20270101.md",
+      "bytes": 10122,
+      "sha256": "8e7fc1579987529398f3b67a255ddd3bbd5003234ef6a7bb30791f567b6bbe77"
+    },
+    {
+      "path": "manuscript/图件_v3.3_Figure4标签重出记录_2027-01-01.md",
+      "bytes": 2522,
+      "sha256": "e5c4c567eb3cea78921871996a7551f65b7980be9b70604249b68873820bae13"
+    },
+    {
+      "path": "manuscript/对抗自审_en_v3.2_Buildings_2027-01-01.md",
+      "bytes": 6029,
+      "sha256": "0a511e7a66efda711b028e09901728fd89e5ae08612da8a2bef2dc1b9772a9c5"
+    },
+    {
+      "path": "manuscript/数字对账_en_v3.2_Buildings_2027-01-01.md",
+      "bytes": 2512,
+      "sha256": "380888b28e0fe8faad878223ef8e2bbb26fd84ddf03505256b2929adec2fd2fd"
+    },
+    {
+      "path": "manuscript/目标刊推荐_改投_Buildings_20270101.md",
+      "bytes": 16722,
+      "sha256": "fe8148f7f00e102fd92a2eb1a74f1a3074a4e7afb282ae37c207a24aa63f1a00"
+    },
+    {
+      "path": "manuscript/论证链自检.md",
+      "bytes": 11274,
+      "sha256": "0bc794c42ac07d1564a21dd7d6a8833705a18b4b5f309bcac39c9b523799211f"
+    },
+    {
+      "path": "manuscript/门A_逐页目检记录_Buildings_v3.3_2027-01-01.md",
+      "bytes": 4794,
+      "sha256": "b7a306e7734f89742129acaa69cde6949c4490b5e337e093496928bd3b9db647"
+    },
+    {
+      "path": "manuscript/门C_机械检查记录_Buildings_v3.3_2027-01-01.md",
+      "bytes": 3097,
+      "sha256": "25d08ac8b86bc61cce653be2235c98552bcd9d21ea368bf57a8325b6bcc77c84"
+    },
+    {
+      "path": "README.md",
+      "bytes": 3490,
+      "sha256": "b293a3da838a3fce888b5f8cb7d292374acb4ebfbce29d3eadad7412e0c3c2c5"
+    },
+    {
+      "path": "results/build_buildings_submission_docx_v3_3_result.json",
+      "bytes": 1569,
+      "sha256": "751dc180beded82567c021e941d85cebf0f61cffd667bbbd7fac4a4fe1158756"
+    },
+    {
+      "path": "results/check_numbers_en_v3.3_Buildings.json",
+      "bytes": 41218,
+      "sha256": "6d84e93d005639d5ad5af6b41f059c7fd56dd7bfb14a93b77f4e20b02ceff8b1"
+    },
+    {
+      "path": "results/check_numbers_en_v3.3_Buildings_out.txt",
+      "bytes": 14144,
+      "sha256": "25634d04205ad8c7f2be2d77baf0ca49d79c044f37d02c4a37a01f4770eb1c7a"
+    },
+    {
+      "path": "results/gate_text_buildings_v3_3_submission.txt",
+      "bytes": 2458,
+      "sha256": "9c8e2c514b746d5bdd8e0ba6155e9ce417258c7880f7d6b293d8ba21ea57cfa6"
+    },
+    {
+      "path": "results/manuscript_v3_3_build_meta.json",
+      "bytes": 3737,
+      "sha256": "535808f191015e3518e70de6ebe30f7af438543983395969f30b1b7a65870696"
+    },
+    {
+      "path": "results/verify_buildings_submission_v3_3_result.json",
+      "bytes": 746,
+      "sha256": "1f4b4d20c8831b6c9ed4057cc702b6efb03d55f4bf757959fde1f612f0b0b132"
+    },
+    {
+      "path": "results/verify_manuscript_v3_3.json",
+      "bytes": 158,
+      "sha256": "7e4d0d56a84ebec2d8a69d3caf62bc903acac8157a3491304386d22ab1346adf"
+    },
+    {
+      "path": "results/verify_strobe_v3_3_Buildings_result.json",
+      "bytes": 340,
+      "sha256": "8955ad58cb4e565a4f1deff96cad2fb8ef06d40547481220d1b9b1076168b037"
+    },
+    {
+      "path": "scripts/build_buildings_submission_docx_v3_3.py",
+      "bytes": 19465,
+      "sha256": "002db436192f1bf3bb4157f7500093c81f03debce56f07f6d71bb98dad69c517"
+    },
+    {
+      "path": "scripts/build_en_v3_3_buildings.py",
+      "bytes": 29995,
+      "sha256": "65881df9914397c7d8c898b7fef15119ca5cd6c116ef98edf08ee7e97120c875"
+    },
+    {
+      "path": "scripts/build_manuscript_v3.py",
+      "bytes": 47499,
+      "sha256": "537cd3227384333ee3ddc095544e17a470a025cda064256bd2b6c2e192349b21"
+    },
+    {
+      "path": "scripts/build_strobe_v3_3_buildings.py",
+      "bytes": 39836,
+      "sha256": "ab16f0212992ab82cbf5932a2070251de8f4864a656a99c9f3da7091dac9d31b"
+    },
+    {
+      "path": "scripts/check_numbers_en_v3.3_Buildings.py",
+      "bytes": 66052,
+      "sha256": "7f77455166e1d81ae50ba535c49be7b38e6ca110d732b96d551062bddee236b6"
+    },
+    {
+      "path": "scripts/compute_upgrade_stats.py",
+      "bytes": 14444,
+      "sha256": "c100d85061df37c27a2c376cb5e6d5ac58fa3c7eddaf4efe5249636abd075f11"
+    },
+    {
+      "path": "scripts/compute_upgrade_v3_decision_data.py",
+      "bytes": 13370,
+      "sha256": "dfc5a9fdcaea5845fb3e13b9f2a62963295dac77bd92a0a42516f2b597b48ab4"
+    },
+    {
+      "path": "scripts/compute_v2_sensitivity.py",
+      "bytes": 4168,
+      "sha256": "ea74922cd5f055f9bb92147b4b10e6add98d295f381067dba0f4064693fbb069"
+    },
+    {
+      "path": "scripts/convert_verify_buildings_submission_v3_3.py",
+      "bytes": 4784,
+      "sha256": "18c5354a32ab54a74be32c23efe88b8720fb118aba2168420a1a7caf61df251f"
+    },
+    {
+      "path": "scripts/external_reconciliation.py",
+      "bytes": 23642,
+      "sha256": "b67aba8a36c48a838aba1406d0e96e4c41c9e6de91dd2a67905184c5d73a80ed"
+    },
+    {
+      "path": "scripts/fetch_union_records.py",
+      "bytes": 2548,
+      "sha256": "7a4d196c944963bbbf51df6c3ca93748aed395a82bae63f5800eead2955285b5"
+    },
+    {
+      "path": "scripts/make_figures_buildings_v3_3.py",
+      "bytes": 13669,
+      "sha256": "82bc3f5b0514eb675c34308b405b3b3b0225edb1f4dc193ca31630f2bc76d29e"
+    },
+    {
+      "path": "scripts/make_figures_fire_v1.py",
+      "bytes": 23910,
+      "sha256": "8f6ef102ef5a462515bbf7a359208f04381004cd666a8e943887c95f3fa8aad5"
+    },
+    {
+      "path": "scripts/q_aux_counts.py",
+      "bytes": 3613,
+      "sha256": "97d82c770f963bfa8d5f3c8b00e8767dbe3c6fb2ec8694063ec675a1ddc1dcb5"
+    },
+    {
+      "path": "scripts/q_denominator_breakdown.py",
+      "bytes": 5200,
+      "sha256": "a68576df7407fac7731d932598f4e185445b695c003d9c1a47d7d7562c4c4de8"
+    },
+    {
+      "path": "scripts/q_reconcile_counts.py",
+      "bytes": 3738,
+      "sha256": "78484df75bef17984b20dcdd328b845950f9cdab0e0497b2e9ab351b9addb961"
+    },
+    {
+      "path": "scripts/q_uc981.py",
+      "bytes": 6620,
+      "sha256": "419f373cdfc109e6932003a3c880b34d16bdf14f0762c308159f5d33201ea92a"
+    },
+    {
+      "path": "scripts/verify_manuscript_v3_3.py",
+      "bytes": 8870,
+      "sha256": "c6a4f66d70ac4d9c19a72479a3fc460b044b64e75aa5fc9e82328dc4e8850042"
+    },
+    {
+      "path": "scripts/verify_strobe_v3_3_buildings.py",
+      "bytes": 5988,
+      "sha256": "8189745592d58370e39087c670b9105ca572ec4800a733a6d6a1990a2aa08a20"
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "task": "R-08 Buildings v3.3 figures",
+  "manuscript_sha256": "17e9a60ed143ac2ed0c99bfa71fd6351e1370c8445acdde248a468b74a334ca8",
+  "decision_data_sha256": "f185d54db90d81f9703dc857c9d351af06f982dea2847255cc39692936ada6e6",
+  "script_sha256": "82bc3f5b0514eb675c34308b405b3b3b0225edb1f4dc193ca31630f2bc76d29e",
+  "n_checks": 71,
+  "failed": 0,
+  "figures": {
+    "Figure1": {
+      "size": [
+        4200,
+        1950
+      ],
+      "png_sha256": "f7c18c49e76be310a88da74c02d1ad6576718cd532e51f8067795c0635ce9be0",
+      "png_bytes": 317543,
+      "tif_sha256": "79fbe7d39f20184c93fa3aabe3950b9caffdd3792ce45ee43e42aa29e2f08c3a",
+      "tif_bytes": 600414,
+      "csv_sha256": "b644fe943b52d4af252a56470fb9b0c3b3fe1baa9263af56574110c1425499bb"
+    },
+    "Figure2": {
+      "size": [
+        4200,
+        1830
+      ],
+      "png_sha256": "763a873491be33c6d809734ba58c0aaaa19ced0c88427e2c815c917fbf6de558",
+      "png_bytes": 209086,
+      "tif_sha256": "e0b7231dc85d837bd51b6142ef6caf11ca8ab84b343ff0191c66869f02bee4de",
+      "tif_bytes": 397688,
+      "csv_sha256": "68fc92c6551bb51a8df0f286ea080e6e12003808e9e32409874b0488e65c8681"
+    },
+    "Figure3": {
+      "size": [
+        4200,
+        2730
+      ],
+      "png_sha256": "96d564f45827a005e35531ec8afdd2efb06820b21111543918defbaee7980516",
+      "png_bytes": 283314,
+      "tif_sha256": "95c1528ab197cd50964c8a02d6c7df71c15a03312c84e8da887ef46533546792",
+      "tif_bytes": 625496,
+      "csv_sha256": "574feb089e2b67c2a95f67a2421e5f0a4d3a24b294909a9f475d8291f85ec13e"
+    },
+    "Figure4": {
+      "size": [
+        4320,
+        3180
+      ],
+      "png_sha256": "5e3e415aabc66d69b17074c63e939b53f7fb0ab7f7fe5f1f0886a71296fe18dd",
+      "png_bytes": 433126,
+      "tif_sha256": "a2c89ca9edce201a1971ec3ab0f829bf2640e4534609c90a3094d3b10ae24bcc",
+      "tif_bytes": 869120,
+      "csv_sha256": "d39c40dec90558c630debdc031050d95f8a7e6ff377b11ccedbd4b69cc009003"
+    }
+  },
+  "figure_captions": {
+    "Figure1-3": "reused from figures_fire_v1; captions identical in v3.3",
+    "Figure4": "**Figure 4.** Decision quantities and external benchmarks for construction-phase building fires, NFIRS 2019–2025. (A) Construction-phase share under naive benchmarks and the applicable denominator (raw structure fires 0.39%, applicable 1.32%, code 981 capture 3.8%). (B) Event differences per year relative to buildings in normal use for detector absence (366.9), spread beyond the room of origin (153.1) and spread beyond the building of origin (11.5), with 95% intervals. (C) Recorded counts against the external NFPA non-confined estimate (3,070 per year) and the skew-sensitivity band from the raw mean translation (US$138.2 million per year) to the 99% winsorized mean translation (US$1.82 million per year). Source data: upgrade_v3_decision_data.json."
+  }
+}

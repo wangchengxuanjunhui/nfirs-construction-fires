@@ -1,0 +1,202 @@
+{
+ "meta": {
+  "project": "R-08 step 3 Buildings substantive upgrade - decision quantities",
+  "created": "2027-01-01",
+  "source": "frozen Fire v2 aggregate JSON (public repo copy)",
+  "inputs": {
+   "upgrade_stats.json": {
+    "bytes": 17045,
+    "sha256": "1ee9299f39528811089cb335d01daf96dadcbacf04caf7004b63d970ce287ece"
+   },
+   "aux_counts.json": {
+    "bytes": 1593,
+    "sha256": "c6ac6508265fdab84a3033f4ddb029b6d956fed4cdd5514ef3c23147f4060c90"
+   },
+   "denominator_breakdown.json": {
+    "bytes": 7210,
+    "sha256": "6f61eed7e3f90945cc12aafa4863690ca0a90e3562eb299981d85042eb1c88f4"
+   },
+   "external_reconciliation.json": {
+    "bytes": 17677,
+    "sha256": "2b3a719fb703d202a28ff8a3215bc4712c5b980e28c91f7c9d4c1f273cf298e5"
+   },
+   "v2_sensitivity.json": {
+    "bytes": 5356,
+    "sha256": "2f00aee13919aa31dc1db6c1606a883bd4962ca8c30f0325d2573448f41c7d14"
+   }
+  }
+ },
+ "naive_benchmarks": {
+  "raw_structure_denominator": {
+   "n": 3260908,
+   "k": 12758,
+   "share_pct": 0.3912,
+   "per_10000": 39.12
+  },
+  "applicable_denominator": {
+   "n": 963329,
+   "k": 12758,
+   "share_pct": 1.3244,
+   "per_10000": 132.44,
+   "wilson_pct": [
+    1.3,
+    1.35
+   ]
+  },
+  "understatement_factor": 3.385,
+  "understatement_pct": 70.5,
+  "code981_only_identification": {
+   "identified": 482,
+   "true_status1": 12758,
+   "capture_pct": 3.8,
+   "missed": 12430,
+   "missed_pct": 97.4,
+   "missed_per_year": 1775.7,
+   "count_ratio_status1_to_981": 26.5
+  },
+  "mean_loss_comparison": {
+   "uc_usd": 141540.12,
+   "normal_use_usd": 65691.25,
+   "all_applicable_usd": 63925.3,
+   "uc_over_normal_use": 2.15,
+   "uc_over_all": 2.21
+  },
+  "annual_mean_uc": 1822.6
+ },
+ "external_validation": {
+  "nfpa_2017_2021": {
+   "source": "NFPA Campbell Oct 2023 (cached PDF, SHA-256 9d175ac0...)",
+   "total_per_year": 4440,
+   "non_confined_per_year": 3070,
+   "confined_per_year": 1370,
+   "damage_million_usd_per_year": 370,
+   "reported_count_share_sentence": "Only 1 percent of all the reported structure fires were in structures under construction, but these fires accounted for 3 percent of the direct property damage in structure fires."
+  },
+  "our_2019_2021": {
+   "uc_total": 5334,
+   "uc_per_year": 1778.0,
+   "share_pct": 1.3
+  },
+  "our_2019_2025": {
+   "uc_total": 12758,
+   "uc_per_year": 1822.6,
+   "share_pct": 1.32,
+   "loss_total_usd": 1805768902,
+   "loss_per_year_usd": 257966986.0,
+   "loss_share_pct": 2.93
+  },
+  "count_ratios": {
+   "nfpa_nonconfined_over_our_2019_2021": 1.727,
+   "nfpa_total_over_our_2019_2021": 2.497,
+   "nfpa_nonconfined_over_our_7yr": 1.684,
+   "our_share_of_nfpa_nonconfined_2019_2021_pct": 57.9,
+   "our_share_of_nfpa_nonconfined_7yr_pct": 59.4
+  },
+  "type111_plus_112_status1": {
+   "total_2019_2025": 13546,
+   "per_year": 1935.1,
+   "ratio_nfpa_nonconfined_over_this": 1.586,
+   "share_of_nfpa_nonconfined_pct": 63.0
+  },
+  "loss_crosscheck": {
+   "nfpa_damage_per_year_usd": 370000000,
+   "our_loss_per_year_usd": 257966986.0,
+   "ratio_nfpa_over_our": 1.434,
+   "our_share_of_nfpa_pct": 69.7,
+   "our_loss_share_pct": 2.93,
+   "nfpa_loss_share_sentence_pct": 3,
+   "diff_pp": -0.07
+  },
+  "scaling_2024_factors": {
+   "total_fires": 1.4605,
+   "structure_fires": 1.543,
+   "usfa_building_fires": 1.4925,
+   "applied_2019_2021_mean_range": [
+    2597.0,
+    2744.0
+   ],
+   "applied_7yr_mean_range": [
+    2662.0,
+    2812.0
+   ],
+   "pct_below_nfpa_nonconfined_2019_2021": [
+    15.4,
+    10.6
+   ],
+   "pct_below_nfpa_nonconfined_7yr": [
+    13.3,
+    8.4
+   ]
+  }
+ },
+ "decision_quantities": {
+  "mean_annual_uc": 1822.6,
+  "per_10000_applicable": {
+   "construction": 132.4,
+   "naive_raw": 39.1
+  },
+  "surveillance_missed_if_981_only": {
+   "fires_per_year": 1775.7,
+   "total_7yr": 12430,
+   "true_count_per_year": 1822.6
+  },
+  "gap_counts_per_year": {
+   "detector_none_gap": {
+    "label": "detector absent",
+    "gap_pp": 20.13,
+    "gap_pp_lo": 19.26,
+    "gap_pp_hi": 21.01,
+    "excess_per_year": 366.9,
+    "excess_per_year_lo": 351.1,
+    "excess_per_year_hi": 382.8
+   },
+   "spread_beyond_room_gap": {
+    "label": "spread beyond room of origin",
+    "gap_pp": 8.4,
+    "gap_pp_lo": 7.53,
+    "gap_pp_hi": 9.27,
+    "excess_per_year": 153.1,
+    "excess_per_year_lo": 137.2,
+    "excess_per_year_hi": 168.9
+   },
+   "spread_beyond_building_gap": {
+    "label": "spread beyond building of origin",
+    "gap_pp": 0.63,
+    "gap_pp_lo": 0.19,
+    "gap_pp_hi": 1.1,
+    "excess_per_year": 11.5,
+    "excess_per_year_lo": 3.4,
+    "excess_per_year_hi": 20.1
+   }
+  },
+  "loss_excess_band": {
+   "raw_mean_gap_usd": 75848.87,
+   "raw_total_7yr_usd": 967679883.0,
+   "raw_per_year_usd": 138239983.0,
+   "winsorized99_mean_uc_usd": 66688.0,
+   "winsorized99_mean_gap_usd": 996.75,
+   "winsorized99_total_7yr_usd": 12716536.0,
+   "winsorized99_per_year_usd": 1816648.0,
+   "band_ratio_raw_over_winsorized": 76.1,
+   "median_uc_usd": 2000,
+   "note": "associational arithmetic; not an estimate of avoidable loss"
+  },
+  "national_burden_band": {
+   "recorded_per_year_2019_2021": 1778.0,
+   "recorded_per_year_2019_2025": 1822.6,
+   "scaled_range_from_2019_2021": [
+    2597.0,
+    2744.0
+   ],
+   "scaled_range_from_7yr": [
+    2662.0,
+    2812.0
+   ],
+   "external_nonconfined_per_year": 3070
+  }
+ },
+ "checks": {
+  "n": 31,
+  "failed": 0
+ }
+}

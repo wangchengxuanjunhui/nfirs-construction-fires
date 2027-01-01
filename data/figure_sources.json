@@ -1,134 +1,27 @@
 {
-  "generated_from": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\_src\\nfirs_rev\\fire_upgrade\\upgrade_stats.json",
-  "inputs": {
+  "version": "v3.3",
+  "note": "Figures 1-3 identical to v3.2 frozen inputs; Figure 4 labels redrawn from upgrade_v3_decision_data.json",
+  "sources": {
+    "Figure1_source.csv": {
+      "bytes": 873,
+      "sha256": "b644fe943b52d4af252a56470fb9b0c3b3fe1baa9263af56574110c1425499bb"
+    },
+    "Figure2_source.csv": {
+      "bytes": 356,
+      "sha256": "68fc92c6551bb51a8df0f286ea080e6e12003808e9e32409874b0488e65c8681"
+    },
+    "Figure3_source.csv": {
+      "bytes": 2105,
+      "sha256": "574feb089e2b67c2a95f67a2421e5f0a4d3a24b294909a9f475d8291f85ec13e"
+    },
+    "Figure4_source.csv": {
+      "bytes": 752,
+      "sha256": "d39c40dec90558c630debdc031050d95f8a7e6ff377b11ccedbd4b69cc009003"
+    }
+  },
+  "upstream": {
+    "upgrade_v3_decision_data.json": "f185d54db90d81f9703dc857c9d351af06f982dea2847255cc39692936ada6e6",
     "upgrade_stats.json": "1ee9299f39528811089cb335d01daf96dadcbacf04caf7004b63d970ce287ece",
-    "revision_data.json": "f0b54e217eb4a641c4616578606327b48d2343f3796c271298339fd6f28150b8",
-    "Manuscript_fire_v1.md": "5576de78bd6e6a8a84065ca098e98491b07f2b85f1845007a9b9364420cfd05b",
-    "make_figures_fire_v1.py": "8f6ef102ef5a462515bbf7a359208f04381004cd666a8e943887c95f3fa8aad5"
-  },
-  "figure_notes": {
-    "Figure1": {
-      "panel_a": "raw coverage 1,081,478 / 3,260,908 = 33.16% (table 1 / section 3.1) vs applicable coverage 963,232 / 963,329 = 99.99%",
-      "panel_b": "annual construction-phase counts (upgrade_stats annual.uc) and share = uc / applicable"
-    },
-    "Figure2": {
-      "panel_a": "cross_981 total: only_status1 12,430, both 328, only_pu981 154, union 12,912; percentages of 963,329",
-      "panel_b": "cross_981 status1_propuse_top first four codes among n = 12,758"
-    },
-    "Figure3": {
-      "panel_a": "fire spread distribution, revision_data uc_spread/inuse_spread aggregated 2019-2025, Wilson 95% CI",
-      "panel_b": "detector presence, revision_data uc_det/inuse_det, Wilson 95% CI",
-      "panel_c": "automatic extinguishing system presence, revision_data uc_aes/inuse_aes, Wilson 95% CI"
-    }
-  },
-  "figures": {
-    "Figure1": {
-      "png": {
-        "name": "Figure1.png",
-        "bytes": 317543,
-        "sha256": "f7c18c49e76be310a88da74c02d1ad6576718cd532e51f8067795c0635ce9be0",
-        "size_px": [
-          4200,
-          1950
-        ],
-        "dpi": [
-          599.9988,
-          599.9988
-        ]
-      },
-      "tif": {
-        "name": "Figure1.tif",
-        "bytes": 600414,
-        "sha256": "79fbe7d39f20184c93fa3aabe3950b9caffdd3792ce45ee43e42aa29e2f08c3a",
-        "size_px": [
-          4200,
-          1950
-        ],
-        "dpi": [
-          600.0,
-          600.0
-        ],
-        "mode": "RGB",
-        "compression": "tiff_lzw"
-      },
-      "source_csv": {
-        "name": "Figure1_source.csv",
-        "bytes": 873,
-        "sha256": "b644fe943b52d4af252a56470fb9b0c3b3fe1baa9263af56574110c1425499bb",
-        "rows": 9
-      }
-    },
-    "Figure2": {
-      "png": {
-        "name": "Figure2.png",
-        "bytes": 209086,
-        "sha256": "763a873491be33c6d809734ba58c0aaaa19ced0c88427e2c815c917fbf6de558",
-        "size_px": [
-          4200,
-          1830
-        ],
-        "dpi": [
-          599.9988,
-          599.9988
-        ]
-      },
-      "tif": {
-        "name": "Figure2.tif",
-        "bytes": 397688,
-        "sha256": "e0b7231dc85d837bd51b6142ef6caf11ca8ab84b343ff0191c66869f02bee4de",
-        "size_px": [
-          4200,
-          1830
-        ],
-        "dpi": [
-          600.0,
-          600.0
-        ],
-        "mode": "RGB",
-        "compression": "tiff_lzw"
-      },
-      "source_csv": {
-        "name": "Figure2_source.csv",
-        "bytes": 356,
-        "sha256": "68fc92c6551bb51a8df0f286ea080e6e12003808e9e32409874b0488e65c8681",
-        "rows": 8
-      }
-    },
-    "Figure3": {
-      "png": {
-        "name": "Figure3.png",
-        "bytes": 283314,
-        "sha256": "96d564f45827a005e35531ec8afdd2efb06820b21111543918defbaee7980516",
-        "size_px": [
-          4200,
-          2730
-        ],
-        "dpi": [
-          599.9988,
-          599.9988
-        ]
-      },
-      "tif": {
-        "name": "Figure3.tif",
-        "bytes": 625496,
-        "sha256": "95c1528ab197cd50964c8a02d6c7df71c15a03312c84e8da887ef46533546792",
-        "size_px": [
-          4200,
-          2730
-        ],
-        "dpi": [
-          600.0,
-          600.0
-        ],
-        "mode": "RGB",
-        "compression": "tiff_lzw"
-      },
-      "source_csv": {
-        "name": "Figure3_source.csv",
-        "bytes": 2105,
-        "sha256": "574feb089e2b67c2a95f67a2421e5f0a4d3a24b294909a9f475d8291f85ec13e",
-        "rows": 24
-      }
-    }
+    "revision_data.json": "f0b54e217eb4a641c4616578606327b48d2343f3796c271298339fd6f28150b8"
   }
 }

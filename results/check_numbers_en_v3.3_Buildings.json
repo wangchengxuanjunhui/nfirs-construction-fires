@@ -1,0 +1,1456 @@
+{
+ "file": "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\_src\\nfirs_rev\\buildings_upgrade\\Manuscript_en_v3.3_Buildings.md",
+ "sha256": "17e9a60ed143ac2ed0c99bfa71fd6351e1370c8445acdde248a468b74a334ca8",
+ "checked": "2027-01-01",
+ "n_checks": 199,
+ "n_failed": 0,
+ "notes": [
+  {
+   "id": "N01",
+   "desc": "references renumbered into first-citation order in v3.1 (old 26-29 -> new 5,6,7,23); resolved at this step",
+   "detail": "first_order=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29]"
+  }
+ ],
+ "groups": {
+  "A_structure": {
+   "n": 25,
+   "fail": 0
+  },
+  "B_table1": {
+   "n": 26,
+   "fail": 0
+  },
+  "C_trends": {
+   "n": 18,
+   "fail": 0
+  },
+  "D_naive_benchmarks": {
+   "n": 23,
+   "fail": 0
+  },
+  "E_code981": {
+   "n": 12,
+   "fail": 0
+  },
+  "F_characteristics": {
+   "n": 19,
+   "fail": 0
+  },
+  "G_loss": {
+   "n": 17,
+   "fail": 0
+  },
+  "H_external": {
+   "n": 25,
+   "fail": 0
+  },
+  "I_sensitivity": {
+   "n": 9,
+   "fail": 0
+  },
+  "J_discussion_conclusions": {
+   "n": 16,
+   "fail": 0
+  },
+  "K_v33_gateB_fixes": {
+   "n": 9,
+   "fail": 0
+  }
+ },
+ "failed": [],
+ "checks": [
+  {
+   "id": "A01",
+   "group": "A_structure",
+   "desc": "manuscript sha256 equals build meta sha256 (17e9a60e...)",
+   "pass": true,
+   "detail": "17e9a60ed143ac2ed0c99bfa71fd6351e1370c8445acdde248a468b74a334ca8 vs 17e9a60ed143ac2ed0c99bfa71fd6351e1370c8445acdde248a468b74a334ca8"
+  },
+  {
+   "id": "A02",
+   "group": "A_structure",
+   "desc": "manuscript byte size equals meta bytes (67,641)",
+   "pass": true,
+   "detail": "67641 vs 67641"
+  },
+  {
+   "id": "A03",
+   "group": "A_structure",
+   "desc": "material-directory copy is byte-identical to source copy",
+   "pass": true,
+   "detail": "exists=True"
+  },
+  {
+   "id": "A04",
+   "group": "A_structure",
+   "desc": "decision-data inputs match current frozen source hashes",
+   "pass": true,
+   "detail": "5 inputs"
+  },
+  {
+   "id": "A05",
+   "group": "A_structure",
+   "desc": "abstract word count is 170 (Buildings limit 200)",
+   "pass": true,
+   "detail": "words=170"
+  },
+  {
+   "id": "A06",
+   "group": "A_structure",
+   "desc": "5 highlights, each <=85 chars",
+   "pass": true,
+   "detail": "lens=[61, 66, 81, 82, 70]"
+  },
+  {
+   "id": "A07",
+   "group": "A_structure",
+   "desc": "6 keywords printed",
+   "pass": true,
+   "detail": "n=6"
+  },
+  {
+   "id": "A08",
+   "group": "A_structure",
+   "desc": "29 references numbered sequentially",
+   "pass": true,
+   "detail": "n=29"
+  },
+  {
+   "id": "A11",
+   "group": "A_structure",
+   "desc": "references numbered in first-citation order (1..29)",
+   "pass": true,
+   "detail": "first_order=[1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29]"
+  },
+  {
+   "id": "A10",
+   "group": "A_structure",
+   "desc": "4 Buildings journal self-citations [5],[6],[7],[23]",
+   "pass": true,
+   "detail": "n=4"
+  },
+  {
+   "id": "A11",
+   "group": "A_structure",
+   "desc": "all abstract numbers (>=3 digits) also appear in the body",
+   "pass": true,
+   "detail": "absent=[]"
+  },
+  {
+   "id": "A12_1",
+   "group": "A_structure",
+   "desc": "Table 1 caption present",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "A12_2",
+   "group": "A_structure",
+   "desc": "Table 2 caption present",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "A12_3",
+   "group": "A_structure",
+   "desc": "Table 3 caption present",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "A12_4",
+   "group": "A_structure",
+   "desc": "Table 4 caption present",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "A12_5",
+   "group": "A_structure",
+   "desc": "Table 5 caption present",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "A12_6",
+   "group": "A_structure",
+   "desc": "Table 6 caption present",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "A12_7",
+   "group": "A_structure",
+   "desc": "Table 7 caption present",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "A13_1",
+   "group": "A_structure",
+   "desc": "Figure 1 caption present",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "A13_2",
+   "group": "A_structure",
+   "desc": "Figure 2 caption present",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "A13_3",
+   "group": "A_structure",
+   "desc": "Figure 3 caption present",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "A13_4",
+   "group": "A_structure",
+   "desc": "Figure 4 caption present",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "A14",
+   "group": "A_structure",
+   "desc": "no TODO/TBD/XXX placeholders",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "A15",
+   "group": "A_structure",
+   "desc": "single author Chengxuan Wang with email and ORCID; no Weihua Yang",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "A16",
+   "group": "A_structure",
+   "desc": "declarations present (funding none, no conflict, AI use, data repo)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "B01_2019",
+   "group": "B_table1",
+   "desc": "Table 1 row 2019 recomputed from revision_data + aux",
+   "pass": true,
+   "detail": "| 2019 | 489,562 | 185,756 | 156,984 | 156,984 | 0 | 2,045 | 1.30 | 130,330 | 36.1 |"
+  },
+  {
+   "id": "B02_2019",
+   "group": "B_table1",
+   "desc": "2019 aux total matches revision_data total_struct",
+   "pass": true,
+   "detail": "489562"
+  },
+  {
+   "id": "B01_2020",
+   "group": "B_table1",
+   "desc": "Table 1 row 2020 recomputed from revision_data + aux",
+   "pass": true,
+   "detail": "| 2020 | 440,739 | 172,917 | 126,816 | 126,754 | 62 | 1,700 | 1.34 | 104,982 | 32.6 |"
+  },
+  {
+   "id": "B02_2020",
+   "group": "B_table1",
+   "desc": "2020 aux total matches revision_data total_struct",
+   "pass": true,
+   "detail": "440739"
+  },
+  {
+   "id": "B01_2021",
+   "group": "B_table1",
+   "desc": "Table 1 row 2021 recomputed from revision_data + aux",
+   "pass": true,
+   "detail": "| 2021 | 439,275 | 160,981 | 125,232 | 125,218 | 14 | 1,589 | 1.27 | 105,654 | 32.3 |"
+  },
+  {
+   "id": "B02_2021",
+   "group": "B_table1",
+   "desc": "2021 aux total matches revision_data total_struct",
+   "pass": true,
+   "detail": "439275"
+  },
+  {
+   "id": "B01_2022",
+   "group": "B_table1",
+   "desc": "Table 1 row 2022 recomputed from revision_data + aux",
+   "pass": true,
+   "detail": "| 2022 | 502,571 | 182,450 | 143,759 | 143,748 | 11 | 1,886 | 1.31 | 120,134 | 32.4 |"
+  },
+  {
+   "id": "B02_2022",
+   "group": "B_table1",
+   "desc": "2022 aux total matches revision_data total_struct",
+   "pass": true,
+   "detail": "502571"
+  },
+  {
+   "id": "B01_2023",
+   "group": "B_table1",
+   "desc": "Table 1 row 2023 recomputed from revision_data + aux",
+   "pass": true,
+   "detail": "| 2023 | 504,035 | 188,335 | 149,174 | 149,172 | 2 | 2,095 | 1.40 | 123,602 | 33.2 |"
+  },
+  {
+   "id": "B02_2023",
+   "group": "B_table1",
+   "desc": "2023 aux total matches revision_data total_struct",
+   "pass": true,
+   "detail": "504035"
+  },
+  {
+   "id": "B01_2024",
+   "group": "B_table1",
+   "desc": "Table 1 row 2024 recomputed from revision_data + aux",
+   "pass": true,
+   "detail": "| 2024 | 468,594 | 169,903 | 141,104 | 141,097 | 7 | 1,887 | 1.34 | 117,542 | 33.4 |"
+  },
+  {
+   "id": "B02_2024",
+   "group": "B_table1",
+   "desc": "2024 aux total matches revision_data total_struct",
+   "pass": true,
+   "detail": "468594"
+  },
+  {
+   "id": "B01_2025",
+   "group": "B_table1",
+   "desc": "Table 1 row 2025 recomputed from revision_data + aux",
+   "pass": true,
+   "detail": "| 2025 | 416,132 | 161,926 | 120,260 | 120,259 | 1 | 1,556 | 1.29 | 101,619 | 31.8 |"
+  },
+  {
+   "id": "B02_2025",
+   "group": "B_table1",
+   "desc": "2025 aux total matches revision_data total_struct",
+   "pass": true,
+   "detail": "416132"
+  },
+  {
+   "id": "B03",
+   "group": "B_table1",
+   "desc": "Table 1 total row literal present (3,260,908 ... 803,863 ... 33.2)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "B04",
+   "group": "B_table1",
+   "desc": "Table 1 totals recomputed (3,260,908 / 1,222,268 / 963,329 / 963,232 / 97 / 12,758 / 803,863)",
+   "pass": true,
+   "detail": "{'struct': 3260908, 'conf': 1222268, 'app': 963329, 'coded': 963232, 'miss': 97, 'uc': 12758, 'inuse': 803863, 'raw': 1081478}"
+  },
+  {
+   "id": "B05",
+   "group": "B_table1",
+   "desc": "totals match upgrade_stats totals",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "B06",
+   "group": "B_table1",
+   "desc": "raw total coverage 1,081,478 / 3,260,908 = 33.2%",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "B07",
+   "group": "B_table1",
+   "desc": "Table 1 share total 1.32 equals Wilson point estimate",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "B08",
+   "group": "B_table1",
+   "desc": "3.1: confined share 37.5%, status coverage 99.99%, missing 0.01%",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "B09",
+   "group": "B_table1",
+   "desc": "3.1: applicable range 120,260 (2025) to 156,984 (2019)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "B10",
+   "group": "B_table1",
+   "desc": "3.1: yearly coverage 99.95% to 100% and missing 0 to 62",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "B11",
+   "group": "B_table1",
+   "desc": "3.1: confined share range 36.3% to 39.2%; raw coverage 31.8% to 36.1%",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "B12",
+   "group": "B_table1",
+   "desc": "3.1: outside denominator 2,297,579 = 1,222,268 confined + 1,075,311 non-confined (968,782 + 104,527 + 2,002)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "B13",
+   "group": "B_table1",
+   "desc": "3.1: outside status entries 118,246 in 4 groups with 4.5/35.8/2.6/9.3% coverage",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "B14",
+   "group": "B_table1",
+   "desc": "abstract states 2.6% to 35.8% excluded-group coverage and 99.99% applicable coverage",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "C01",
+   "group": "C_trends",
+   "desc": "3.2: annual counts 2,045/1,700/1,589/1,886/2,095/1,887/1,556 sum to 12,758",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "C02",
+   "group": "C_trends",
+   "desc": "3.2: share range 1.27% to 1.40%; mean annual 1,822.6",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "C03_01",
+   "group": "C_trends",
+   "desc": "Table 7 row 1 equals frozen model output",
+   "pass": true,
+   "detail": "| Poisson | Annual count | −1.14 (−2.00 to −0.28) | 0.0094 | Pearson dispersion 28.63 |"
+  },
+  {
+   "id": "C03_02",
+   "group": "C_trends",
+   "desc": "Table 7 row 2 equals frozen model output",
+   "pass": true,
+   "detail": "| Negative binomial | Annual count | −1.16 (−5.00 to 2.84) | 0.565 | alpha 0.011 |"
+  },
+  {
+   "id": "C03_03",
+   "group": "C_trends",
+   "desc": "Table 7 row 3 equals frozen model output",
+   "pass": true,
+   "detail": "| Log-linear OLS | Annual count | −1.19 (−7.06 to 5.05) | 0.637 | R² = 0.048 |"
+  },
+  {
+   "id": "C03_04",
+   "group": "C_trends",
+   "desc": "Table 7 row 4 equals frozen model output",
+   "pass": true,
+   "detail": "| Poisson with offset | Share of applicable building fires | +0.35 (−0.52 to 1.22) | 0.434 | Pearson dispersion 2.30 |"
+  },
+  {
+   "id": "C03_05",
+   "group": "C_trends",
+   "desc": "Table 7 row 5 equals frozen model output",
+   "pass": true,
+   "detail": "| Poisson, 2020 excluded | Annual count | −2.00 (−2.91 to −1.07) | <0.001 | Pearson dispersion 30.32 |"
+  },
+  {
+   "id": "C03_06",
+   "group": "C_trends",
+   "desc": "Table 7 row 6 equals frozen model output",
+   "pass": true,
+   "detail": "| Poisson with offset, 2020 excluded | Share of applicable building fires | +0.51 (−0.43 to 1.47) | 0.286 | Pearson dispersion 2.67 |"
+  },
+  {
+   "id": "C03_07",
+   "group": "C_trends",
+   "desc": "Table 7 row 7 equals frozen model output",
+   "pass": true,
+   "detail": "| Poisson, 2025 excluded | Annual count | +1.07 (−0.03 to 2.17) | 0.056 | Pearson dispersion 24.63 |"
+  },
+  {
+   "id": "C03_08",
+   "group": "C_trends",
+   "desc": "Table 7 row 8 equals frozen model output",
+   "pass": true,
+   "detail": "| Negative binomial, 2025 excluded | Annual count | +1.03 (−3.27 to 5.52) | 0.646 | alpha 0.008 |"
+  },
+  {
+   "id": "C03_09",
+   "group": "C_trends",
+   "desc": "Table 7 row 9 equals frozen model output",
+   "pass": true,
+   "detail": "| Log-linear OLS, 2025 excluded | Annual count | +1.14 (−6.38 to 9.26) | 0.705 | R² = 0.040 |"
+  },
+  {
+   "id": "C03_10",
+   "group": "C_trends",
+   "desc": "Table 7 row 10 equals frozen model output",
+   "pass": true,
+   "detail": "| Poisson with offset, 2025 excluded | Share of applicable building fires | +0.90 (−0.17 to 1.98) | 0.098 | Pearson dispersion 2.09 |"
+  },
+  {
+   "id": "C03_11",
+   "group": "C_trends",
+   "desc": "Table 7 row 11 equals frozen model output",
+   "pass": true,
+   "detail": "| Poisson, 2020 and 2025 excluded | Annual count | +0.16 (−1.00 to 1.34) | 0.787 | Pearson dispersion 27.39 |"
+  },
+  {
+   "id": "C03_12",
+   "group": "C_trends",
+   "desc": "Table 7 row 12 equals frozen model output",
+   "pass": true,
+   "detail": "| Poisson with offset, 2020 and 2025 excluded | Share of applicable building fires | +1.14 (−0.02 to 2.31) | 0.053 | Pearson dispersion 2.40 |"
+  },
+  {
+   "id": "C04",
+   "group": "C_trends",
+   "desc": "Table 7 has 12 model rows plus header rule",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "C05",
+   "group": "C_trends",
+   "desc": "3.2 prose restates key trends: -1.14%, dispersion 28.63, NB -1.16%, OLS -1.19% R2 0.048",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "C06",
+   "group": "C_trends",
+   "desc": "3.2 prose restates offset +0.35%, 2020-excluded -2.00%, 2025-excluded +1.07%, 2020+2025 +0.16%",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "C07",
+   "group": "C_trends",
+   "desc": "3.2: no monotone trend wording consistent with models",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "D01",
+   "group": "D_naive_benchmarks",
+   "desc": "raw denominator 12,758 / 3,260,908 = 0.39% (39.1 per 10,000)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "D02",
+   "group": "D_naive_benchmarks",
+   "desc": "understatement 70.5% and factor 3.385 recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "D03",
+   "group": "D_naive_benchmarks",
+   "desc": "applicable share 1.32% (CI 1.30-1.35%) and 132.4 per 10,000 (130.2-134.7)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "D04",
+   "group": "D_naive_benchmarks",
+   "desc": "code 981 alone: 482 (3.8%), misses 12,430 (97.4%), 1,775.7/yr, ratio 26.5",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "D05",
+   "group": "D_naive_benchmarks",
+   "desc": "mean loss 141,540 / 65,691 / 63,925; ratios 2.15 and 2.21",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "D06",
+   "group": "D_naive_benchmarks",
+   "desc": "detector absence +20.13 (19.26-21.01) pp -> 366.9 (351.1-382.8) per year",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "D07",
+   "group": "D_naive_benchmarks",
+   "desc": "spread beyond room +8.40 (7.53-9.27) pp -> 153.1 (137.2-168.9) per year",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "D08",
+   "group": "D_naive_benchmarks",
+   "desc": "spread beyond building +0.63 (0.19-1.10) pp -> 11.5 (3.4-20.1) per year",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "D09",
+   "group": "D_naive_benchmarks",
+   "desc": "loss band: 75,849 gap -> 967.7M/7yr (138.2M/yr); 997 gap -> 12.7M (1.82M/yr); 76.1-fold",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "D10",
+   "group": "D_naive_benchmarks",
+   "desc": "national burden band 1,778.0-1,822.6; 2,597-2,812 scaled; 3,070 external",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "D11_01",
+   "group": "D_naive_benchmarks",
+   "desc": "Table 2 row 1 literal present",
+   "pass": true,
+   "detail": "| Raw structure-fire denominator | 12,758 / 3,260,908 | 0.39% (39.1 per 10,000) | Understates share by 70.5%; factor 3.385 |"
+  },
+  {
+   "id": "D11_02",
+   "group": "D_naive_benchmarks",
+   "desc": "Table 2 row 2 literal present",
+   "pass": true,
+   "detail": "| Applicable building-fire denominator | 12,758 / 963,329 | 1.32% (1.30–1.35%); 132.4 per 10,000 (130.2–134.7) | Reference estimate |"
+  },
+  {
+   "id": "D11_03",
+   "group": "D_naive_benchmarks",
+   "desc": "Table 2 row 3 literal present",
+   "pass": true,
+   "detail": "| Code 981 alone | 482 / 12,758 | Captures 3.8%; misses 12,430 (97.4%) | Count ratio 26.5; 1,775.7 missed fires per year |"
+  },
+  {
+   "id": "D11_04",
+   "group": "D_naive_benchmarks",
+   "desc": "Table 2 row 4 literal present",
+   "pass": true,
+   "detail": "| All applicable building fires, mean loss | US$141,540 vs US$63,925 | 2.21 times | Comparison benchmark |"
+  },
+  {
+   "id": "D11_05",
+   "group": "D_naive_benchmarks",
+   "desc": "Table 2 row 5 literal present",
+   "pass": true,
+   "detail": "| Normal-use buildings, mean loss | US$141,540 vs US$65,691 | 2.15 times | Comparison benchmark |"
+  },
+  {
+   "id": "D11_06",
+   "group": "D_naive_benchmarks",
+   "desc": "Table 2 row 6 literal present",
+   "pass": true,
+   "detail": "| Detector-absent event difference | +20.13 points applied to 1,822.6 per year | 366.9 per year (351.1–382.8) | Arithmetic difference under the normal-use reference profile |"
+  },
+  {
+   "id": "D11_07",
+   "group": "D_naive_benchmarks",
+   "desc": "Table 2 row 7 literal present",
+   "pass": true,
+   "detail": "| Spread beyond room of origin, event difference | +8.40 points applied to 1,822.6 per year | 153.1 per year (137.2–168.9) | Arithmetic difference under the normal-use reference profile |"
+  },
+  {
+   "id": "D11_08",
+   "group": "D_naive_benchmarks",
+   "desc": "Table 2 row 8 literal present",
+   "pass": true,
+   "detail": "| Spread beyond building of origin, event difference | +0.63 points applied to 1,822.6 per year | 11.5 per year (3.4–20.1) | Arithmetic difference under the normal-use reference profile |"
+  },
+  {
+   "id": "D11_09",
+   "group": "D_naive_benchmarks",
+   "desc": "Table 2 row 9 literal present",
+   "pass": true,
+   "detail": "| Loss skew-sensitivity band | Raw mean difference vs 99% winsorized mean difference | US$967.7 million over 7 years (US$138.2 million per year) to US$12.7 million over 7 years (US$1.82 million per year); span 76.1-fold | Report as interval, not avoidable-loss point estimate |"
+  },
+  {
+   "id": "D11_10",
+   "group": "D_naive_benchmarks",
+   "desc": "Table 2 row 10 literal present",
+   "pass": true,
+   "detail": "| National burden band | Recorded means, scaled means, external non-confined estimate | 1,778.0–1,822.6 recorded per year; 2,597–2,812 scaled per year; 3,070 external per year | Recorded counts form a floor |"
+  },
+  {
+   "id": "D12",
+   "group": "D_naive_benchmarks",
+   "desc": "3.3 prose restates 0.39% (39.1), 1.32% (132.4), 3.385, 70.5%, 3.8%, 26.5, 1,775.7",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "D13",
+   "group": "D_naive_benchmarks",
+   "desc": "3.3 prose restates decision quantities and loss band",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "D14",
+   "group": "D_naive_benchmarks",
+   "desc": "Section 2.6 definitions restate raw 0.39%/1.32% inputs and 12,758/7 = 1,822.6",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "E01",
+   "group": "E_code981",
+   "desc": "cross-tab totals: 482 / 328 / 154 / 12,912 / 12,430",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "E02",
+   "group": "E_code981",
+   "desc": "Table 3 shares 1.32 / 0.05 / 0.03 / 1.29 / 0.02 / 1.34 recomputed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "E03_1",
+   "group": "E_code981",
+   "desc": "Table 3 row 1 literal present",
+   "pass": true,
+   "detail": "| Building status = 1 (under construction) | 12,758 | 1.32 | Main definition |"
+  },
+  {
+   "id": "E03_2",
+   "group": "E_code981",
+   "desc": "Table 3 row 2 literal present",
+   "pass": true,
+   "detail": "| Property use = 981 (construction site) | 482 | 0.05 | Captures 3.8% of status = 1 fires |"
+  },
+  {
+   "id": "E03_3",
+   "group": "E_code981",
+   "desc": "Table 3 row 3 literal present",
+   "pass": true,
+   "detail": "| Both status = 1 and property use = 981 | 328 | 0.03 | 2.6% of status = 1 fires |"
+  },
+  {
+   "id": "E03_4",
+   "group": "E_code981",
+   "desc": "Table 3 row 4 literal present",
+   "pass": true,
+   "detail": "| Status = 1 only | 12,430 | 1.29 | |"
+  },
+  {
+   "id": "E03_5",
+   "group": "E_code981",
+   "desc": "Table 3 row 5 literal present",
+   "pass": true,
+   "detail": "| Property use = 981 only | 154 | 0.02 | |"
+  },
+  {
+   "id": "E03_6",
+   "group": "E_code981",
+   "desc": "Table 3 row 6 literal present",
+   "pass": true,
+   "detail": "| Union of the two definitions | 12,912 | 1.34 | Sensitivity set, +1.21% over main |"
+  },
+  {
+   "id": "E04",
+   "group": "E_code981",
+   "desc": "3.4 prose: 482 (0.05%), 328 both, 154 only-981, union 12,912 (1.34%, +1.21%)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "E05",
+   "group": "E_code981",
+   "desc": "3.4 top property-use codes 419 (7,274, 57.0%), 429 (1,349, 10.6%), 400 (982, 7.7%), 981 (328, 2.6%)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "E06",
+   "group": "E_code981",
+   "desc": "all structure records: 1,740 code 981; 956 (54.9%) confined, 637 type 111, 147 type 112",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "E07",
+   "group": "E_code981",
+   "desc": "union profile 54.7% spread, 28.6% detector present, 80.9% AES none, mean 140,364 (105,878-184,811), n=12,912",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F01",
+   "group": "F_characteristics",
+   "desc": "spread categories sum to 12,758 and 803,863 and match summary shares",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F02_1",
+   "group": "F_characteristics",
+   "desc": "Table 4 spread category row 1 recomputed",
+   "pass": true,
+   "detail": "| Confined to object of origin | 15.1 | 17.3 | — |"
+  },
+  {
+   "id": "F02_2",
+   "group": "F_characteristics",
+   "desc": "Table 4 spread category row 2 recomputed",
+   "pass": true,
+   "detail": "| Confined to room of origin | 30.2 | 36.4 | — |"
+  },
+  {
+   "id": "F02_3",
+   "group": "F_characteristics",
+   "desc": "Table 4 spread category row 3 recomputed",
+   "pass": true,
+   "detail": "| Confined to floor of origin | 11.3 | 9.1 | — |"
+  },
+  {
+   "id": "F02_4",
+   "group": "F_characteristics",
+   "desc": "Table 4 spread category row 4 recomputed",
+   "pass": true,
+   "detail": "| Confined to building of origin | 36.0 | 30.5 | — |"
+  },
+  {
+   "id": "F02_5",
+   "group": "F_characteristics",
+   "desc": "Table 4 spread category row 5 recomputed",
+   "pass": true,
+   "detail": "| Beyond building of origin | 7.4 | 6.7 | — |"
+  },
+  {
+   "id": "F03_1",
+   "group": "F_characteristics",
+   "desc": "Table 4 CI row spread_beyond_room recomputed",
+   "pass": true,
+   "detail": "| Spread beyond room of origin (codes 3–5) | 54.7 (53.8 to 55.6) | 46.3 (46.2 to 46.4) | +8.40 (7.53 to 9.27) |"
+  },
+  {
+   "id": "F03_2",
+   "group": "F_characteristics",
+   "desc": "Table 4 CI row spread_beyond_building recomputed",
+   "pass": true,
+   "detail": "| Beyond building of origin (code 5) | 7.4 (6.9 to 7.8) | 6.7 (6.7 to 6.8) | +0.63 (0.19 to 1.10) |"
+  },
+  {
+   "id": "F03_3",
+   "group": "F_characteristics",
+   "desc": "Table 4 CI row detector_present recomputed",
+   "pass": true,
+   "detail": "| Present | 28.6 (27.9 to 29.4) | 46.8 (46.6 to 46.9) | −18.11 (−18.90 to −17.31) |"
+  },
+  {
+   "id": "F03_4",
+   "group": "F_characteristics",
+   "desc": "Table 4 CI row detector_none recomputed",
+   "pass": true,
+   "detail": "| None | 47.4 (46.5 to 48.2) | 27.2 (27.1 to 27.3) | +20.13 (19.26 to 21.01) |"
+  },
+  {
+   "id": "F03_5",
+   "group": "F_characteristics",
+   "desc": "Table 4 CI row detector_undetermined recomputed",
+   "pass": true,
+   "detail": "| Undetermined | 24.0 (23.3 to 24.7) | 26.0 (25.9 to 26.1) | −2.02 (−2.76 to −1.27) |"
+  },
+  {
+   "id": "F03_6",
+   "group": "F_characteristics",
+   "desc": "Table 4 CI row aes_present recomputed",
+   "pass": true,
+   "detail": "| Present | 7.8 (7.3 to 8.2) | 8.9 (8.8 to 8.9) | −1.09 (−1.55 to −0.61) |"
+  },
+  {
+   "id": "F03_7",
+   "group": "F_characteristics",
+   "desc": "Table 4 CI row aes_partial recomputed",
+   "pass": true,
+   "detail": "| Partial | 1.1 (0.9 to 1.3) | 0.4 (0.3 to 0.4) | +0.71 (0.55 to 0.91) |"
+  },
+  {
+   "id": "F03_8",
+   "group": "F_characteristics",
+   "desc": "Table 4 CI row aes_none recomputed",
+   "pass": true,
+   "detail": "| None | 81.0 (80.3 to 81.7) | 81.7 (81.6 to 81.7) | −0.64 (−1.34 to +0.04) |"
+  },
+  {
+   "id": "F03_9",
+   "group": "F_characteristics",
+   "desc": "Table 4 CI row aes_undetermined recomputed",
+   "pass": true,
+   "detail": "| Undetermined | 10.1 (9.6 to 10.7) | 9.1 (9.1 to 9.2) | +1.02 (0.51 to 1.56) |"
+  },
+  {
+   "id": "F04",
+   "group": "F_characteristics",
+   "desc": "Table 4 mean loss and total loss rows",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F05",
+   "group": "F_characteristics",
+   "desc": "3.5 prose restates all main comparison numbers",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F06",
+   "group": "F_characteristics",
+   "desc": "3.5 prose restates AES present/partial/undetermined differences",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "F07",
+   "group": "F_characteristics",
+   "desc": "Table 4 notes unrounded differences and Wilson/Newcombe",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "G01_2019",
+   "group": "G_loss",
+   "desc": "Table 5 row 2019 recomputed from revision_data losses",
+   "pass": true,
+   "detail": "| 2019 | 2,045 | 1.30 | 162.9 | 6,892.8 | 2.36 | 79,682 |"
+  },
+  {
+   "id": "G01_2020",
+   "group": "G_loss",
+   "desc": "Table 5 row 2020 recomputed from revision_data losses",
+   "pass": true,
+   "detail": "| 2020 | 1,700 | 1.34 | 227.8 | 6,160.8 | 3.70 | 134,018 |"
+  },
+  {
+   "id": "G01_2021",
+   "group": "G_loss",
+   "desc": "Table 5 row 2021 recomputed from revision_data losses",
+   "pass": true,
+   "detail": "| 2021 | 1,589 | 1.27 | 92.7 | 6,663.8 | 1.39 | 58,350 |"
+  },
+  {
+   "id": "G01_2022",
+   "group": "G_loss",
+   "desc": "Table 5 row 2022 recomputed from revision_data losses",
+   "pass": true,
+   "detail": "| 2022 | 1,886 | 1.31 | 281.7 | 8,710.9 | 3.23 | 149,377 |"
+  },
+  {
+   "id": "G01_2023",
+   "group": "G_loss",
+   "desc": "Table 5 row 2023 recomputed from revision_data losses",
+   "pass": true,
+   "detail": "| 2023 | 2,095 | 1.40 | 496.3 | 9,332.0 | 5.32 | 236,912 |"
+  },
+  {
+   "id": "G01_2024",
+   "group": "G_loss",
+   "desc": "Table 5 row 2024 recomputed from revision_data losses",
+   "pass": true,
+   "detail": "| 2024 | 1,887 | 1.34 | 239.7 | 10,769.9 | 2.23 | 127,004 |"
+  },
+  {
+   "id": "G01_2025",
+   "group": "G_loss",
+   "desc": "Table 5 row 2025 recomputed from revision_data losses",
+   "pass": true,
+   "detail": "| 2025 | 1,556 | 1.29 | 304.6 | 13,044.8 | 2.33 | 195,732 |"
+  },
+  {
+   "id": "G02",
+   "group": "G_loss",
+   "desc": "Table 5 total row literal and totals recomputed (1,805.8 / 61,574.9 / 2.93 / 141,540)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "G03",
+   "group": "G_loss",
+   "desc": "3.6: US$1.81 billion; 2.93% of US$61.57 billion; annual share 1.39% (2021) to 5.32% (2023)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "G04",
+   "group": "G_loss",
+   "desc": "3.6: normal-use loss 52.81 billion (85.8% of applicable loss)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "G05",
+   "group": "G_loss",
+   "desc": "record-level status=1 set: n=12,758, loss sum 1,805,768,902",
+   "pass": true,
+   "detail": "n=12758 sum=1805768902"
+  },
+  {
+   "id": "G06",
+   "group": "G_loss",
+   "desc": "median 2,000; p95 325,750; p99 1,507,020; max 200,000,000",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "G07",
+   "group": "G_loss",
+   "desc": "largest 1% (k=127) = 63.5%; largest 0.1% (k=12) = 38.4%",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "G08",
+   "group": "G_loss",
+   "desc": "99% winsorized mean 66,688",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "G09",
+   "group": "G_loss",
+   "desc": "2023 mean 236,912 and max 200,000,000; driven mainly by single fire",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "G10",
+   "group": "G_loss",
+   "desc": "3.6 loss arithmetic restated: 75,849; 967.7M / 138.2M; 997; 12.7M / 1.82M; 76.1-fold",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "G11",
+   "group": "G_loss",
+   "desc": "3.6 repeats associational caveat and 366.9 / 153.1 conversions",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "H01",
+   "group": "H_external",
+   "desc": "NFPA 4,440 = 3,070 (69%) + 1,370 (31%)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "H02",
+   "group": "H_external",
+   "desc": "recorded 2019-2021 mean 1,778.0 (5,334 over 3 years); 57.9% (ratio 1.727)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "H03",
+   "group": "H_external",
+   "desc": "recorded 2019-2025 mean 1,822.6; 59.4% (ratio 1.684)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "H04",
+   "group": "H_external",
+   "desc": "type 112 sensitivity 13,226 (1,889.4/yr, 61.5%, 1.625) = 12,758 + 468; broader 13,546 adds 320 aid-given type 111",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "H05",
+   "group": "H_external",
+   "desc": "scaled ranges 2,597-2,744 and 2,662-2,812; 10.6-15.4% and 8.4-13.3% below",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "H06",
+   "group": "H_external",
+   "desc": "loss: US$258.0M/yr (1.81B/7yr), 69.7%, ratio 1.434, vs US$370M",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "H07",
+   "group": "H_external",
+   "desc": "loss share 2.93% vs about 3%: diff -0.07 pp",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "H08",
+   "group": "H_external",
+   "desc": "residual 326-473 based on 2019-2021 mean 1,778.0; 258-408 for 2019-2025 mean; unsupported 2% claim removed",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "H09",
+   "group": "H_external",
+   "desc": "survey 8.7% = 1,968 of 22,393 departments; 88.5 million people",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "H10_01",
+   "group": "H_external",
+   "desc": "Table 6 row 1 literal present",
+   "pass": true,
+   "detail": "| Construction-phase fires, NFPA 2017–2021 total (context only; includes confined) | 4,440 per year | 1,778.0 per year (2019–2021) | 2.497 times |"
+  },
+  {
+   "id": "H10_02",
+   "group": "H_external",
+   "desc": "Table 6 row 2 literal present",
+   "pass": true,
+   "detail": "| Non-confined component | 3,070 per year | 1,778.0 per year (2019–2021) | 1.727 times; recorded = 57.9% |"
+  },
+  {
+   "id": "H10_03",
+   "group": "H_external",
+   "desc": "Table 6 row 3 literal present",
+   "pass": true,
+   "detail": "| Non-confined component | 3,070 per year | 1,822.6 per year (2019–2025) | 1.684 times; recorded = 59.4% |"
+  },
+  {
+   "id": "H10_04",
+   "group": "H_external",
+   "desc": "Table 6 row 4 literal present",
+   "pass": true,
+   "detail": "| Non-confined component, type 112 status = 1 added | 3,070 per year | 1,889.4 per year (13,226 over 2019–2025) | 1.625 times; recorded = 61.5% |"
+  },
+  {
+   "id": "H10_05",
+   "group": "H_external",
+   "desc": "Table 6 row 5 literal present",
+   "pass": true,
+   "detail": "| Non-confined component, type 112 and aid-given type 111 status = 1 added | 3,070 per year | 1,935.1 per year (13,546 over 2019–2025) | 1.586 times; recorded = 63.0% |"
+  },
+  {
+   "id": "H10_06",
+   "group": "H_external",
+   "desc": "Table 6 row 6 literal present",
+   "pass": true,
+   "detail": "| Confined component | 1,370 per year | 331 status = 1 confined fires over 7 years | Excluded from type 111 denominator |"
+  },
+  {
+   "id": "H10_07",
+   "group": "H_external",
+   "desc": "Table 6 row 7 literal present",
+   "pass": true,
+   "detail": "| Scaled 2019–2021 mean (factors 1.4605–1.5430) | 3,070 per year | 2,597–2,744 per year | 10.6%–15.4% below external |"
+  },
+  {
+   "id": "H10_08",
+   "group": "H_external",
+   "desc": "Table 6 row 8 literal present",
+   "pass": true,
+   "detail": "| Scaled 2019–2025 mean (factors 1.4605–1.5430) | 3,070 per year | 2,662–2,812 per year | 8.4%–13.3% below external |"
+  },
+  {
+   "id": "H10_09",
+   "group": "H_external",
+   "desc": "Table 6 row 9 literal present",
+   "pass": true,
+   "detail": "| Loss per year | US$370 million (NFPA 2017–2021) | US$258.0 million (2019–2025) | 1.434 times; recorded = 69.7% |"
+  },
+  {
+   "id": "H10_10",
+   "group": "H_external",
+   "desc": "Table 6 row 10 literal present",
+   "pass": true,
+   "detail": "| Loss share of applicable building-fire loss | About 3% (NFPA structure fires) | 2.93% (2019–2025) | −0.07 percentage points |"
+  },
+  {
+   "id": "H10_11",
+   "group": "H_external",
+   "desc": "Table 6 row 11 literal present",
+   "pass": true,
+   "detail": "| All fires, 2024 (NFPA) | 1,388,000 | 950,352 | 1.461 |"
+  },
+  {
+   "id": "H10_12",
+   "group": "H_external",
+   "desc": "Table 6 row 12 literal present",
+   "pass": true,
+   "detail": "| Structure fires, 2024 (NFPA) | 470,500 | 304,919 | 1.543 |"
+  },
+  {
+   "id": "H10_13",
+   "group": "H_external",
+   "desc": "Table 6 row 13 literal present",
+   "pass": true,
+   "detail": "| Building fires, 2024 (USFA residential plus non-residential) | 454,900 | 304,791 | 1.492 |"
+  },
+  {
+   "id": "H11",
+   "group": "H_external",
+   "desc": "2024 factors 1.461/1.543/1.492 recomputed from external counts",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "H12",
+   "group": "H_external",
+   "desc": "3.7 prose restates ratios 2.497 and 1.727/1.684/1.586",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "H13",
+   "group": "H_external",
+   "desc": "3.7 prose restates scaling sentences and 2024 scaling factors",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "I01",
+   "group": "I_sensitivity",
+   "desc": "union adds 154 (+1.21%), share 1.34% (1.32-1.36)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "I02",
+   "group": "I_sensitivity",
+   "desc": "2024 comparison spread 54.5% vs 45.7%",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "I03",
+   "group": "I_sensitivity",
+   "desc": "2024 comparison detector present 28.5% vs 46.8%",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "I04",
+   "group": "I_sensitivity",
+   "desc": "2024 comparison AES none 79.1% vs 79.8%",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "I05",
+   "group": "I_sensitivity",
+   "desc": "all-department type 111 status=1 total 13,078 (+320, +2.5%)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "I06",
+   "group": "I_sensitivity",
+   "desc": "all-department 2024 = 1,941 vs 1,887 (+2.9%)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "I07",
+   "group": "I_sensitivity",
+   "desc": "2025-excluded mean annual count 1,867.0 over 2019-2024; share 1.27-1.40%",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "I08",
+   "group": "I_sensitivity",
+   "desc": "type 112 expansion +468 (+3.7%), 13,226, 1,889.4, 61.5%; broader 13,546 (1,935.1, 63.0%)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "I09",
+   "group": "I_sensitivity",
+   "desc": "six sensitivity items enumerated",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "J01",
+   "group": "J_discussion_conclusions",
+   "desc": "4.1 restates 1,081,478 / 3,260,908 / 118,246 and 4 group counts and coverage",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "J02",
+   "group": "J_discussion_conclusions",
+   "desc": "4.2 restates 57.0%, 2.6%, 482 (3.8%), 12,430 (97.4%), 12,912, 1.21%, 328",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "J03",
+   "group": "J_discussion_conclusions",
+   "desc": "4.3 restates 132.4 (130.2-134.7), 3.385, 26.5, 1,775.7, 366.9, 153.1, 11.5, loss band, burden band",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "J04",
+   "group": "J_discussion_conclusions",
+   "desc": "4.4 restates 1.461/1.543/1.492, residual 326-473 from 2019-2021 mean, 69.7%, 2.93% of applicable building-fire loss, ~3%",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "J05",
+   "group": "J_discussion_conclusions",
+   "desc": "4.4 boundary: 331 confined status=1; 13,877 = 13,078 + 468 + 331; 956 code 981",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "J06",
+   "group": "J_discussion_conclusions",
+   "desc": "4.5 restates 54.7 vs 46.3, 8.40, 28.6 vs 46.8, -18.11, 81.0/81.7, -0.64",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "J07",
+   "group": "J_discussion_conclusions",
+   "desc": "4.6 restates 2.15/2.21, 141,540 vs 65,691, 2,000, 63.5%, 66,688, 76.1",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "J08",
+   "group": "J_discussion_conclusions",
+   "desc": "conclusions restate main counts: 99.99%, 2.6-35.8%, 12,758, 1.32% (1.30-1.35%), 1,822.6, 3.385",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "J09",
+   "group": "J_discussion_conclusions",
+   "desc": "conclusions restate: 482 (3.8%), 12,430 (97.4%, 1,775.7), +20.13/366.9, +8.40/153.1, 57.9-69.7%, 76.1",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "J10",
+   "group": "J_discussion_conclusions",
+   "desc": "abstract numbers all verified: 3,260,908; 99.99%; 963,329; 12,758; 1.32% (1.30-1.35%); 1,822.6",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "J11",
+   "group": "J_discussion_conclusions",
+   "desc": "abstract numbers all verified: 482 (3.8%), 12,430 (97.4%), +20.13, +8.40, 366.9, 153.1, 57.9-69.7%",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "J12",
+   "group": "J_discussion_conclusions",
+   "desc": "highlights numbers: 99.99%, 12,758, 1,822.6, 3.385, 97.4%, 20.13, 8.40",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "J13",
+   "group": "J_discussion_conclusions",
+   "desc": "Figure 2 caption: 12,430 / 328 / 154 / 12,912; 419 (7,274), 429 (1,349), 400 (982), 981 (328)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "J14",
+   "group": "J_discussion_conclusions",
+   "desc": "Figure 4 caption: 0.39%, 1.32%, 3.8%, 366.9, 153.1, 11.5, 3,070, 138.2M, 1.82M; cites decision JSON",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "J15",
+   "group": "J_discussion_conclusions",
+   "desc": "AI statement and single-author contribution consistent",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "J16",
+   "group": "J_discussion_conclusions",
+   "desc": "no stray old table/section cross-references (Table 8, Figure 5, Section 3.9 absent)",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "K01",
+   "group": "K_v33_gateB_fixes",
+   "desc": "P1-1: excess / Detection gap wording removed; event-difference arithmetic present",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "K02",
+   "group": "K_v33_gateB_fixes",
+   "desc": "P1-2: skew-sensitivity band with 99% winsorization rationale; no decision band wording",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "K03",
+   "group": "K_v33_gateB_fixes",
+   "desc": "P1-3: 2024 factors national all-fire, not construction-phase specific; residual not direct measure",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "K04",
+   "group": "K_v33_gateB_fixes",
+   "desc": "P2: Table 6 NFPA total row context only; scaling note non-specific",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "K05",
+   "group": "K_v33_gateB_fixes",
+   "desc": "P2: type 110 status = 1 is zero (187 of 2,002 have a status entry); status totals add up",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "K06",
+   "group": "K_v33_gateB_fixes",
+   "desc": "P2: Table 5 rounding note with unrounded sum 1,805,768,902 vs rounded 1,805.7",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "K07",
+   "group": "K_v33_gateB_fixes",
+   "desc": "P2: record-type composition clarification in heading, abstract and 4.1",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "K08",
+   "group": "K_v33_gateB_fixes",
+   "desc": "P1/P2: Figure 4 caption uses event differences and skew-sensitivity band",
+   "pass": true,
+   "detail": ""
+  },
+  {
+   "id": "K09",
+   "group": "K_v33_gateB_fixes",
+   "desc": "abstract <= 200 words and no excess wording",
+   "pass": true,
+   "detail": ""
+  }
+ ]
+}

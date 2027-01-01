@@ -1,0 +1,171 @@
+{
+  "file": "Manuscript_en_v3.3_Buildings.md",
+  "source_file": "Manuscript_en_v3.2_Buildings.md",
+  "source_sha256": "745c85f65b6e9348abc447690637f1b7112f8c0be08ef6837496784b958b9e43",
+  "sha256": "17e9a60ed143ac2ed0c99bfa71fd6351e1370c8445acdde248a468b74a334ca8",
+  "bytes": 67641,
+  "lines": 368,
+  "abstract_words": 170,
+  "headings": [
+    "## Highlights",
+    "## Abstract",
+    "## 1. Introduction",
+    "## 2. Materials and Methods",
+    "## 3. Results",
+    "## 4. Discussion",
+    "## 5. Conclusions",
+    "## Tables",
+    "## Figures",
+    "## Supplementary Materials",
+    "## Author Contributions",
+    "## Funding",
+    "## Institutional Review Board Statement",
+    "## Informed Consent Statement",
+    "## Data Availability Statement",
+    "## Conflicts of Interest",
+    "## Use of Artificial Intelligence",
+    "## References"
+  ],
+  "tables": 7,
+  "figures": 4,
+  "references": 29,
+  "table_citations_in_body": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "old_to_new": {
+    "1": 1,
+    "2": 2,
+    "3": 3,
+    "4": 4,
+    "5": 8,
+    "6": 9,
+    "7": 10,
+    "8": 11,
+    "9": 12,
+    "10": 13,
+    "11": 14,
+    "12": 15,
+    "13": 16,
+    "14": 17,
+    "15": 18,
+    "16": 19,
+    "17": 20,
+    "18": 24,
+    "19": 25,
+    "20": 21,
+    "21": 22,
+    "22": 26,
+    "23": 27,
+    "24": 28,
+    "25": 29,
+    "26": 5,
+    "27": 6,
+    "28": 7,
+    "29": 23
+  },
+  "first_citation_order_old": [
+    1,
+    2,
+    3,
+    4,
+    26,
+    27,
+    28,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    20,
+    21,
+    29,
+    18,
+    19,
+    22,
+    23,
+    24,
+    25
+  ],
+  "buildings_self_citations_old": [
+    26,
+    27,
+    28,
+    29
+  ],
+  "buildings_self_citations_new": [
+    5,
+    6,
+    7,
+    23
+  ],
+  "buildings_self_dois": [
+    "10.3390/buildings14113372",
+    "10.3390/buildings15193453",
+    "10.3390/buildings16102013",
+    "10.3390/buildings16132655"
+  ],
+  "citation_groups_rewritten": 37,
+  "rewrites_sample": [
+    {
+      "old": "[26,27]",
+      "new": "[5,6]"
+    },
+    {
+      "old": "[28]",
+      "new": "[7]"
+    },
+    {
+      "old": "[5]",
+      "new": "[8]"
+    },
+    {
+      "old": "[6]",
+      "new": "[9]"
+    },
+    {
+      "old": "[7]",
+      "new": "[10]"
+    },
+    {
+      "old": "[8,9,10]",
+      "new": "[11–13]"
+    },
+    {
+      "old": "[11]",
+      "new": "[14]"
+    },
+    {
+      "old": "[8,12]",
+      "new": "[11,15]"
+    }
+  ],
+  "written_to": [
+    "C:\\Users\\ThinkBook\\Desktop\\MyAIWork\\_src\\nfirs_rev\\buildings_upgrade\\Manuscript_en_v3.3_Buildings.md",
+    "C:\\Users\\ThinkBook\\Desktop\\Fire Safety Journal-施工期火灾大修\\Manuscript_en_v3.3_Buildings.md"
+  ],
+  "checks": {
+    "all_passed": true
+  },
+  "chars": 67320,
+  "version": "v3.3",
+  "changes": [
+    "P1-1: excess / Detection gap wording replaced by event-difference arithmetic under the normal-use reference profile (abstract, 2.6, 3.5, Table 2, 4.3, conclusions, Figure 4 caption)",
+    "P1-2: loss decision band renamed skew-sensitivity band with 99% winsorization rationale (2.6, 3.5, 3.6, Table 2, 4.3, 4.6, conclusions, Figure 4 caption)",
+    "P1-3: 2024 scaling factors stated as national all-fire factors, not construction-phase specific; residual not a direct measure of underreporting (3.7, 4.4, Table 6 note)",
+    "P2: Table 6 NFPA total row marked context only; type 110 status = 1 stated as zero (3.1, Table 6 note); Table 5 rounding note with unrounded sum; section 3.1 heading, abstract and 4.1 clarify record-type composition"
+  ]
+}

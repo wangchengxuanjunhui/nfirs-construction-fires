@@ -1,0 +1,17 @@
+{
+  "docx": "C:\\Users\\ThinkBook\\Desktop\\Fire Safety Journal-施工期火灾大修\\Manuscript_en_v3.3_Buildings_submission.docx",
+  "docx_bytes": 1126547,
+  "docx_sha256": "77bfcef51e7aa61ac9731edd467f77f329ff3507ffdee8e48c7665b1ebe825da",
+  "pdf": "C:\\Users\\ThinkBook\\Desktop\\Fire Safety Journal-施工期火灾大修\\Manuscript_en_v3.3_Buildings_submission.pdf",
+  "pdf_bytes": 692970,
+  "pdf_sha256": "3a4073ac1ece92b6f22b026591e60377859a9be1bfa20c4395839c5662b2be0a",
+  "word_pages": 18,
+  "word_words": 9684,
+  "pdf_pages": 18,
+  "md_sha256": "17e9a60ed143ac2ed0c99bfa71fd6351e1370c8445acdde248a468b74a334ca8",
+  "checks_passed": 26,
+  "tables": 7,
+  "inline_shapes": 4,
+  "nonempty_cells": 415,
+  "references": 29
+}
