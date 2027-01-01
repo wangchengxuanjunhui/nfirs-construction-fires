@@ -85,8 +85,8 @@
     },
     {
       "path": "docs/data_manifest.md",
-      "bytes": 8435,
-      "sha256": "696b72e813ab398e0010cdcff191e48d86d6eb1decc2cdf1fd12bdf063c34e78"
+      "bytes": 8734,
+      "sha256": "3b1c769d0e96ac88d6b92f84f6d86a98a1c71ac573e2b8643292456e901da97e"
     },
     {
       "path": "figures/Figure1.png",
@@ -130,8 +130,8 @@
     },
     {
       "path": "manuscript/AI使用记录.md",
-      "bytes": 5219,
-      "sha256": "311d5bfd82031a40876c79a87575472847b34fb227defc8852e7ce730e75daf0"
+      "bytes": 5657,
+      "sha256": "04457f5c1086d468726fa5875ec0fd98ef5cc50ca6f1c5f73fda5dfc95342598"
     },
     {
       "path": "manuscript/Buildings_v3.3_模板重排记录_2027-01-01.md",
@@ -156,7 +156,7 @@
     {
       "path": "manuscript/Quality_gate_report.md",
       "bytes": 278,
-      "sha256": "fec5932c072eb7bb06164024f637250afdab8614d83e92f1ebb7b16b792756cc"
+      "sha256": "f759faeeab6d0ad8c001d4790e841f06b53e81421f186a340d1821881cb96b15"
     },
     {
       "path": "manuscript/STROBE_checklist_en_v3.3_Buildings.md",
@@ -189,6 +189,16 @@
       "sha256": "0a511e7a66efda711b028e09901728fd89e5ae08612da8a2bef2dc1b9772a9c5"
     },
     {
+      "path": "manuscript/投稿前检查记录_Buildings_v3.3_2027-01-01.md",
+      "bytes": 22414,
+      "sha256": "1ef5939742711d11a3833c8b4bf5159f7bf5c646f7860b07e41910f891905ab2"
+    },
+    {
+      "path": "manuscript/投稿系统填报信息表_Buildings_v3.3_2027-01-01.md",
+      "bytes": 6339,
+      "sha256": "90a2408e2bbc2f2cf9806b5a4aa069752a9ed9907b29d10996cfc0fe3b7a7403"
+    },
+    {
       "path": "manuscript/数字对账_en_v3.2_Buildings_2027-01-01.md",
       "bytes": 2512,
       "sha256": "380888b28e0fe8faad878223ef8e2bbb26fd84ddf03505256b2929adec2fd2fd"
@@ -200,8 +210,8 @@
     },
     {
       "path": "manuscript/论证链自检.md",
-      "bytes": 11274,
-      "sha256": "0bc794c42ac07d1564a21dd7d6a8833705a18b4b5f309bcac39c9b523799211f"
+      "bytes": 12376,
+      "sha256": "af6ab3b426ad327e4aace69743a9a46ea6e5ebd3d10a7f4e601cfa790bf9fc2c"
     },
     {
       "path": "manuscript/门A_逐页目检记录_Buildings_v3.3_2027-01-01.md",

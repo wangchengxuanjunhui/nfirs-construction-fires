@@ -1,7 +1,7 @@
 # 质量门禁报告（paper_quality_gate）
 
 目录：C:\Users\ThinkBook\Desktop\Fire Safety Journal-施工期火灾大修
-时间：2027-01-01 18:57
+时间：2027-01-01 19:09
 
 - 创新性：40/40
 - 学术性：30/30

@@ -1,6 +1,6 @@
 # Data and file manifest (Buildings v3.3)
 
-Files: 69
+Files: 71
 
 | Path | Bytes | SHA-256 |
 |---|---|---|
@@ -28,21 +28,23 @@ Files: 69
 | `figures/Figure3.tif` | 625,496 | `95c1528ab197cd50964c8a02d6c7df71c15a03312c84e8da887ef46533546792` |
 | `figures/Figure4.png` | 433,126 | `5e3e415aabc66d69b17074c63e939b53f7fb0ab7f7fe5f1f0886a71296fe18dd` |
 | `figures/Figure4.tif` | 869,120 | `a2c89ca9edce201a1971ec3ab0f829bf2640e4534609c90a3094d3b10ae24bcc` |
-| `manuscript/AI使用记录.md` | 5,219 | `311d5bfd82031a40876c79a87575472847b34fb227defc8852e7ce730e75daf0` |
+| `manuscript/AI使用记录.md` | 5,657 | `04457f5c1086d468726fa5875ec0fd98ef5cc50ca6f1c5f73fda5dfc95342598` |
 | `manuscript/Buildings_v3.3_模板重排记录_2027-01-01.md` | 2,278 | `4554a9f787226fc1356b0747642082501ff4ec62e1f36c97ab67b57e28affa99` |
 | `manuscript/Manuscript_en_v3.3_Buildings.md` | 67,641 | `17e9a60ed143ac2ed0c99bfa71fd6351e1370c8445acdde248a468b74a334ca8` |
 | `manuscript/Manuscript_en_v3.3_Buildings_submission.docx` | 1,126,547 | `77bfcef51e7aa61ac9731edd467f77f329ff3507ffdee8e48c7665b1ebe825da` |
 | `manuscript/Manuscript_en_v3.3_Buildings_submission.pdf` | 692,970 | `3a4073ac1ece92b6f22b026591e60377859a9be1bfa20c4395839c5662b2be0a` |
-| `manuscript/Quality_gate_report.md` | 278 | `fec5932c072eb7bb06164024f637250afdab8614d83e92f1ebb7b16b792756cc` |
+| `manuscript/Quality_gate_report.md` | 278 | `f759faeeab6d0ad8c001d4790e841f06b53e81421f186a340d1821881cb96b15` |
 | `manuscript/STROBE_checklist_en_v3.3_Buildings.md` | 28,562 | `3686b72244ca9fcc2d63fb21e2592c26baca55cc042c9a31835468c5480f45cd` |
 | `manuscript/修订记录_en_v3.3_Buildings_2027-01-01.md` | 4,105 | `e460ca5e352182ab7733ed33dfa2ae7881317da7f2a7824a4bfb13e43fdab780` |
 | `manuscript/创新性评估.md` | 24,729 | `14059af843cf76a1357fd70797d594b0379dd5f492020ecfcd11635d00bcccbe` |
 | `manuscript/升级方案_R-08_Buildings_20270101.md` | 10,122 | `8e7fc1579987529398f3b67a255ddd3bbd5003234ef6a7bb30791f567b6bbe77` |
 | `manuscript/图件_v3.3_Figure4标签重出记录_2027-01-01.md` | 2,522 | `e5c4c567eb3cea78921871996a7551f65b7980be9b70604249b68873820bae13` |
 | `manuscript/对抗自审_en_v3.2_Buildings_2027-01-01.md` | 6,029 | `0a511e7a66efda711b028e09901728fd89e5ae08612da8a2bef2dc1b9772a9c5` |
+| `manuscript/投稿前检查记录_Buildings_v3.3_2027-01-01.md` | 22,414 | `1ef5939742711d11a3833c8b4bf5159f7bf5c646f7860b07e41910f891905ab2` |
+| `manuscript/投稿系统填报信息表_Buildings_v3.3_2027-01-01.md` | 6,339 | `90a2408e2bbc2f2cf9806b5a4aa069752a9ed9907b29d10996cfc0fe3b7a7403` |
 | `manuscript/数字对账_en_v3.2_Buildings_2027-01-01.md` | 2,512 | `380888b28e0fe8faad878223ef8e2bbb26fd84ddf03505256b2929adec2fd2fd` |
 | `manuscript/目标刊推荐_改投_Buildings_20270101.md` | 16,722 | `fe8148f7f00e102fd92a2eb1a74f1a3074a4e7afb282ae37c207a24aa63f1a00` |
-| `manuscript/论证链自检.md` | 11,274 | `0bc794c42ac07d1564a21dd7d6a8833705a18b4b5f309bcac39c9b523799211f` |
+| `manuscript/论证链自检.md` | 12,376 | `af6ab3b426ad327e4aace69743a9a46ea6e5ebd3d10a7f4e601cfa790bf9fc2c` |
 | `manuscript/门A_逐页目检记录_Buildings_v3.3_2027-01-01.md` | 4,794 | `b7a306e7734f89742129acaa69cde6949c4490b5e337e093496928bd3b9db647` |
 | `manuscript/门C_机械检查记录_Buildings_v3.3_2027-01-01.md` | 3,097 | `25d08ac8b86bc61cce653be2235c98552bcd9d21ea368bf57a8325b6bcc77c84` |
 | `README.md` | 3,490 | `b293a3da838a3fce888b5f8cb7d292374acb4ebfbce29d3eadad7412e0c3c2c5` |
